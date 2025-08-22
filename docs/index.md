@@ -1,3 +1,1 @@
-# Welcome to your new site
-
-Content is coming soon!
+# Module 7: Emerging Technologies
