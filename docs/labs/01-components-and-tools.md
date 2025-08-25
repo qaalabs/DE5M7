@@ -35,7 +35,7 @@ You can start by exploring the Azure AI Foundry portal.
 
     !!! success "Sign in using your Azure credentials."
 
-2. Click on the Azure AI Foundry icon on the left-hand side.
+2. Click on the **Azure AI Foundry** icon on the left-hand side.
 
     The hub and projects section page of Azure AI Foundry looks similar to the following image:
 
@@ -50,7 +50,7 @@ An Azure AI hub provides a collaborative workspace within which you can define o
 
 You need an Azure AI hub in your Azure subscription to host projects. As part of this lab step, the hub is provisioned ahead of time (which is what you will review in this lab).
 
-1. Click on the **Project (Hub)** (link in the format `hub-aaaa9999-aih`) resource to jump into the Hub and project.  
+1. Click on the **Project (Hub)** ~ link in the format `hub-aaaa9999-aih` ~ resource to jump into the Hub and project.  
 
 2. As the Azure AI hub and project have been already pre-provisioned in this lab, it should look similar to the following image:
 
@@ -69,9 +69,9 @@ You need an Azure AI hub in your Azure subscription to host projects. As part of
 6. View each of the pages in the pane on the left side of the page for your Azure AI hub, and note the artifacts you can view and manage. On the Management Center page, you can select Connected resources, either under your hub or your project, and observe that connections to Azure OpenAI and AI services have already been created.
 
     !!! example ""
-        ![connected-resources](../img/01-connected-resources.png)
+        ![connected-resources](../img/01-connected-resources-new.png)
 
-7. If you are on the Management Center page, select **Go to Project**.
+7. If you are on the Management Center page, select **Go to Project**  (the last menu item on the bottom left)
 
 ## Step 4: Deploy and test gpt-4o-mini Model
 
@@ -90,12 +90,18 @@ The gpt-4o-mini model has been deployed with the following settings.
 - Content Filter: DefaultV2
 - Enable dynamic quota: Disabled
 
-1. In the navigation pane on of your azure AI project, in the **My Assets** section, select the  **Models + Endpoints** page.
+---
+
+1. In the navigation pane on of your Azure AI project, in the **My Assets** section, select the  **Models + Endpoints** menu iteme.
+
+    You should see a page similar to this:
 
     !!! example ""
         ![manage-deployments](../img/01-manage-deployments.png)
 
-2. The model has already been provisioned, in the **deployment overview** page, select **Open in Playground**.
+    !!! note "The model has already been provisioned"
+
+2. Select the deployed model **gpt-model**, and click **Open in Playground**
 
 3. In the **Chat Playground** page, ensure that your model deployment is selected in the **Deployment** section.
 
