@@ -2,7 +2,7 @@
 
 ## Links
 
-- Learner reactions ~ [Ticks & Crosses](https://tick.qaalabs.com/de5m7)
+- Learner reactions ~ [Ticks & Crosses](https://tick.qaalabs.com/de5)
 
 ### QA Platform Labs
 
@@ -11,3 +11,16 @@
 3. [Use your own data](https://bud.sso.app.qa.com/lab/create-a-custom-copilot-that-uses-your-own-data/)
 4. [Finetune a Model](https://bud.sso.app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-the-azure-ai-foundry/)
 5. [Explore Content Filters](https://bud.sso.app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/)
+
+### MS Learn
+
+https://microsoftlearning.github.io/mslearn-ai-studio/
+
+- [Prepare for an AI development project](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/01-Explore-ai-studio.html)
+- [Choose and deploy a language model](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/02-Explore-model-catalog.html)
+- [Create a generative AI chat app](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/02a-AI-foundry-sdk.html)
+- [Use a prompt flow to manage conversation in a chat app](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/03-Use-prompt-flow-chat.html)
+- [Create a generative AI app that uses your own data](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/04-Use-own-data.html)
+- [Fine-tune a language model](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/05-Finetune-model.html)
+- [Apply content filters to prevent the output of harmful content](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/06-Explore-content-filters.html)
+- [Evaluate generative AI model performance](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/07-Evaluate-prompt-flow.html)

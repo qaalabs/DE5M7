@@ -82,13 +82,15 @@ You can use a project to create complex AI solutions based on generative AI mode
 
 The gpt-4o-mini model has been deployed with the following settings.
 
-- Deployment name: A unique name for your model deployment
-- Deployment type: Standard
-- Model version: Select the default version
-- AI resource: Select the resource created previously
-- Tokens per Minute Rate Limit (thousands): 5K
-- Content Filter: DefaultV2
-- Enable dynamic quota: Disabled
+| Description                  | Value                                   |
+|------------------------------|-----------------------------------------|
+| Deployment name              | A unique name for your model deployment |
+| Deployment type              | Standard                                |
+| Model version                | Select the default version              |
+| AI resource                  | Select the resource created previously  |
+| Tokens per Minute Rate Limit | 5K                                      |
+| Content Filter               | DefaultV2                               |
+| Enable dynamic quota         | Disabled                                |
 
 ---
 
@@ -99,13 +101,13 @@ The gpt-4o-mini model has been deployed with the following settings.
     !!! example ""
         ![manage-deployments](../img/01-manage-deployments.png)
 
-    !!! note "The model has already been provisioned"
+    !!! note "Note: To save time - the model has already been provisioned"
 
-2. Select the deployed model **gpt-model**, and click **Open in Playground**
+2. Select the deployed model `gpt-model`, and click **Open in Playground**
 
 3. In the **Chat Playground** page, ensure that your model deployment is selected in the **Deployment** section.
 
-4. In the **chat window**, enter a query such as <mark>What is AI?</mark> and view the response.
+4. In the **chat window**, enter a query such as <mark>**What is AI?**</mark> and view the response.
 
     !!! example ""
         ![Chat Playground](../img/01-chat-playground.png)
