@@ -29,7 +29,7 @@ The Microsoft Azure portal is a browser-based graphical user interface (GUI) to 
 
 ## Step 2: Analyse the Key Components and Tools Featured in Azure AI Foundry
 
-You can start by exploring the Azure AI Foundry portal. 
+You can start by exploring the Azure AI Foundry portal.
 
 1. In a web browser, open https://ai.azure.com ~ opens in a new tab
 
@@ -39,7 +39,8 @@ You can start by exploring the Azure AI Foundry portal.
 
     The hub and projects section page of Azure AI Foundry looks similar to the following image:
 
-    01-ai-foundry-new.png
+    !!! example ""
+        ![ai-foundry](../img/01-ai-foundry-new.png)
 
 3. Review the information on the home page, noting the options to **explore models and capabilities**, **create new** projects, and **view all resources**.
 
@@ -53,51 +54,63 @@ You need an Azure AI hub in your Azure subscription to host projects. As part of
 
 2. As the Azure AI hub and project have been already pre-provisioned in this lab, it should look similar to the following image:
 
-    01-ca-hub.png
+    !!! example ""
+        ![ca-hub](../img/01-ca-hub.png)
 
 3. Open a new browser tab (leaving the Azure AI Foundry tab open) and browse to the Azure portal at https://portal.azure.com, opens in a new tab, signing in with your Azure credentials if prompted.  
 
 4. Browse to the only available resource group where your Azure AI hub was created, and view the Azure resources that have been created.
 
-    01-aure-resources.png
+    !!! example ""
+        ![azure-resources](../img/01-azure-resources.png)
 
 5. Return to the Azure AI Foundry portal browser tab.
 
 6. View each of the pages in the pane on the left side of the page for your Azure AI hub, and note the artifacts you can view and manage. On the Management Center page, you can select Connected resources, either under your hub or your project, and observe that connections to Azure OpenAI and AI services have already been created.
 
-01-connected-resources.png
+    !!! example ""
+        ![connected-resources](../img/01-connected-resources.png)
 
-7. If you are on the Management Center page, select Go to Project.  
+7. If you are on the Management Center page, select **Go to Project**.
 
-Deploy and test gpt-4o-mini Model
+## Step 4: Deploy and test gpt-4o-mini Model
+
 You can use a project to create complex AI solutions based on generative AI models. A full exploration of all of the development options available in the Azure AI Foundry portal is beyond the scope of this exercise, but we'll explore some basic ways in which you can work with models in a project.
 
-Note: Since the deployment takes time, the gpt-4o-mini model is pre-provisioned in this lab so that learners can save time. The student account does not have permission to deploy the model, so the learner will see an exception if they try to deploy this model. Please ignore the error and make use of the pre-provisioned gpt-4o-mini model which has already been available with the below settings which will allow you to generate text using the playground and chat with the model. 
+!!! note "Since the deployment takes time, the gpt-4o-mini model is pre-provisioned in this lab so that learners can save time."
+    The student account does not have permission to deploy the model, so the learner will see an exception if they try to deploy this model. Please ignore the error and make use of the pre-provisioned gpt-4o-mini model which has already been available with the below settings which will allow you to generate text using the playground and chat with the model.
 
- The gpt-4o-mini model has been deployed with the following settings.          
+The gpt-4o-mini model has been deployed with the following settings.
 
-Deployment name: A unique name for your model deployment
-Deployment type: Standard
-Model version: Select the default version
-AI resource: Select the resource created previously
-Tokens per Minute Rate Limit (thousands): 5K
-Content Filter: DefaultV2
-Enable dynamic quota: Disabled
-1. In the navigation pane on of your azure AI project, in the My Assets section, select the  Models + Endpoints page. 
+- Deployment name: A unique name for your model deployment
+- Deployment type: Standard
+- Model version: Select the default version
+- AI resource: Select the resource created previously
+- Tokens per Minute Rate Limit (thousands): 5K
+- Content Filter: DefaultV2
+- Enable dynamic quota: Disabled
 
-01-manage-deployments.png
+1. In the navigation pane on of your azure AI project, in the **My Assets** section, select the  **Models + Endpoints** page.
 
-2. The model has already been provisioned, in the deployment overview page, select Open in Playground.
+    !!! example ""
+        ![manage-deployments](../img/01-manage-deployments.png)
 
-3. In the Chat Playground page, ensure that your model deployment is selected in the Deployment section.
+2. The model has already been provisioned, in the **deployment overview** page, select **Open in Playground**.
 
-4. In the chat window, enter a query such as What is AI? and view the response.
+3. In the **Chat Playground** page, ensure that your model deployment is selected in the **Deployment** section.
 
+4. In the **chat window**, enter a query such as <mark>What is AI?</mark> and view the response.
 
-01-chat-playground.png
+    !!! example ""
+        ![Chat Playground](../img/01-chat-playground.png)
 
 ---
 
-## Summary:
+## Summary
 
 In this lab step, you have learned about the projects in Azure AI Foundry and explored the gpt-4o-mini Model deployment and tested the response.
+
+---
+<small><b>Source:
+https://app.qa.com/lab/explore-the-components-and-tools-of-azure-ai-foundry/
+</b></small>
