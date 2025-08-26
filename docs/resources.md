@@ -24,3 +24,9 @@ https://microsoftlearning.github.io/mslearn-ai-studio/
 - [Fine-tune a language model](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/05-Finetune-model.html)
 - [Apply content filters to prevent the output of harmful content](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/06-Explore-content-filters.html)
 - [Evaluate generative AI model performance](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/07-Evaluate-prompt-flow.html)
+
+### Other QA Platform labs
+
+- https://app.qa.com/lab/introduction-to-the-openai-chat-completions-api/ (15 mins)
+- https://app.qa.com/lab/image-recognition/ (40 mins)
+- https://app.qa.com/lab/transcribing-audio-files-with-google-cloud-speech-to-text/
