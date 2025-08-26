@@ -1,6 +1,6 @@
 # Trainer Notes
 
-## Day 1
+## Day 1 - Developing Custom Copilots
 
 ### Session 1
 
