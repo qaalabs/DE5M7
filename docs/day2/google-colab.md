@@ -1,5 +1,4 @@
 # Module 7 Day 2 - AI Agents Quick Reference
-**Date:** Tomorrow (5 learners)
 **Focus:** Building AI agents with Google Colab + Gemini API
 
 ---
