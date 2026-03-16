@@ -2,7 +2,8 @@
 
 ## Links
 
-- Google Colab ~ https://colab.research.google.com/
+- Google Colab: https://colab.research.google.com/
+- GitHub Repo: https://github.com/ingwanelabs/emerging-tech
 
 ## QA Platform Labs
 
@@ -16,16 +17,16 @@
  
 ### Lab 3: Use your own data
 - https://bud.sso.app.qa.com/lab/create-a-custom-copilot-that-uses-your-own-data/
-- Takes approximatly ?? minutes
+- Takes approximately ?? minutes
  
 ### Lab 4: Finetune a Model (Up to 2 hours)
 - https://bud.sso.app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-the-azure-ai-foundry/
-- Takes approximatly ?? minutes
+- Takes approximately ?? minutes
 - <mark>Fine Tuning can take 50 mins!</mark>
  
 ### Lab 5: Explore Content Filters
 - https://bud.sso.app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/
-- Takes approximatly 20 minutes
+- Takes approximately 20 minutes
 
 ## MS Learn
 
@@ -45,3 +46,4 @@
 - https://app.qa.com/lab/introduction-to-the-openai-chat-completions-api/ (15 mins)
 - https://app.qa.com/lab/image-recognition/ (40 mins)
 - https://app.qa.com/lab/transcribing-audio-files-with-google-cloud-speech-to-text/
+
