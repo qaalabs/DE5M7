@@ -1,0 +1,823 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>Module 7 Day 2 - AI Agents Quick Reference - Module 7 - Emerging Technologies</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#module-7-day-2-ai-agents-quick-reference" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-header__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Module 7 - Emerging Technologies
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Module 7 Day 2 - AI Agents Quick Reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-nav__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    Module 7 - Emerging Technologies
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agenda
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Agenda
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../agenda/day1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1 - Developing Custom Copilots
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Day 1 - Developing Custom Copilots
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/01-components-and-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hands-on Activity: Exploring Azure AI Studio Interface
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="module-7-day-2-ai-agents-quick-reference">Module 7 Day 2 - AI Agents Quick Reference</h1>
+<p><strong>Focus:</strong> Building AI agents with Google Colab + Gemini API</p>
+<hr>
+<h2 id="learning-objectives">🎯 Learning Objectives</h2>
+<p>By end of day, learners will:
+- Build conversational AI agents from scratch
+- Create specialised data engineering agents
+- Generate code using tool-using agents
+- Understand practical applications in their work</p>
+<hr>
+<h2 id="resources-you-have">📚 Resources You Have</h2>
+<h3 id="jupyter-notebooks-all-ipynb-files">Jupyter Notebooks (all .ipynb files)</h3>
+<ol>
+<li><strong>01-first-llm-call.ipynb</strong> - Session 1</li>
+<li><strong>02-specialized-agents.ipynb</strong> - Session 2  </li>
+<li><strong>03-tool-using-agents.ipynb</strong> - Session 3</li>
+</ol>
+<h3 id="how-to-use-notebooks">How to Use Notebooks</h3>
+<p><strong>Option A - Direct Colab Share (Fastest):</strong>
+1. Upload notebooks to your Colab
+2. Share → Get link → "Anyone with link can view"
+3. Learners: Click link → File → Save a copy in Drive</p>
+<p><strong>Option B - GitHub (Best Practice):</strong>
+1. Push to <code>ingwaneorg/ingwanelabs</code> under <code>module7-ai-agents/</code>
+2. Learners: Colab → File → Open notebook → GitHub tab
+3. Enter: <code>ingwaneorg/ingwanelabs</code>
+4. Select notebook → Save copy</p>
+<hr>
+<h2 id="session-structure">⏰ Session Structure</h2>
+<h3 id="welcome-930-950-20-mins">Welcome (9:30-9:50) - 20 mins</h3>
+<ul>
+<li>Yesterday's debrief (AI Foundry issues)</li>
+<li>Today's plan (hands-on building)</li>
+<li>Show day structure</li>
+<li>Set expectations (free tier API, save notebooks)</li>
+</ul>
+<h3 id="session-1-950-1040-50-mins">Session 1 (9:50-10:40) - 50 mins</h3>
+<p><strong>Goal:</strong> Everyone makes first LLM call and builds conversational agent</p>
+<p><strong>Part 1: Setup (10 mins)</strong>
+- Open Colab
+- Get Gemini API key from aistudio.google.com (FREE, no billing)
+- Store securely in Colab secrets</p>
+<p><strong>Part 2: First LLM Call (15 mins)</strong>
+- Simple API call
+- Everyone succeeds
+- Experiment with different questions</p>
+<p><strong>Part 3: Conversational Agent (25 mins)</strong>
+- Add conversation history
+- Build interactive chat
+- Test memory/context</p>
+<p><strong>Success:</strong> Everyone has working agent</p>
+<h3 id="break-1040-1100">Break (10:40-11:00)</h3>
+<h3 id="session-2-1100-1215-75-mins">Session 2 (11:00-12:15) - 75 mins</h3>
+<p><strong>Goal:</strong> Specialised agents with system prompts</p>
+<p><strong>Part 1: System Prompts (20 mins)</strong>
+- Compare generic vs specialized
+- Show how prompts shape behaviour</p>
+<p><strong>Part 2: Build Your Agent (30 mins)</strong>
+Learners choose one:
+- SQL Query Helper
+- Data Quality Checker
+- ETL Troubleshooting Assistant
+- Database Design Advisor
+- Python Data Processing Helper</p>
+<p><strong>Part 3: Enhance with Examples (25 mins)</strong>
+- Add few-shot examples
+- Compare before/after
+- Test improvements</p>
+<p><strong>Success:</strong> Working specialised agent</p>
+<h3 id="lunch-1215-1315">Lunch (12:15-13:15)</h3>
+<h3 id="session-3-1315-1430-75-mins">Session 3 (13:15-14:30) - 75 mins</h3>
+<p><strong>Goal:</strong> Tool-using agents that generate code</p>
+<p><strong>Part 1: Demo SQL Generator (20 mins)</strong>
+- Show function wrapper around LLM
+- Generate actual SQL code
+- Clean output</p>
+<p><strong>Part 2: Build Your Tool (35 mins)</strong>
+Options:
+- Data Quality Code Generator
+- SQL Query Explainer
+- ETL Pipeline Generator
+- Data Type Converter
+- Test Data Generator</p>
+<p><strong>Part 3: Test &amp; Refine (20 mins)</strong>
+- Real scenarios from work
+- Error handling
+- Production-ready features</p>
+<p><strong>Success:</strong> Working code generator</p>
+<h3 id="break-1430-1450">Break (14:30-14:50)</h3>
+<h3 id="session-4-1450-1550-60-mins">Session 4 (14:50-15:50) - 60 mins</h3>
+<p><strong>Goal:</strong> Advanced features + showcase</p>
+<p><strong>Part 1: Enhancement (30 mins)</strong>
+Learners choose:</p>
+<p><strong>Option A: Multi-Agent System</strong>
+</p><div class="highlight"><pre><span></span><code><span class="c1"># Two agents working together</span>
+<span class="n">generator</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="s2">"Generate SQL queries"</span>
+<span class="p">)</span>
+<span class="n">reviewer</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="s2">"Review and optimize SQL"</span>
+<span class="p">)</span>
+
+<span class="c1"># Workflow</span>
+<span class="n">requirements</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"What query?"</span><span class="p">)</span>
+<span class="n">sql</span> <span class="o">=</span> <span class="n">generator</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">requirements</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+<span class="n">review</span> <span class="o">=</span> <span class="n">reviewer</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Review: </span><span class="si">{</span><span class="n">sql</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</code></pre></div><p></p>
+<p><strong>Option B: RAG Pattern</strong>
+</p><div class="highlight"><pre><span></span><code><span class="c1"># Add context/documentation</span>
+<span class="n">context</span> <span class="o">=</span> <span class="s2">"""Company standards, best practices..."""</span>
+
+<span class="n">system_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"You are X. Follow: </span><span class="si">{</span><span class="n">context</span><span class="si">}</span><span class="s2">"</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span><span class="n">system_instruction</span><span class="o">=</span><span class="n">system_prompt</span><span class="p">)</span>
+</code></pre></div><p></p>
+<p><strong>Option C: Polish Existing</strong>
+- Better error handling
+- Save conversations
+- Help menus
+- Professional interface</p>
+<p><strong>Part 2: Showcase (25 mins)</strong>
+- Each person demos (5 mins × 5 people)
+- Show agent + use case
+- Peer feedback</p>
+<p><strong>Part 3: Reflection (5 mins)</strong>
+- Workplace applications
+- What next?
+- Better than AI Foundry?</p>
+<h3 id="wrap-up-1550-1600-10-mins">Wrap-up (15:50-16:00) - 10 mins</h3>
+<hr>
+<h2 id="key-setup-information">🔑 Key Setup Information</h2>
+<h3 id="gemini-api-setup-free">Gemini API Setup (FREE)</h3>
+<ol>
+<li>Go to: aistudio.google.com</li>
+<li>Sign in with Google account</li>
+<li>Click "Get API key" → "Create API key in new project"</li>
+<li>Copy key (starts with "AIza...")</li>
+<li>In Colab: Key icon (left sidebar) → Add secret</li>
+<li>Name: <code>GEMINI_API_KEY</code></li>
+<li>Value: paste key</li>
+<li>Enable notebook access</li>
+</ol>
+<p><strong>Important:</strong> 
+- NO credit card needed
+- NO billing setup needed
+- Free tier: 60 requests/min, 1500/day
+- Perfect for classroom use</p>
+<h3 id="cost-if-you-use-your-own-key">Cost If You Use Your Own Key</h3>
+<ul>
+<li>With 5 learners, moderate usage: £2-5 for whole day</li>
+<li>Gemini Flash is cheapest, perfectly adequate</li>
+<li>You can monitor usage in real-time</li>
+</ul>
+<hr>
+<h2 id="teaching-tips">💡 Teaching Tips</h2>
+<h3 id="why-this-works-better-than-ai-foundry">Why This Works Better Than AI Foundry</h3>
+<ul>
+<li>Hands-on building vs passive watching</li>
+<li>Everyone creates something tangible</li>
+<li>No technical barriers ("didn't load")</li>
+<li>Feels cutting-edge and exciting</li>
+<li>Aligns with learner-centred principles</li>
+</ul>
+<h3 id="engagement-strategies">Engagement Strategies</h3>
+<ul>
+<li>Start each session with working demo</li>
+<li>Give time to experiment</li>
+<li>Real scenarios from their work</li>
+<li>Build → Test → Improve cycle</li>
+<li>Peer sharing at end</li>
+</ul>
+<h3 id="common-issues-solutions">Common Issues &amp; Solutions</h3>
+<p><strong>"I can't get the API key"</strong>
+- Walk through together on screen share
+- Check they're signed into correct Google account</p>
+<p><strong>"My code doesn't run"</strong>
+- Check they saved a copy (not viewing original)
+- Verify API key secret is enabled
+- Run cells in order</p>
+<p><strong>"I don't know what to build"</strong>
+- Provide clear options/templates
+- Connect to their actual work
+- Start simple, add complexity</p>
+<p><strong>"API calls are slow"</strong>
+- Normal - it's calling external service
+- Free tier can have rate limits
+- Have them work on prompts while waiting</p>
+<hr>
+<h2 id="learning-principles-coverage">📊 Learning Principles Coverage</h2>
+<ol>
+<li><strong>Learner-centred</strong> ✓</li>
+<li>They choose which agent to build</li>
+<li>Their work scenarios</li>
+<li>
+<p>Self-paced within structure</p>
+</li>
+<li>
+<p><strong>Stretch and challenge</strong> ✓</p>
+</li>
+<li>Move from simple → complex</li>
+<li>Production-ready tools</li>
+<li>
+<p>Advanced patterns in Session 4</p>
+</li>
+<li>
+<p><strong>Assessment for learning</strong> ✓</p>
+</li>
+<li>Working agents = tangible progress</li>
+<li>Each session builds on last</li>
+<li>
+<p>Showcase demonstrates mastery</p>
+</li>
+<li>
+<p><strong>Applied connections</strong> ✓</p>
+</li>
+<li>Real data engineering tasks</li>
+<li>Workplace scenarios</li>
+<li>
+<p>Immediately useful tools</p>
+</li>
+<li>
+<p><strong>Recognising differences</strong> ✓</p>
+</li>
+<li>Multiple agent options</li>
+<li>Choose complexity level</li>
+<li>
+<p>Support individual needs</p>
+</li>
+<li>
+<p><strong>Professional etiquette</strong> ✓</p>
+</li>
+<li>Production-ready code</li>
+<li>Best practices</li>
+<li>Professional workflows</li>
+</ol>
+<hr>
+<h2 id="success-criteria">🎯 Success Criteria</h2>
+<h3 id="by-end-of-day-2">By End of Day 2:</h3>
+<ul>
+<li>✓ Every learner has working Gemini API access</li>
+<li>✓ Everyone built at least 3 agents</li>
+<li>✓ Each person created code-generating tool</li>
+<li>✓ Learners can explain how agents work</li>
+<li>✓ Can articulate workplace applications</li>
+</ul>
+<h3 id="red-flags">Red Flags:</h3>
+<ul>
+<li>❌ Learners watching you instead of building</li>
+<li>❌ Technical barriers preventing progress</li>
+<li>❌ No tangible outputs by end of sessions</li>
+<li>❌ Can't explain what they built</li>
+</ul>
+<hr>
+<h2 id="pivot-options">🔄 Pivot Options</h2>
+<h3 id="if-moving-too-fast">If Moving Too Fast:</h3>
+<ul>
+<li>Spend more time in Session 1</li>
+<li>Skip advanced features in Session 4</li>
+<li>More time for testing/refinement</li>
+</ul>
+<h3 id="if-moving-too-slow">If Moving Too Slow:</h3>
+<ul>
+<li>Provide more complete starter code</li>
+<li>Reduce number of agent options</li>
+<li>Combine Sessions 3 &amp; 4</li>
+</ul>
+<h3 id="if-api-issues">If API Issues:</h3>
+<ul>
+<li>Use one shared key (your paid account)</li>
+<li>Reduce API calls, more discussion</li>
+<li>Focus on understanding concepts</li>
+</ul>
+<hr>
+<h2 id="homeworkfollow-up">📝 Homework/Follow-up</h2>
+<p><strong>Encourage learners to:</strong>
+1. Save all notebooks to Drive
+2. Continue experimenting with free tier
+3. Build agent for actual work task
+4. Share with team members</p>
+<p><strong>Next module connection:</strong>
+- These skills apply to any AI API
+- Understanding of LLM capabilities
+- Prompt engineering fundamentals
+- Production tool building</p>
+<hr>
+<h2 id="to-continue-in-new-chat">🚀 To Continue in New Chat</h2>
+<p><strong>If this chat fills up, start new chat with:</strong></p>
+<p>"I'm teaching Module 7 Day 2 on AI Agents for data engineering apprentices. I have three Colab notebooks ready:
+- 01-first-llm-call.ipynb
+- 02-specialized-agents.ipynb<br>
+- 03-tool-using-agents.ipynb</p>
+<p>I need help with [specific question]. Here's my session structure:
+- 9:30-9:50: Welcome
+- 9:50-10:40: Session 1 (50 mins)
+- 11:00-12:15: Session 2 (75 mins)
+- 13:15-14:30: Session 3 (75 mins)
+- 14:50-15:50: Session 4 (60 mins)</p>
+<p>Can you help me with [specific need]?"</p>
+<hr>
+<h2 id="emergency-contacts">📞 Emergency Contacts</h2>
+<p><strong>If completely stuck:</strong>
+- Google Gemini API docs: ai.google.dev
+- Colab help: Research.google.com/colaboratory
+- Your GitHub repo: github.com/ingwaneorg/ingwanelabs</p>
+<p><strong>Backup plan if Gemini unavailable:</strong>
+- OpenAI API (but requires billing)
+- Anthropic Claude API (same)
+- Focus on concepts, manual demos</p>
+<hr>
+<h2 id="pre-session-checklist">✅ Pre-Session Checklist</h2>
+<p><strong>Tonight:</strong>
+- [ ] Upload notebooks to Colab OR push to GitHub
+- [ ] Get share links OR verify GitHub paths
+- [ ] Test one notebook yourself with your API key
+- [ ] Prepare day structure slide/doc
+- [ ] Have backup examples ready</p>
+<p><strong>Tomorrow morning (before 9:30):</strong>
+- [ ] Share notebook links in chat
+- [ ] Have aistudio.google.com ready to show
+- [ ] Test screen share works
+- [ ] Colab open in your browser
+- [ ] Example API key setup ready</p>
+<hr>
+<h2 id="remember">🎉 Remember</h2>
+<p><strong>This will work because:</strong>
+- Colab removes technical barriers
+- Free API removes cost barriers
+- Hands-on building drives engagement
+- Immediate, tangible results
+- Genuinely useful for their work</p>
+<p><strong>You've got this!</strong></p>
+<p>The notebooks are solid, the structure is clear, and with 5 learners you can give individual attention when needed.</p>
+<p><strong>Most important:</strong> Let them BUILD. Resist urge to demo too much. Get them coding in first 20 minutes and keep them building all day.</p>
+<p>Good luck! 🚀</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.integrate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
