@@ -4,6 +4,7 @@
 
 - Google Colab: https://colab.research.google.com/
 - GitHub Repo: https://github.com/ingwanelabs/emerging-tech
+- Google AI Studio: https://aistudio.google.com
 
 ## QA Platform Labs
 
