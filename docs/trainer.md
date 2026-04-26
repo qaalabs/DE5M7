@@ -22,6 +22,7 @@
 ### Session 4
 
 - **Practice**: [Lab 4 ~ Create Custom Copilot with Own Data](labs/04-create-custom-copilot.md)
+- **Practice**: [Lab 5 ~ Content Filters in AI Foundry](labs/05-content-filters.md)
 
 ---
 

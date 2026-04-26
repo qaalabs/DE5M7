@@ -12,6 +12,7 @@ nav = [
     {"Lab 2 ~ Model Selection and Deployment" = "labs/02-explore-deploy-chat.md"},
     {"Lab 3 ~ Applied OpenAI Prompt Engineering" = "labs/03-openai-prompt.md"},
     {"Lab 4 ~ Create Custom Copilot with Own Data" = "labs/04-create-custom-copilot.md"},
+    {"Lab 5 ~ Content Filters in AI Foundry" = "labs/05-content-filters.md"},
   ]},
   {"Resources" = "resources.md"},
 ]

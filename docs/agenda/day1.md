@@ -27,6 +27,7 @@
 ## Session 4
 
 - `14:50` **Practice**: [Lab 4 ~ Create Custom Copilot with Own Data](../labs/04-create-custom-copilot.md) (50 mins)
+- `15:40` **Practice**: [Lab 5 ~ Content Filters in AI Foundry](../labs/05-content-filters.md) (10 mins)
 
 ## 🎁 Wrap
 
