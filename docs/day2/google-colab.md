@@ -313,26 +313,6 @@ model = genai.GenerativeModel(system_instruction=system_prompt)
 
 ---
 
-## 🚀 To Continue in New Chat
-
-**If this chat fills up, start new chat with:**
-
-"I'm teaching Module 7 Day 2 on AI Agents for data engineering apprentices. I have three Colab notebooks ready:
-- 01-first-llm-call.ipynb
-- 02-specialized-agents.ipynb  
-- 03-tool-using-agents.ipynb
-
-I need help with [specific question]. Here's my session structure:
-- 9:30-9:50: Welcome
-- 9:50-10:40: Session 1 (50 mins)
-- 11:00-12:15: Session 2 (75 mins)
-- 13:15-14:30: Session 3 (75 mins)
-- 14:50-15:50: Session 4 (60 mins)
-
-Can you help me with [specific need]?"
-
----
-
 ## 📞 Emergency Contacts
 
 **If completely stuck:**
