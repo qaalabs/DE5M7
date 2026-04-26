@@ -4,24 +4,24 @@
 
 ### Session 1
 
-- LESSON1
-- [Hands-on Activity: Exploring Azure AI Studio Interface](labs/01-components-and-tools.md)
+- 1. Intro to Azure AI Studio & Custom Copilots
+- **Practice**: [Lab 1 ~ Exploring Components of Azure AI Foundry](labs/01-components-and-tools.md)
 
 ### Session 2
 
-- LESSON2
-- LAB2
+- 2. Configuring Model Deployment & Implementing Responsible AI
+- **Practice**: [Lab 2 ~ Model Selection and Deployment](labs/02-explore-deploy-chat.md)
 
 ### Session 3
 
-- PROMPT
-- LAB2A
-- LESSON3
-- LESSON4
+- Prompt Engineering & System Messages
+- **Practice**: [Lab 3 ~ Applied OpenAI Prompt Engineering](labs/03-openai-prompt.md)
+- 3. Developing Custom Copilots with Prompt Flow
+- 4. Grounding Copilots with Custom Data
 
 ### Session 4
 
-- LAB4
+- **Practice**: [Lab 4 ~ Create Custom Copilot with Own Data](labs/04-create-custom-copilot.md)
 
 ---
 
