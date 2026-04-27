@@ -6,6 +6,10 @@
       
       
       
+        <link rel="prev" href="../02-explore-deploy-chat/">
+      
+      
+        <link rel="next" href="../04-create-custom-copilot/">
       
       
         
@@ -16,7 +20,7 @@
     
     
       
-        <title>04 fine tune a model - Module 7 - Emerging Technologies</title>
+        <title>Lab 3 ~ OpenAI Prompt Engineering - Module 7 - Emerging Technologies</title>
       
     
     
@@ -66,6 +70,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#lab-3-applied-openai-prompt-engineering" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -98,7 +107,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              04 fine tune a model
+              Lab 3 ~ OpenAI Prompt Engineering
             
           </span>
         </div>
@@ -302,18 +311,20 @@
       
   
   
+    
   
   
+  
     
     
     
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
@@ -334,7 +345,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
@@ -359,7 +370,177 @@
   <span class="md-ellipsis">
     
   
-    Hands-on Activity: Exploring Azure AI Studio Interface
+    Lab 1 ~ Exploring Azure AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-explore-deploy-chat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2 ~ Model Selection &amp; Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3 ~ OpenAI Prompt Engineering
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3 ~ OpenAI Prompt Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning objectives
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-create-custom-copilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4 ~ Custom Copilot with Own Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-content-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 ~ Content Filters in AI Foundry
   
 
     
@@ -424,9 +605,21 @@
 
 
 
-  <h1>04 fine tune a model</h1>
-
-
+<h1 id="lab-3-applied-openai-prompt-engineering">Lab 3 ~ Applied OpenAI Prompt Engineering</h1>
+<p>Prompt engineering develops prompts to obtain better results from large language models (LLMs), such as OpenAI's GPT-4. This lab illustrates several prompt engineering tactics that can be used to improve the quality of the results obtained from the OpenAI Chat Completions API. The goal of this lab is to put you in a position to apply prompt engineering to your specific use cases of LLMs.</p>
+<p>This lab is built around the application of AI in content categorization. Specifically, given a piece of content, use AI to assign a category to it from a list of possible categories.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<p><strong>Upon completion of this intermediate-level lab, you will be able to:</strong></p>
+<ul>
+<li>Understand how to apply prompt engineering in practice</li>
+<li>Demonstrate how to use the OpenAI Chat Completions API to perform content categorization</li>
+<li>Apply one-shot and few-shot learning to improve the quality of the results obtained from LLMs</li>
+</ul>
+<p>This lab takes approximately <strong>15</strong> minutes to complete.</p>
+<div class="admonition info">
+<p class="admonition-title">For this lab you need to navigate to QA Platform and login using the credentials provided</p>
+</div>
+<p><a href="https://bud.sso.app.qa.com/lab/applied-openai-prompt-engineering/">https://bud.sso.app.qa.com/lab/applied-openai-prompt-engineering/</a></p>
 
 
 

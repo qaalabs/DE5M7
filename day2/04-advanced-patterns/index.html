@@ -1,0 +1,1199 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>Module 7 - AI Agents for Data Engineering - Module 7 - Emerging Technologies</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#module-7-ai-agents-for-data-engineering" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-header__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Module 7 - Emerging Technologies
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Module 7 - AI Agents for Data Engineering
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-nav__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    Module 7 - Emerging Technologies
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agenda
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Agenda
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../agenda/day1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1 - Developing Custom Copilots
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Day 1 - Developing Custom Copilots
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/01-components-and-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 1 ~ Exploring Azure AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/02-explore-deploy-chat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2 ~ Model Selection &amp; Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/03-openai-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3 ~ OpenAI Prompt Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/04-create-custom-copilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4 ~ Custom Copilot with Own Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/05-content-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 ~ Content Filters in AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="module-7-ai-agents-for-data-engineering">Module 7 - AI Agents for Data Engineering</h1>
+<h1 id="session-4-advanced-patterns-showcase">Session 4: Advanced Patterns &amp; Showcase</h1>
+<h2 id="what-were-building-today">What We're Building Today</h2>
+<p>You've built conversational agents, specialised agents, and tool-using agents. Now we're taking it further with advanced patterns.</p>
+<p><strong>By the end of this session:</strong>
+- ✓ Understand multi-agent systems (agents working together)
+- ✓ Implement RAG patterns (agents with context/documentation)
+- ✓ Polish your agents for production use
+- ✓ Showcase your work to peers</p>
+<hr>
+<h2 id="quick-recap-your-journey-so-far">Quick Recap: Your Journey So Far</h2>
+<p><strong>Session 1:</strong> First LLM call → Conversational agent<br>
+<strong>Session 2:</strong> System prompts → Specialised agents<br>
+<strong>Session 3:</strong> Tool-using agents → Code generators  </p>
+<p><strong>Today:</strong> Advanced patterns → Production-ready systems</p>
+<hr>
+<h2 id="part-1-choose-your-path">Part 1: Choose Your Path</h2>
+<p>You have three options for today. Pick the one that interests you most or would be most useful for your work.</p>
+<h3 id="option-a-multi-agent-systems">Option A: Multi-Agent Systems</h3>
+<p><strong>What:</strong> Two or more agents working together on a task<br>
+<strong>Example:</strong> One agent generates SQL, another reviews and optimises it<br>
+<strong>Use case:</strong> Complex workflows requiring different expertise  </p>
+<h3 id="option-b-rag-pattern-retrieval-augmented-generation">Option B: RAG Pattern (Retrieval-Augmented Generation)</h3>
+<p><strong>What:</strong> Agents with access to specific documentation/context<br>
+<strong>Example:</strong> Agent that follows your company's coding standards<br>
+<strong>Use case:</strong> Consistent outputs based on your rules/documentation  </p>
+<h3 id="option-c-production-polish">Option C: Production Polish</h3>
+<p><strong>What:</strong> Make your existing agents production-ready<br>
+<strong>Example:</strong> Add error handling, logging, save conversations<br>
+<strong>Use case:</strong> Deploy agents for actual team use  </p>
+<p><strong>Make your choice and continue to the relevant section below!</strong></p>
+<hr>
+<div class="highlight"><pre><span></span><code><span class="c1"># Setup - run this first regardless of which path you choose</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">google.colab</span><span class="w"> </span><span class="kn">import</span> <span class="n">userdata</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">google.generativeai</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">genai</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">display</span>
+
+<span class="n">genai</span><span class="o">.</span><span class="n">configure</span><span class="p">(</span><span class="n">api_key</span><span class="o">=</span><span class="n">userdata</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'GEMINI_API_KEY'</span><span class="p">))</span>
+
+<span class="c1"># Gemini with Gemma 3 model as a backup</span>
+<span class="c1">#LLM_MODEL = 'models/gemma-3-12b-it'</span>
+<span class="n">LLM_MODEL</span> <span class="o">=</span> <span class="s1">'gemini-2.5-flash-lite'</span>
+<span class="n">TEMPERATURE</span> <span class="o">=</span> <span class="mf">0.7</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Setup complete! Choose your path below."</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h1 id="option-a-multi-agent-systems_1">OPTION A: Multi-Agent Systems</h1>
+<h2 id="concept-agents-working-together">Concept: Agents Working Together</h2>
+<p>Instead of one agent doing everything, we create specialised agents that collaborate:
+- <strong>Agent 1:</strong> Generates initial solution
+- <strong>Agent 2:</strong> Reviews and improves it
+- <strong>Agent 3:</strong> Validates or tests it (optional)</p>
+<p>This mirrors real team workflows!</p>
+<hr>
+<h2 id="example-sql-generator-reviewer">Example: SQL Generator + Reviewer</h2>
+<p>Let's build a two-agent system for SQL query generation.</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Agent 1: SQL Generator</span>
+<span class="n">generator_prompt</span> <span class="o">=</span> <span class="s2">"""You are a SQL Query Generator.</span>
+
+<span class="s2">Your job:</span>
+<span class="s2">- Generate SQL queries from natural language requirements</span>
+<span class="s2">- Use standard SQL syntax</span>
+<span class="s2">- Keep queries simple and readable</span>
+<span class="s2">- Output ONLY the SQL query, no explanations</span>
+<span class="s2">"""</span>
+
+<span class="n">generator</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">generator_prompt</span>
+<span class="p">)</span>
+
+<span class="c1"># Agent 2: SQL Reviewer/Optimiser</span>
+<span class="n">reviewer_prompt</span> <span class="o">=</span> <span class="s2">"""You are a SQL Query Optimisation Expert.</span>
+
+<span class="s2">Your job:</span>
+<span class="s2">- Review SQL queries for performance issues</span>
+<span class="s2">- Suggest specific improvements</span>
+<span class="s2">- Identify missing indexes</span>
+<span class="s2">- Recommend better approaches</span>
+
+<span class="s2">Output format:</span>
+<span class="s2">1. Issues found (if any)</span>
+<span class="s2">2. Optimised query (if improvements needed)</span>
+<span class="s2">3. Explanation of changes</span>
+
+<span class="s2">If the query is already optimal, say "Query looks good!"</span>
+<span class="s2">"""</span>
+
+<span class="n">reviewer</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">reviewer_prompt</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Two-agent system created!"</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1"># The multi-agent workflow</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">generate_and_review_sql</span><span class="p">(</span><span class="n">requirements</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Two-step process: Generate → Review</span>
+<span class="sd">    """</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"🔄 Step 1: Generating SQL...</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="c1"># Agent 1: Generate</span>
+    <span class="n">generated_sql</span> <span class="o">=</span> <span class="n">generator</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">requirements</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+    <span class="n">generated_sql</span> <span class="o">=</span> <span class="n">generated_sql</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```sql'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"📝 Generated SQL:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">generated_sql</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">🔄 Step 2: Reviewing and optimising...</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="c1"># Agent 2: Review</span>
+    <span class="n">review</span> <span class="o">=</span> <span class="n">reviewer</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s2">"Review this SQL query:</span><span class="se">\n\n</span><span class="si">{</span><span class="n">generated_sql</span><span class="si">}</span><span class="s2">"</span>
+    <span class="p">)</span><span class="o">.</span><span class="n">text</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"🔍 Review Results:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+    <span class="c1">#print(review)</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">review</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">generated_sql</span><span class="p">,</span> <span class="n">review</span>
+
+<span class="c1"># Test it</span>
+<span class="n">requirements</span> <span class="o">=</span> <span class="s2">"""</span>
+<span class="s2">Get all orders from the last 30 days where the total is greater than £1000,</span>
+<span class="s2">showing customer name, order date, and total amount.</span>
+<span class="s2">Tables: orders (order_id, customer_id, order_date, total_amount)</span>
+<span class="s2">        customers (customer_id, customer_name)</span>
+<span class="s2">"""</span>
+
+<span class="n">sql</span><span class="p">,</span> <span class="n">review</span> <span class="o">=</span> <span class="n">generate_and_review_sql</span><span class="p">(</span><span class="n">requirements</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="activity-build-your-multi-agent-system">🎯 Activity: Build Your Multi-Agent System</h3>
+<p><strong>Options:</strong>
+1. <strong>Data Quality:</strong> Generator creates validation rules → Reviewer suggests improvements
+2. <strong>ETL Pipeline:</strong> Designer creates pipeline → Validator checks for issues
+3. <strong>Code Review:</strong> Generator writes code → Reviewer finds bugs/improvements
+4. <strong>Documentation:</strong> Generator writes docs → Editor improves clarity</p>
+<p>Build your system below:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># YOUR MULTI-AGENT SYSTEM</span>
+<span class="c1"># Agent 1: [YOUR FIRST AGENT]</span>
+
+<span class="n">agent1_prompt</span> <span class="o">=</span> <span class="s2">"""[YOUR AGENT 1 SYSTEM PROMPT]</span>
+<span class="s2">"""</span>
+
+<span class="n">agent1</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">agent1_prompt</span>
+<span class="p">)</span>
+
+<span class="c1"># Agent 2: [YOUR SECOND AGENT]</span>
+
+<span class="n">agent2_prompt</span> <span class="o">=</span> <span class="s2">"""[YOUR AGENT 2 SYSTEM PROMPT]</span>
+<span class="s2">"""</span>
+
+<span class="n">agent2</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">agent2_prompt</span>
+<span class="p">)</span>
+
+<span class="c1"># Your workflow function</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">my_multi_agent_workflow</span><span class="p">(</span><span class="n">input_data</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    [DESCRIBE YOUR WORKFLOW]</span>
+<span class="sd">    """</span>
+    <span class="c1"># Step 1: Agent 1</span>
+    <span class="n">result1</span> <span class="o">=</span> <span class="n">agent1</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">input_data</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Agent 1 Output:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">result1</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="c1"># Step 2: Agent 2</span>
+    <span class="n">result2</span> <span class="o">=</span> <span class="n">agent2</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Process this: </span><span class="si">{</span><span class="n">result1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Agent 2 Output:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">result2</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">result1</span><span class="p">,</span> <span class="n">result2</span>
+
+<span class="c1"># Test it</span>
+<span class="c1"># my_multi_agent_workflow("YOUR TEST INPUT")</span>
+</code></pre></div>
+<hr>
+<h1 id="option-b-rag-pattern-context-aware-agents">OPTION B: RAG Pattern (Context-Aware Agents)</h1>
+<h2 id="concept-agents-with-documentation">Concept: Agents with Documentation</h2>
+<p>RAG = Retrieval-Augmented Generation</p>
+<p>Instead of the agent using only its training, we give it:
+- Your company's coding standards
+- Your database schema documentation
+- Your team's best practices
+- Specific examples from your work</p>
+<p><strong>Result:</strong> Consistent, context-aware responses</p>
+<hr>
+<h2 id="example-sql-generator-with-company-standards">Example: SQL Generator with Company Standards</h2>
+<div class="highlight"><pre><span></span><code><span class="c1"># Define your company/team standards</span>
+<span class="n">company_standards</span> <span class="o">=</span> <span class="s2">"""</span>
+<span class="s2">## Database Coding Standards</span>
+
+<span class="s2">### Naming Conventions:</span>
+<span class="s2">- Table names: plural, lowercase with underscores (e.g., customer_orders)</span>
+<span class="s2">- Primary keys: table_name_id (e.g., customer_id)</span>
+<span class="s2">- Foreign keys: referenced_table_id (e.g., customer_id)</span>
+<span class="s2">- Indexes: idx_table_column (e.g., idx_orders_date)</span>
+
+<span class="s2">### Query Standards:</span>
+<span class="s2">- Always use explicit column names (never SELECT *)</span>
+<span class="s2">- Use table aliases for JOINs (short, meaningful)</span>
+<span class="s2">- Include WHERE clause comments for complex logic</span>
+<span class="s2">- All timestamps in UTC</span>
+<span class="s2">- Use ANSI SQL standard syntax</span>
+
+<span class="s2">### Performance:</span>
+<span class="s2">- Avoid leading wildcards in LIKE (e.g., '%text')</span>
+<span class="s2">- Use EXISTS instead of IN for subqueries</span>
+<span class="s2">- Always include LIMIT for development queries</span>
+
+<span class="s2">### Data Types:</span>
+<span class="s2">- Strings: VARCHAR(255) for names, TEXT for long content</span>
+<span class="s2">- Timestamps: TIMESTAMP WITH TIME ZONE</span>
+<span class="s2">- Money: DECIMAL(10,2)</span>
+<span class="s2">"""</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Company standards loaded"</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1"># Create agent with context</span>
+<span class="n">rag_system_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""You are a SQL Query Generator that follows strict company standards.</span>
+
+<span class="s2">ALWAYS follow these standards:</span>
+<span class="si">{</span><span class="n">company_standards</span><span class="si">}</span>
+
+<span class="s2">When generating queries:</span>
+<span class="s2">1. Apply naming conventions</span>
+<span class="s2">2. Follow query standards</span>
+<span class="s2">3. Implement performance best practices</span>
+<span class="s2">4. Use correct data types</span>
+
+<span class="s2">If requirements conflict with standards, explain the issue and suggest alternatives.</span>
+<span class="s2">"""</span>
+
+<span class="n">rag_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">rag_system_prompt</span>
+<span class="p">)</span>
+
+<span class="c1"># Test it</span>
+<span class="n">requirements</span> <span class="o">=</span> <span class="s2">"Get all customers who placed orders in the last week"</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">rag_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">requirements</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Query Following Company Standards:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="notice-the-difference">Notice the Difference?</h3>
+<p>The agent now:
+- Uses your naming conventions
+- Follows your query standards
+- Applies your performance rules
+- Generates consistent, compliant code</p>
+<hr>
+<h2 id="activity-build-your-rag-agent">🎯 Activity: Build Your RAG Agent</h2>
+<p><strong>Create context documentation for:</strong>
+1. Your team's Python coding standards
+2. Your database schema (table names, relationships)
+3. Your ETL pipeline patterns
+4. Your data quality rules</p>
+<p>Then build an agent that uses it:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># YOUR CONTEXT/DOCUMENTATION</span>
+<span class="n">my_context</span> <span class="o">=</span> <span class="s2">"""</span>
+<span class="s2">[ADD YOUR TEAM'S STANDARDS, SCHEMAS, OR BEST PRACTICES HERE]</span>
+
+<span class="s2">Examples:</span>
+<span class="s2">- Database schema</span>
+<span class="s2">- Coding conventions</span>
+<span class="s2">- Common patterns</span>
+<span class="s2">- Examples of good code</span>
+<span class="s2">"""</span>
+
+<span class="c1"># YOUR RAG AGENT</span>
+<span class="n">my_rag_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""You are a [YOUR AGENT TYPE].</span>
+
+<span class="s2">You MUST follow these standards:</span>
+<span class="si">{</span><span class="n">my_context</span><span class="si">}</span>
+
+<span class="s2">[YOUR ADDITIONAL INSTRUCTIONS]</span>
+<span class="s2">"""</span>
+
+<span class="n">my_rag_agent</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">my_rag_prompt</span>
+<span class="p">)</span>
+
+<span class="c1"># Test it</span>
+<span class="n">test_input</span> <span class="o">=</span> <span class="s2">"[YOUR TEST REQUEST]"</span>
+<span class="n">response</span> <span class="o">=</span> <span class="n">my_rag_agent</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">test_input</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+</code></pre></div>
+<hr>
+<h1 id="option-c-production-polish_1">OPTION C: Production Polish</h1>
+<h2 id="making-agents-production-ready">Making Agents Production-Ready</h2>
+<p>Your agents work, but are they ready for real use? Let's add:
+1. Error handling
+2. Input validation
+3. Conversation logging
+4. Help menus
+5. Save/load functionality</p>
+<hr>
+<h2 id="example-production-ready-sql-generator">Example: Production-Ready SQL Generator</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">ProductionSQLGenerator</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Production-ready SQL generator with error handling and logging.</span>
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">system_prompt</span> <span class="o">=</span> <span class="s2">"""You are a SQL Query Generator.</span>
+<span class="s2">        Generate ONLY SQL queries with no explanations.</span>
+<span class="s2">        Use standard SQL syntax."""</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+            <span class="n">LLM_MODEL</span><span class="p">,</span>
+            <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+            <span class="n">system_instruction</span><span class="o">=</span><span class="n">system_prompt</span>
+        <span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">history</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">generate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">requirements</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Generate SQL with error handling and logging.</span>
+<span class="sd">        """</span>
+        <span class="c1"># Validate input</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">requirements</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">requirements</span><span class="o">.</span><span class="n">strip</span><span class="p">())</span> <span class="o">&lt;</span> <span class="mi">5</span><span class="p">:</span>
+            <span class="k">return</span> <span class="p">{</span><span class="s2">"error"</span><span class="p">:</span> <span class="s2">"Requirements too short. Please provide more details."</span><span class="p">}</span>
+
+        <span class="k">try</span><span class="p">:</span>
+            <span class="c1"># Generate query</span>
+            <span class="n">response</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">requirements</span><span class="p">)</span>
+            <span class="n">sql</span> <span class="o">=</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+            <span class="n">sql</span> <span class="o">=</span> <span class="n">sql</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```sql'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+            <span class="c1"># Log to history</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">history</span><span class="o">.</span><span class="n">append</span><span class="p">({</span>
+                <span class="s2">"timestamp"</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">()</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(),</span>
+                <span class="s2">"requirements"</span><span class="p">:</span> <span class="n">requirements</span><span class="p">,</span>
+                <span class="s2">"sql"</span><span class="p">:</span> <span class="n">sql</span>
+            <span class="p">})</span>
+
+            <span class="k">return</span> <span class="p">{</span><span class="s2">"success"</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">"sql"</span><span class="p">:</span> <span class="n">sql</span><span class="p">}</span>
+
+        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+            <span class="n">error_msg</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"Generation failed: </span><span class="si">{</span><span class="nb">str</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">history</span><span class="o">.</span><span class="n">append</span><span class="p">({</span>
+                <span class="s2">"timestamp"</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">()</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(),</span>
+                <span class="s2">"requirements"</span><span class="p">:</span> <span class="n">requirements</span><span class="p">,</span>
+                <span class="s2">"error"</span><span class="p">:</span> <span class="n">error_msg</span>
+            <span class="p">})</span>
+            <span class="k">return</span> <span class="p">{</span><span class="s2">"error"</span><span class="p">:</span> <span class="n">error_msg</span><span class="p">}</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">show_history</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Show last n queries.</span>
+<span class="sd">        """</span>
+        <span class="n">recent</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">history</span><span class="p">[</span><span class="o">-</span><span class="n">n</span><span class="p">:]</span>
+        <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">entry</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">recent</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">. </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="s1">'timestamp'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Requirements: </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="s1">'requirements'</span><span class="p">][:</span><span class="mi">50</span><span class="p">]</span><span class="si">}</span><span class="s2">..."</span><span class="p">)</span>
+            <span class="k">if</span> <span class="s1">'sql'</span> <span class="ow">in</span> <span class="n">entry</span><span class="p">:</span>
+                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"SQL: </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="s1">'sql'</span><span class="p">][:</span><span class="mi">80</span><span class="p">]</span><span class="si">}</span><span class="s2">..."</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Error: </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="s1">'error'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">save_history</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">filename</span><span class="o">=</span><span class="s2">"sql_history.json"</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Save conversation history to file.</span>
+<span class="sd">        """</span>
+        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">filename</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+            <span class="n">json</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">history</span><span class="p">,</span> <span class="n">f</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✓ History saved to </span><span class="si">{</span><span class="n">filename</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="c1"># Create and test</span>
+<span class="n">generator</span> <span class="o">=</span> <span class="n">ProductionSQLGenerator</span><span class="p">()</span>
+
+<span class="c1"># Test 1: Valid request</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">generator</span><span class="o">.</span><span class="n">generate</span><span class="p">(</span><span class="s2">"Get all active customers from London"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'success'</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Generated SQL:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">[</span><span class="s1">'sql'</span><span class="p">])</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"✗ Error:"</span><span class="p">,</span> <span class="n">result</span><span class="p">[</span><span class="s1">'error'</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="s2">"="</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="c1"># Test 2: Invalid request</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">generator</span><span class="o">.</span><span class="n">generate</span><span class="p">(</span><span class="s2">"sql"</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'success'</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Generated SQL:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">[</span><span class="s1">'sql'</span><span class="p">])</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"✗ Error:"</span><span class="p">,</span> <span class="n">result</span><span class="p">[</span><span class="s1">'error'</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="s2">"="</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="c1"># Show history</span>
+<span class="n">generator</span><span class="o">.</span><span class="n">show_history</span><span class="p">()</span>
+</code></pre></div>
+<h3 id="production-features-added">Production Features Added:</h3>
+<p>✓ Input validation<br>
+✓ Error handling with try/except<br>
+✓ Conversation history logging<br>
+✓ History viewing<br>
+✓ Save to file capability  </p>
+<hr>
+<h2 id="activity-polish-your-agent">🎯 Activity: Polish Your Agent</h2>
+<p>Take one of your agents from Sessions 1-3 and add production features:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># YOUR PRODUCTION-READY AGENT CLASS</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MyProductionAgent</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    [DESCRIBE YOUR AGENT]</span>
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Your system prompt</span>
+        <span class="n">system_prompt</span> <span class="o">=</span> <span class="s2">"""[YOUR PROMPT]"""</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+            <span class="n">LLM_MODEL</span><span class="p">,</span>
+            <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+            <span class="n">system_instruction</span><span class="o">=</span><span class="n">system_prompt</span>
+        <span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">history</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">process</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_data</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Main processing function with error handling.</span>
+<span class="sd">        """</span>
+        <span class="c1"># TODO: Add input validation</span>
+
+        <span class="k">try</span><span class="p">:</span>
+            <span class="c1"># TODO: Call your model</span>
+            <span class="c1"># TODO: Log to history</span>
+            <span class="c1"># TODO: Return result</span>
+            <span class="k">pass</span>
+        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+            <span class="c1"># TODO: Handle errors</span>
+            <span class="k">pass</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">show_history</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Show recent history"""</span>
+        <span class="c1"># TODO: Implement</span>
+        <span class="k">pass</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">save_history</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">filename</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Save to file"""</span>
+        <span class="c1"># TODO: Implement</span>
+        <span class="k">pass</span>
+
+<span class="c1"># Test your production agent</span>
+<span class="c1"># agent = MyProductionAgent()</span>
+<span class="c1"># result = agent.process("test input")</span>
+</code></pre></div>
+<hr>
+<h1 id="part-2-showcase-25-minutes">Part 2: Showcase (25 minutes)</h1>
+<h2 id="preparation-5-minutes">Preparation (5 minutes)</h2>
+<p><strong>Prepare to demonstrate:</strong>
+1. What you built today
+2. One specific use case
+3. A live demo</p>
+<p><strong>Structure your demo:</strong>
+- Name your agent (30 seconds)
+- Explain what it does (1 minute)
+- Show it working (2 minutes)
+- Explain workplace application (1 minute)
+- Questions from peers (30 seconds)</p>
+<p><strong>Total: 5 minutes per person</strong></p>
+<hr>
+<h2 id="demo-template">Demo Template</h2>
+<p>Use this structure:</p>
+<h3 id="1-introduction-30-seconds">1. Introduction (30 seconds)</h3>
+<p>"I built a [NAME] that [WHAT IT DOES]"</p>
+<h3 id="2-the-problem-1-minute">2. The Problem (1 minute)</h3>
+<p>"In my work, I often need to [TASK], which takes [TIME] and involves [CHALLENGES]"</p>
+<h3 id="3-the-solution-2-minutes">3. The Solution (2 minutes)</h3>
+<p>"My agent solves this by [HOW]. Let me show you..."
+[Run live demo]</p>
+<h3 id="4-impact-1-minute">4. Impact (1 minute)</h3>
+<p>"This will save me [TIME/EFFORT] and improve [QUALITY/CONSISTENCY] because [REASON]"</p>
+<h3 id="5-questions-30-seconds">5. Questions (30 seconds)</h3>
+<hr>
+<h2 id="demo-checklist">Demo Checklist</h2>
+<p>Before presenting:
+- [ ] Test your agent one more time
+- [ ] Have a backup example ready
+- [ ] Clear any error messages from screen
+- [ ] Know your talking points
+- [ ] Be ready to explain the code if asked</p>
+<hr>
+<h1 id="part-3-reflection-next-steps-5-minutes">Part 3: Reflection &amp; Next Steps (5 minutes)</h1>
+<h2 id="todays-achievements">Today's Achievements</h2>
+<p>Over the course of today, you've:</p>
+<p>✓ <strong>Session 1:</strong> Made first LLM API call → Built conversational agent<br>
+✓ <strong>Session 2:</strong> Created specialised agent with system prompts<br>
+✓ <strong>Session 3:</strong> Built tool-using agent that generates code<br>
+✓ <strong>Session 4:</strong> Implemented advanced patterns  </p>
+<p><strong>You've gone from zero to building production-ready AI agents in one day!</strong></p>
+<hr>
+<h2 id="reflection-questions">Reflection Questions</h2>
+<h3 id="individual-reflection-2-minutes">Individual Reflection (2 minutes)</h3>
+<p>Think about:</p>
+<ol>
+<li>
+<p><strong>What surprised you most</strong> about building AI agents?</p>
+</li>
+<li>
+<p><strong>Which agent will you use first</strong> in your actual work?</p>
+</li>
+<li>
+<p><strong>What would you build next</strong> if you had more time?</p>
+</li>
+<li>
+<p><strong>How does this compare</strong> to yesterday's AI Foundry experience?</p>
+</li>
+</ol>
+<h3 id="group-discussion-3-minutes">Group Discussion (3 minutes)</h3>
+<p>Share with the group:
+- One thing you'll implement at work this week
+- One thing you want to learn more about</p>
+<hr>
+<h2 id="next-steps-resources">Next Steps &amp; Resources</h2>
+<h3 id="continue-learning">Continue Learning:</h3>
+<p><strong>Your Free Resources:</strong>
+- All your notebooks are saved in Google Drive
+- Gemini API free tier continues to work
+- Experiment anytime!</p>
+<p><strong>Explore Further:</strong>
+- Google AI documentation: ai.google.dev
+- Prompt engineering guides: promptingguide.ai
+- LangChain for complex workflows: langchain.com</p>
+<h3 id="professional-development">Professional Development:</h3>
+<p><strong>Skills Gained Today:</strong>
+- ✓ LLM API integration (S14: Identify new tools)
+- ✓ Prompt engineering (S28: Assess new technology)
+- ✓ Production deployment (S29: Keep up to date)
+- ✓ System design patterns</p>
+<p><strong>Career Applications:</strong>
+- Automation of repetitive tasks
+- Code generation and review
+- Documentation creation
+- Team productivity tools</p>
+<hr>
+<h2 id="final-thoughts">Final Thoughts</h2>
+<h3 id="remember">Remember:</h3>
+<p><strong>AI agents are tools, not replacements:</strong>
+- They augment your expertise
+- They handle repetitive tasks
+- They ensure consistency
+- You provide the judgement and context</p>
+<p><strong>The best agents:</strong>
+- Solve real problems
+- Save actual time
+- Improve quality
+- Are easy to use</p>
+<p><strong>You now have the skills to build these!</strong></p>
+<hr>
+<h2 id="dont-forget">💾 Don't Forget!</h2>
+<p><strong>Save your work:</strong>
+- File → Save a copy in Drive
+- Keep all four session notebooks together</p>
+<p><strong>Share your success:</strong>
+- Show your team what you built
+- Share your notebooks with colleagues
+- Document your agents for future reference</p>
+<hr>
+<h2 id="congratulations">🎉 Congratulations!</h2>
+<p>You've completed Module 7: AI Agents for Data Engineering!</p>
+<p><strong>You can now:</strong>
+- ✓ Build conversational AI agents
+- ✓ Create specialised domain agents
+- ✓ Generate code with AI tools
+- ✓ Implement advanced patterns
+- ✓ Deploy production-ready systems</p>
+<p><strong>Most importantly:</strong>
+You've moved from passive AI consumption (using ChatGPT) to active AI creation (building your own agents).</p>
+<p><strong>This is the future of data engineering - and you're ready for it!</strong></p>
+<hr>
+<p><strong>Thank you for your engagement and excellent work today!</strong> 🚀</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.integrate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

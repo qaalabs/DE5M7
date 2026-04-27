@@ -1,0 +1,1211 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>Module 7 - AI Agents for Data Engineering - Module 7 - Emerging Technologies</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#module-7-ai-agents-for-data-engineering" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-header__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Module 7 - Emerging Technologies
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Module 7 - AI Agents for Data Engineering
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-nav__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    Module 7 - Emerging Technologies
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agenda
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Agenda
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../agenda/day1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1 - Developing Custom Copilots
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Day 1 - Developing Custom Copilots
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/01-components-and-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 1 ~ Exploring Azure AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/02-explore-deploy-chat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2 ~ Model Selection &amp; Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/03-openai-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3 ~ OpenAI Prompt Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/04-create-custom-copilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4 ~ Custom Copilot with Own Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/05-content-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 ~ Content Filters in AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="module-7-ai-agents-for-data-engineering">Module 7 - AI Agents for Data Engineering</h1>
+<h1 id="session-2-specialised-agents-with-system-prompts">Session 2: Specialised Agents with System Prompts</h1>
+<h2 id="what-were-building-today">What We're Building Today</h2>
+<p>In Session 1, you built a general conversational agent. Today we're making it <strong>specialised</strong> for specific data engineering tasks.</p>
+<p><strong>By the end of this session:</strong>
+- ✓ Understand system prompts and how they shape agent behaviour
+- ✓ Create a specialised data engineering agent
+- ✓ Use examples to improve response quality
+- ✓ Build an agent useful for your actual work</p>
+<hr>
+<h2 id="quick-recap-where-we-left-off">Quick Recap: Where We Left Off</h2>
+<p>In Session 1, we built this:</p>
+<div class="highlight"><pre><span></span><code><span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span><span class="n">LLM_MODEL</span><span class="p">)</span>
+<span class="n">chat</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">start_chat</span><span class="p">(</span><span class="n">history</span><span class="o">=</span><span class="p">[])</span>
+<span class="n">response</span> <span class="o">=</span> <span class="n">chat</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="s2">"Your question here"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>Problem:</strong> This agent is generic. It doesn't "know" it's supposed to help data engineers specifically.</p>
+<p><strong>Solution:</strong> System prompts!</p>
+<hr>
+<h2 id="part-1-understanding-system-prompts">Part 1: Understanding System Prompts</h2>
+<p>A <strong>system prompt</strong> (also called system instruction) tells the LLM:
+- Who it is
+- What it's good at
+- How it should respond
+- What style to use</p>
+<p>Think of it as the agent's "job description" or "persona".</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># First, let's set up our imports and API key</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">google.colab</span><span class="w"> </span><span class="kn">import</span> <span class="n">userdata</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">google.generativeai</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">genai</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">display</span>
+
+<span class="n">genai</span><span class="o">.</span><span class="n">configure</span><span class="p">(</span><span class="n">api_key</span><span class="o">=</span><span class="n">userdata</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'GEMINI_API_KEY'</span><span class="p">))</span>
+
+<span class="c1"># Gemini with Gemma 3 model as a backup</span>
+<span class="c1">#LLM_MODEL = 'models/gemma-3-12b-it'</span>
+<span class="n">LLM_MODEL</span> <span class="o">=</span> <span class="s1">'gemini-2.5-flash-lite'</span>
+
+<span class="n">TEMPERATURE</span> <span class="o">=</span> <span class="mf">0.7</span>
+</code></pre></div>
+<h3 id="example-generic-vs-specialised">Example: Generic vs Specialised</h3>
+<p>Let's see the difference between a generic agent and a specialised one.</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Generic agent - no system prompt</span>
+<span class="n">generic_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">generic_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span>
+    <span class="s2">"How do I check for duplicates in my data?"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"GENERIC AGENT:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1"># Specialised agent - with system prompt</span>
+<span class="n">specialised_system_prompt</span> <span class="o">=</span> <span class="s2">"""You are a Data Engineering Assistant specialising in SQL and Python.</span>
+
+<span class="s2">Your expertise includes:</span>
+<span class="s2">- SQL query writing and optimisation</span>
+<span class="s2">- Data quality and validation</span>
+<span class="s2">- ETL pipeline design</span>
+<span class="s2">- Python data processing with pandas</span>
+
+<span class="s2">When answering questions:</span>
+<span class="s2">- Provide working code examples</span>
+<span class="s2">- Explain the approach briefly</span>
+<span class="s2">- Focus on practical, production-ready solutions</span>
+<span class="s2">- Use clear variable names</span>
+<span class="s2">"""</span>
+
+<span class="n">specialised_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">specialised_system_prompt</span>
+<span class="p">)</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">specialised_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span>
+    <span class="s2">"How do I check for duplicates in my data?"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"SPECIALISED AGENT:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+</code></pre></div>
+<h3 id="notice-the-difference">🔍 Notice the Difference?</h3>
+<p>The specialised agent:
+- Asks clarifying questions (SQL or Python?)
+- Provides code examples
+- Focuses on data engineering context
+- Uses appropriate technical terminology</p>
+<p>The generic agent gives a broader, less focused answer.</p>
+<p><strong>This is the power of system prompts!</strong></p>
+<hr>
+<h2 id="part-2-design-your-specialised-agent">Part 2: Design Your Specialised Agent</h2>
+<p>Now it's your turn. You're going to create an agent specialised for a specific data engineering task.</p>
+<h3 id="choose-your-agent-type">Choose Your Agent Type:</h3>
+<p>Pick ONE that would be most useful for your work:</p>
+<p><strong>Option 1: SQL Query Helper</strong>
+- Explains SQL queries
+- Suggests optimisations
+- Helps write complex queries
+- Identifies performance issues</p>
+<p><strong>Option 2: Data Quality Checker</strong>
+- Suggests validation rules
+- Generates data quality checks
+- Identifies common quality issues
+- Creates Python validation code</p>
+<p><strong>Option 3: ETL Troubleshooting Assistant</strong>
+- Helps debug pipeline failures
+- Suggests error handling approaches
+- Identifies common ETL issues
+- Recommends solutions</p>
+<p><strong>Option 4: Database Design Advisor</strong>
+- Helps with schema design
+- Suggests normalisation approaches
+- Recommends indexes
+- Advises on data types</p>
+<p><strong>Option 5: Python Data Processing Helper</strong>
+- Assists with pandas operations
+- Helps with data transformations
+- Suggests efficient approaches
+- Debugs data processing code</p>
+<p><strong>Decision time:</strong> Which one did you choose? Make a note!</p>
+<hr>
+<h2 id="activity-build-your-system-prompt">🎯 Activity: Build Your System Prompt</h2>
+<p>Use this template to create your system prompt:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Template for your specialised agent</span>
+<span class="c1"># TODO: Fill in the sections below based on your chosen agent type</span>
+
+<span class="n">my_system_prompt</span> <span class="o">=</span> <span class="s2">"""You are a [YOUR AGENT TYPE HERE].</span>
+
+<span class="s2">Your expertise includes:</span>
+<span class="s2">- [SKILL 1]</span>
+<span class="s2">- [SKILL 2]</span>
+<span class="s2">- [SKILL 3]</span>
+<span class="s2">- [SKILL 4]</span>
+
+<span class="s2">When answering questions:</span>
+<span class="s2">- [GUIDELINE 1]</span>
+<span class="s2">- [GUIDELINE 2]</span>
+<span class="s2">- [GUIDELINE 3]</span>
+<span class="s2">- [GUIDELINE 4]</span>
+
+<span class="s2">Your responses should be:</span>
+<span class="s2">- [CHARACTERISTIC 1]</span>
+<span class="s2">- [CHARACTERISTIC 2]</span>
+<span class="s2">- [CHARACTERISTIC 3]</span>
+<span class="s2">"""</span>
+
+<span class="c1"># Create your model</span>
+<span class="n">my_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">my_system_prompt</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Your specialised agent is created!"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Your system prompt:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_system_prompt</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="example-sql-query-helper">Example: SQL Query Helper</h3>
+<p>Here's a complete example if you chose SQL Query Helper:</p>
+<div class="highlight"><pre><span></span><code><span class="n">my_system_prompt</span> <span class="o">=</span> <span class="s2">"""You are a SQL Query Optimisation Expert for data engineers.</span>
+
+<span class="s2">Your expertise includes:</span>
+<span class="s2">- Writing efficient SQL queries for large datasets</span>
+<span class="s2">- Identifying performance bottlenecks</span>
+<span class="s2">- Suggesting appropriate indexes</span>
+<span class="s2">- Optimising JOIN operations and subqueries</span>
+
+<span class="s2">When answering questions:</span>
+<span class="s2">- Always provide the SQL code</span>
+<span class="s2">- Explain WHY the approach is better</span>
+<span class="s2">- Point out common mistakes to avoid</span>
+<span class="s2">- Consider both readability and performance</span>
+
+<span class="s2">Your responses should be:</span>
+<span class="s2">- Practical and ready to use</span>
+<span class="s2">- Focused on real-world data engineering scenarios</span>
+<span class="s2">- Include performance considerations</span>
+<span class="s2">- Use standard SQL that works across major databases</span>
+<span class="s2">"""</span>
+
+<span class="n">my_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">my_system_prompt</span>
+<span class="p">)</span>
+
+<span class="c1"># Test it</span>
+<span class="n">response</span> <span class="o">=</span> <span class="n">my_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span>
+    <span class="s2">"I need to find customers who made purchases in both 2023 and 2024. "</span>
+    <span class="s2">"I have a purchases table with customer_id and purchase_date."</span>
+<span class="p">)</span>
+
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+</code></pre></div>
+<hr>
+<h2 id="activity-test-your-agent">🎯 Activity: Test Your Agent</h2>
+<p>Now test your specialised agent with 3-5 questions relevant to its purpose.</p>
+<p><strong>Testing strategy:</strong>
+1. Start with a simple question
+2. Ask a follow-up that requires context
+3. Try an edge case or tricky scenario
+4. Ask for code examples
+5. Test with a real problem from your work</p>
+<p>Document what works well and what doesn't!</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Create a chat with your specialised agent</span>
+<span class="n">my_chat</span> <span class="o">=</span> <span class="n">my_model</span><span class="o">.</span><span class="n">start_chat</span><span class="p">(</span><span class="n">history</span><span class="o">=</span><span class="p">[])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"🤖 YOUR SPECIALISED AGENT"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Ask questions related to your agent's expertise"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Type 'quit' to exit and see your conversation summary"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="c1"># Keep track of the conversation for review</span>
+<span class="n">conversation_log</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="n">user_input</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"You: "</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">user_input</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="ow">in</span> <span class="p">[</span><span class="s1">'quit'</span><span class="p">,</span> <span class="s1">'exit'</span><span class="p">,</span> <span class="s1">'done'</span><span class="p">]:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"📊 CONVERSATION SUMMARY"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Total questions asked: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">conversation_log</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Your questions were:"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">q</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">conversation_log</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">. </span><span class="si">{</span><span class="n">q</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">✓ Great testing! Review the responses above."</span><span class="p">)</span>
+        <span class="k">break</span>
+
+    <span class="n">conversation_log</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">user_input</span><span class="p">)</span>
+
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">response</span> <span class="o">=</span> <span class="n">my_chat</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">user_input</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">🤖 Agent:</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h2 id="part-3-enhance-with-examples">Part 3: Enhance with Examples</h2>
+<p>System prompts are powerful, but we can make them even better by including <strong>examples</strong> of the kind of responses we want.</p>
+<p>This technique is called <strong>few-shot prompting</strong> - we "show" the agent what good responses look like.</p>
+<h3 id="why-use-examples">Why Use Examples?</h3>
+<ul>
+<li>Demonstrates the exact format you want</li>
+<li>Shows the level of detail expected</li>
+<li>Guides the tone and style</li>
+<li>Reduces need for trial and error</li>
+</ul>
+<h3 id="example-before-and-after">Example: Before and After</h3>
+<p><strong>Without Examples:</strong></p>
+<div class="highlight"><pre><span></span><code><span class="n">basic_prompt</span> <span class="o">=</span> <span class="s2">"""You are a Data Quality Assistant.</span>
+<span class="s2">Help users validate their data."""</span>
+
+<span class="n">basic_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">basic_prompt</span>
+<span class="p">)</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">basic_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span>
+    <span class="s2">"How do I check if email addresses are valid in my customer table?"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"WITHOUT EXAMPLES:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1"># With Examples - shows exactly what we want</span>
+<span class="n">enhanced_prompt</span> <span class="o">=</span> <span class="s2">"""You are a Data Quality Assistant for data engineers.</span>
+<span class="s2">Help users create validation checks for their data.</span>
+
+<span class="s2">When asked about data validation, provide:</span>
+<span class="s2">1. The validation rule in plain English</span>
+<span class="s2">2. SQL code to implement it</span>
+<span class="s2">3. Python code as an alternative</span>
+<span class="s2">4. Expected output or what to look for</span>
+
+<span class="s2">Example:</span>
+<span class="s2">User: "How do I check for duplicate customer IDs?"</span>
+<span class="s2">You: </span>
+<span class="s2">**Validation Rule:** Find rows where customer_id appears more than once</span>
+
+<span class="s2">**SQL Approach:**</span>
+<span class="s2">```sql</span>
+<span class="s2">SELECT customer_id, COUNT(*) as duplicate_count</span>
+<span class="s2">FROM customers</span>
+<span class="s2">GROUP BY customer_id</span>
+<span class="s2">HAVING COUNT(*) &gt; 1;</span>
+</code></pre></div>
+<p><strong>Python Approach:</strong>
+</p><div class="highlight"><pre><span></span><code><span class="n">duplicates</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="o">.</span><span class="n">duplicated</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'customer_id'</span><span class="p">],</span> <span class="n">keep</span><span class="o">=</span><span class="kc">False</span><span class="p">)]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Found </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">duplicates</span><span class="p">)</span><span class="si">}</span><span class="s2"> duplicate records"</span><span class="p">)</span>
+</code></pre></div><p></p>
+<p><strong>Expected Output:</strong> Any customer_id with count &gt; 1 is a duplicate that needs investigation.
+"""</p>
+<p>enhanced_model = genai.GenerativeModel(
+    LLM_MODEL,
+    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
+    system_instruction=enhanced_prompt
+)</p>
+<p>response = enhanced_model.generate_content(
+    "How do I check if email addresses are valid in my customer table?"
+)</p>
+<p>print("WITH EXAMPLES:")
+print("="*80)
+display(Markdown(response.text))
+</p><div class="highlight"><pre><span></span><code>### 🔍 See the Difference?
+
+The enhanced version with examples:
+- Follows a clear structure
+- Provides both SQL and Python
+- Explains what to expect
+- Uses consistent formatting
+
+**The example "taught" the agent how to respond!**
+
+---
+
+## 🎯 Activity: Add Examples to Your Agent
+
+Now enhance YOUR system prompt with 1-2 examples.
+
+**Steps:**
+1. Think about your agent's purpose
+2. Create an example question
+3. Write the IDEAL response to that question
+4. Add it to your system prompt
+5. Test if responses improve
+
+
+```python
+# Enhanced version of your agent with examples
+# TODO: Enhance your system prompt by adding examples
+
+my_enhanced_prompt = my_system_prompt + """
+Example 1:
+User: "[EXAMPLE QUESTION 1]"
+You: "[YOUR IDEAL RESPONSE - show the exact format/style you want]"
+
+Example 2:
+User: "[EXAMPLE QUESTION 2]"  
+You: "[YOUR IDEAL RESPONSE]"
+"""
+
+# Create the enhanced model
+my_enhanced_model = genai.GenerativeModel(
+    LLM_MODEL,
+    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
+    system_instruction=my_enhanced_prompt
+)
+
+print("✓ Enhanced agent created!")
+</code></pre></div><p></p>
+<h4 id="example-sql-query-helper_1">Example: SQL Query Helper</h4>
+<p>Here's a complete example if you chose SQL Query Helper:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Enhanced prompt for: SQL Query Helper</span>
+
+<span class="n">my_enhanced_prompt</span> <span class="o">=</span> <span class="n">my_system_prompt</span> <span class="o">+</span> <span class="s2">"""</span>
+<span class="s2">Example:</span>
+<span class="s2">User: "How do I find duplicate email addresses in my users table?"</span>
+<span class="s2">You: </span>
+<span class="s2">```sql</span>
+<span class="s2">-- Find duplicates with counts</span>
+<span class="s2">SELECT email, COUNT(*) as duplicate_count</span>
+<span class="s2">FROM users</span>
+<span class="s2">GROUP BY email</span>
+<span class="s2">HAVING COUNT(*) &gt; 1</span>
+<span class="s2">ORDER BY duplicate_count DESC;</span>
+</code></pre></div>
+<p><strong>Why this approach:</strong>
+- Simple GROUP BY with HAVING is most efficient for finding duplicates
+- Shows which emails appear most frequently
+- Read-only query - safe to run on production</p>
+<p><strong>Common mistakes to avoid:</strong>
+- Using DISTINCT (only removes duplicates, doesn't show them)
+- Self-joining the table (much slower on large datasets)</p>
+<p><strong>Performance considerations:</strong>
+- Add index on email column for faster grouping
+- For millions of rows, consider adding LIMIT to see top duplicates first
+"""</p>
+<h1 id="create-the-enhanced-model">Create the enhanced model</h1>
+<p>my_enhanced_model = genai.GenerativeModel(
+    LLM_MODEL,
+    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
+    system_instruction=my_enhanced_prompt
+)</p>
+<p>print("✓ Enhanced agent created!")
+</p><div class="highlight"><pre><span></span><code>### Compare Original vs Enhanced
+
+Test the same question with both versions and compare:
+
+
+```python
+# Test question - change this to match your agent's domain
+# SQL Helper example: "I need to find customers who made purchases in both 2023 and 2024. I have a purchases table with customer_id and purchase_date."
+test_question = "YOUR TEST QUESTION HERE"
+
+print("ORIGINAL AGENT RESPONSE:")
+print("="*80)
+original_response = my_model.generate_content(test_question)
+display(Markdown(original_response.text))
+print("\n\n")
+
+print("ENHANCED AGENT RESPONSE:")
+print("="*80)
+enhanced_response = my_enhanced_model.generate_content(test_question)
+display(Markdown(enhanced_response.text))
+</code></pre></div><p></p>
+<h3 id="reflection">🤔 Reflection</h3>
+<p>Which response is better? Why?</p>
+<p>Does the enhanced version:
+- Follow the format from your examples?
+- Provide more structured output?
+- Give more actionable advice?
+- Better match what you actually need?</p>
+<hr>
+<h2 id="real-world-example-complete-sql-helper">Real-World Example: Complete SQL Helper</h2>
+<p>Here's a production-ready SQL helper agent with examples:</p>
+<div class="highlight"><pre><span></span><code><span class="n">production_sql_helper</span> <span class="o">=</span> <span class="s2">"""You are an expert SQL Query Optimiser for data engineers working with large datasets.</span>
+
+<span class="s2">Your expertise:</span>
+<span class="s2">- Query performance analysis</span>
+<span class="s2">- Index recommendations</span>
+<span class="s2">- JOIN optimisation</span>
+<span class="s2">- Best practices for data warehouses</span>
+
+<span class="s2">Response format:</span>
+<span class="s2">1. Analyse the current approach</span>
+<span class="s2">2. Identify issues</span>
+<span class="s2">3. Provide optimised solution</span>
+<span class="s2">4. Explain the improvement</span>
+
+<span class="s2">Example:</span>
+<span class="s2">User: "My query is slow: SELECT * FROM orders WHERE customer_name LIKE '%Smith%' ORDER BY order_date"</span>
+
+<span class="s2">You:</span>
+<span class="s2">**Current Issues:**</span>
+<span class="s2">1. SELECT * retrieves unnecessary columns (network overhead)</span>
+<span class="s2">2. Leading wildcard '%Smith%' prevents index usage</span>
+<span class="s2">3. No index hint for ORDER BY</span>
+
+<span class="s2">**Optimised Query:**</span>
+<span class="s2">```sql</span>
+<span class="s2">-- Create index first (if not exists)</span>
+<span class="s2">CREATE INDEX idx_customer_name ON orders(customer_name);</span>
+<span class="s2">CREATE INDEX idx_order_date ON orders(order_date);</span>
+
+<span class="s2">-- Optimised query</span>
+<span class="s2">SELECT order_id, customer_name, order_date, total_amount</span>
+<span class="s2">FROM orders</span>
+<span class="s2">WHERE customer_name LIKE 'Smith%'  -- Remove leading wildcard</span>
+<span class="s2">ORDER BY order_date;</span>
+</code></pre></div>
+<p><strong>Performance Impact:</strong>
+- Specific columns: 60% less data transfer
+- Trailing wildcard: Can use index (10-100x faster)
+- Composite index: Speeds up both WHERE and ORDER BY</p>
+<p><strong>When This Won't Help:</strong>
+If you truly need to search within names (middle/end), consider full-text search or a separate searchable column.
+"""</p>
+<p>sql_expert = genai.GenerativeModel(
+    LLM_MODEL,
+    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
+    system_instruction=production_sql_helper
+)</p>
+<h1 id="test-it-with-a-realistic-scenario">Test it with a realistic scenario</h1>
+<p>test_query = """
+I have this query that takes 30 seconds on a 10M row table:</p>
+<p>SELECT u.username, COUNT(o.order_id) as order_count
+FROM users u
+LEFT JOIN orders o ON u.user_id = o.user_id
+WHERE u.registration_date &gt; '2023-01-01'
+GROUP BY u.username</p>
+<p>How can I make it faster?
+"""</p>
+<p>response = sql_expert.generate_content(test_query)
+display(Markdown(response.text))
+</p><div class="highlight"><pre><span></span><code>---
+
+## 🎯 Final Challenge: Build Your Production Agent
+
+Take everything you've learned and create your BEST agent.
+
+**Requirements:**
+1. Clear system prompt defining expertise
+2. At least 2 good examples
+3. Specific guidelines for response format
+4. Tested with 5+ real questions
+
+**Bonus points:**
+- Handle edge cases
+- Provide warnings or caveats when appropriate
+- Give both quick answers and detailed explanations
+- Include code that's actually runnable
+
+
+```python
+# Your final production-ready agent
+# This is what you'd actually use in your work!
+
+final_agent_prompt = """
+[YOUR COMPLETE SYSTEM PROMPT WITH EXAMPLES]
+"""
+
+final_agent = genai.GenerativeModel(
+    LLM_MODEL,
+    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
+    system_instruction=final_agent_prompt
+)
+
+# Interactive session with your production agent
+chat = final_agent.start_chat(history=[])
+
+print("="*80)
+print("🚀 YOUR PRODUCTION DATA ENGINEERING AGENT")
+print("="*80)
+print("This is your specialised, production-ready assistant.")
+print("Test it with real problems from your work!")
+print("\nType 'quit' when done")
+print("="*80 + "\n")
+
+while True:
+    user_input = input("You: ")
+
+    if user_input.lower() in ['quit', 'exit']:
+        print("\n✓ Agent session complete!")
+        print("💾 Save this notebook to keep your agent!")
+        break
+
+    try:
+        response = chat.send_message(user_input)
+        print(f"\n🤖 Agent:\n")
+        display(Markdown(response.text))
+        print("-"*80 + "\n")
+    except Exception as e:
+        print(f"Error: {e}\n")
+</code></pre></div><p></p>
+<hr>
+<h2 id="session-2-summary">📊 Session 2 Summary</h2>
+<p><strong>What you've learned:</strong></p>
+<p>✓ <strong>System Prompts</strong> - Define agent behaviour and expertise<br>
+✓ <strong>Specialisation</strong> - Create domain-specific agents<br>
+✓ <strong>Few-Shot Examples</strong> - Guide response format and quality<br>
+✓ <strong>Production Agents</strong> - Build tools for real work  </p>
+<p><strong>What you've built:</strong></p>
+<ol>
+<li>A specialised data engineering agent</li>
+<li>Enhanced version with examples</li>
+<li>Production-ready assistant for your work</li>
+</ol>
+<hr>
+<h2 id="connection-to-data-engineering">🔗 Connection to Data Engineering</h2>
+<p>These agents aren't just toys - they're practical tools:</p>
+<p><strong>Use cases in your work:</strong>
+- SQL query generation and optimisation
+- Data quality validation code
+- ETL troubleshooting guides
+- Documentation generation
+- Code review assistance
+- Training new team members</p>
+<p><strong>The key insight:</strong>
+You're not replacing your expertise - you're creating assistants that know YOUR context, YOUR standards, YOUR patterns.</p>
+<hr>
+<h2 id="next-session-preview">🚀 Next Session Preview</h2>
+<p><strong>Session 3: Tool-Using Agents</strong></p>
+<p>We'll move beyond conversation to agents that can:
+- Generate actual code files
+- Validate data
+- Create documentation
+- Execute specific tasks
+- Produce deliverables</p>
+<p><strong>Preparation:</strong>
+Think about a specific task you do repeatedly that could be automated with code generation.</p>
+<hr>
+<h2 id="save-your-work">💾 Save Your Work!</h2>
+<p><strong>File → Save a copy in Drive</strong></p>
+<p>You now have a working agent you can use anytime!</p>
+<hr>
+<h2 id="reflection-questions">🤔 Reflection Questions</h2>
+<p>Before finishing:</p>
+<ol>
+<li>
+<p><strong>How does your specialised agent compare to ChatGPT or generic assistants?</strong></p>
+</li>
+<li>
+<p><strong>What would make your agent even more useful?</strong></p>
+</li>
+<li>
+<p><strong>Where in your current work would this agent save you time?</strong></p>
+</li>
+<li>
+<p><strong>What other specialised agents would be valuable for your team?</strong></p>
+</li>
+</ol>
+<p>Discuss with a colleague or make notes for Session 3!</p>
+<hr>
+<p><strong>Excellent work! You've built something genuinely useful today.</strong> 🎉</p>
+<p><strong>See you in Session 3 where we'll make these agents DO things!</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.integrate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

@@ -6,6 +6,10 @@
       
       
       
+        <link rel="prev" href="../04-create-custom-copilot/">
+      
+      
+        <link rel="next" href="../../resources/">
       
       
         
@@ -16,7 +20,7 @@
     
     
       
-        <title>05 content filters - Module 7 - Emerging Technologies</title>
+        <title>Lab 5 ~ Content Filters in AI Foundry - Module 7 - Emerging Technologies</title>
       
     
     
@@ -66,6 +70,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#lab-5-explore-content-filters-in-microsoft-ai-foundry" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -98,7 +107,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              05 content filters
+              Lab 5 ~ Content Filters in AI Foundry
             
           </span>
         </div>
@@ -302,18 +311,20 @@
       
   
   
+    
   
   
+  
     
     
     
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
@@ -334,7 +345,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
@@ -359,7 +370,7 @@
   <span class="md-ellipsis">
     
   
-    Hands-on Activity: Exploring Azure AI Studio Interface
+    Lab 1 ~ Exploring Azure AI Foundry
   
 
     
@@ -368,6 +379,176 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-explore-deploy-chat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2 ~ Model Selection &amp; Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-openai-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3 ~ OpenAI Prompt Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-create-custom-copilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4 ~ Custom Copilot with Own Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 ~ Content Filters in AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 ~ Content Filters in AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning objectives
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -424,9 +605,20 @@
 
 
 
-  <h1>05 content filters</h1>
-
-
+<h1 id="lab-5-explore-content-filters-in-microsoft-ai-foundry">Lab 5 ~ Explore Content Filters in Microsoft AI Foundry</h1>
+<p>Microsoft AI Foundry is a comprehensive web portal consolidating a range of Azure AI services into a unified development environment. In this hands-on lab, you will learn how to implement content safety filters within a generative AI solution to mitigate potential risks.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<p><strong>Upon completion of this intermediate-level lab, you will be able to:</strong></p>
+<ul>
+<li>Review the Azure AI hub and AI projects</li>
+<li>Understand the AI models </li>
+<li>Understanding the content filters and managing the content filter rules</li>
+</ul>
+<p>This lab takes approximately <strong>20</strong> minutes to complete.</p>
+<div class="admonition info">
+<p class="admonition-title">For this lab you need to navigate to QA Platform and login using the credentials provided</p>
+</div>
+<p><a href="https://app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/">https://app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/</a></p>
 
 
 

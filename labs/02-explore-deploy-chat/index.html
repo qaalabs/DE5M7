@@ -6,6 +6,10 @@
       
       
       
+        <link rel="prev" href="../01-components-and-tools/">
+      
+      
+        <link rel="next" href="../03-openai-prompt/">
       
       
         
@@ -16,7 +20,7 @@
     
     
       
-        <title>explore-deploy-and-chat.md - Module 7 - Emerging Technologies</title>
+        <title>Lab 2 ~ Model Selection &amp; Deployment - Module 7 - Emerging Technologies</title>
       
     
     
@@ -67,7 +71,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#explore-deploy-and-chatmd" class="md-skip">
+        <a href="#lab-2-model-selection-deployment-and-responsible-ai" class="md-skip">
           Skip to content
         </a>
       
@@ -103,7 +107,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              explore-deploy-and-chat.md
+              Lab 2 ~ Model Selection &amp; Deployment
             
           </span>
         </div>
@@ -307,18 +311,20 @@
       
   
   
+    
   
   
+  
     
     
     
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
@@ -339,7 +345,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
@@ -364,7 +370,177 @@
   <span class="md-ellipsis">
     
   
-    Hands-on Activity: Exploring Azure AI Studio Interface
+    Lab 1 ~ Exploring Azure AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2 ~ Model Selection &amp; Deployment
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2 ~ Model Selection &amp; Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning objectives
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-openai-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3 ~ OpenAI Prompt Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-create-custom-copilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4 ~ Custom Copilot with Own Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-content-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 ~ Content Filters in AI Foundry
   
 
     
@@ -429,146 +605,21 @@
 
 
 
-<h1 id="explore-deploy-and-chatmd">explore-deploy-and-chat.md</h1>
-<p><a href="https://app.qa.com/lab/explore-deploy-and-chat-with-language-models-in-the-microsoft-foundry/session-page/">https://app.qa.com/lab/explore-deploy-and-chat-with-language-models-in-the-microsoft-foundry/session-page/</a></p>
-<p>Explore and compare the language models in the Microsoft Foundry
-Introduction
-The Microsoft Foundry's model catalog serves as a central repository where you can explore and use a variety of models, facilitating the creation of your generative AI scenario.  In this lab, you will explore the model catalog in Microsoft Foundry.</p>
-<p>Instructions
-You can start by exploring the Microsoft Foundry portal.</p>
-<ol>
-<li>In a web browser, open the Foundry portal at 
-<a href="https://ai.azure.com">https://ai.azure.com</a>
-, opens in a new tab and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the Foundry logo at the top left to navigate to the home page, which looks similar to the following image (close the Help pane if it is open):</li>
-</ol>
-<p>Username: <a href="mailto:qa-student-3310-ss0ne4@azure.labs.platform.qa.com">qa-student-3310-ss0ne4@azure.labs.platform.qa.com</a></p>
-<p>Password: aL#BT^Bu</p>
-<p>Microsoft Foundry landing page loads now. The Microsoft Foundry resource and projects section page of Microsoft Foundry looks similar to the following image.</p>
-<p>Review the Azure AI Project</p>
-<ol>
-<li>
-<p>An Azure AI hub provides a collaborative workspace within which you can define one or more projects. You can review the project and Azure AI hub.</p>
-</li>
-<li>
-<p>You need an Azure AI hub in your Azure subscription to host projects. Click on Lab AI Project resource.</p>
-</li>
-<li>
-<p>Observe the Microsoft Foundry portal and left navigation pane.</p>
-</li>
-<li>
-<p>Click on Microsoft Foundry icon on the left corner to go back to the main page. Review the information on the home page.</p>
-</li>
-<li>
-<p>In the home page, in the Explore models and capabilities section, search for the gpt-4o model; which you will use in our project.</p>
-</li>
-<li>
-<p>In the search results, select the gpt-4o model to see its details.</p>
-</li>
-<li>
-<p>Read the description and review the other information available on the Details tab.</p>
-</li>
-<li>
-<p>On the gpt-4o page, view the Benchmarks tab to see how the model compares across some standard performance benchmarks with other models that are used in similar scenarios.</p>
-</li>
-<li>
-<p>Use the back arrow (←) next to the gpt-4o page title to return to the model catalog.</p>
-</li>
-<li>
-<p>Search for gpt-4o-mini.</p>
-</li>
-<li>
-<p>View the details and benchmarks for the gpt-4o-mini model.</p>
-</li>
-</ol>
-<p>Compare models
-You have reviewed two different models, both of which could be used to implement a generative AI chat application. Now let's compare the metrics for these two models visually.</p>
-<ol>
-<li>
-<p>Use the back arrow (←) to return to the model catalog.</p>
-</li>
-<li>
-<p>Select Compare models. A visual chart for model comparison is displayed with a selection of common models.</p>
-</li>
-<li>
-<p>In the Models to compare pane, note that you can select popular tasks, such as question answering to automatically select commonly used models for specific tasks.</p>
-</li>
-<li>
-<p>Use the Clear all models (🗑) icon to remove all of the pre-selected models.</p>
-</li>
-<li>
-<p>Use the + Model to compare button to add the gpt-4o model to the list. Then use the same button to add the gpt-4o-mini  model to the list.</p>
-</li>
-<li>
-<p>Review the chart, which compares the models based on Quality Index (a standardized score indicating model quality) and Cost. You can see the specific values for a model by holding the mouse over the point that represents it in the chart.</p>
-</li>
-<li>
-<p>In the X-axis dropdown menu, under Quality, select the following metrics and observe each resulting chart before switching to the next:</p>
-</li>
-</ol>
-<p>Accuracy
-   Quality index
-8. Based on the benchmarks, the gpt-4o model looks like offering the best overall performance, at a lower cost.</p>
-<ol>
-<li>
-<p>In the list of models to compare, select the gpt-4o model to re-open its benchmarks page.</p>
-</li>
-<li>
-<p>In the page for the gpt-4o model page, select the Overview tab to view the model details.</p>
-</li>
-</ol>
-<p>Note: Since the deployment takes time, the gpt-4o and gpt-4o-mini models are pre-provisioned in this lab so that learners can save time. The student account does not have permission to deploy the model, so the learner will see an exception if they try to deploy this model. Please ignore the error and make use of the pre-provisioned gpt-4o model which has already been available with the below settings which will allow you to generate text using the playground and chat with the model.</p>
-<p>Chat with the gpt-4o model
-, opens in a new tab
-When your project is created, the chat playground will be available so you can test your model in the playground:</p>
-<ol>
-<li>
-<p>Click on Microsoft Foundry icon on the left corner, and select the Resource - Lab AI Project. In the navigation menu, select the Playgrounds option and select "Try the Chat playgorund"</p>
-</li>
-<li>
-<p>In the chat playground, in the Setup pane, ensure that your gpt-4o model is selected and in the Give the model instructions and context field, set the system prompt to</p>
-</li>
-</ol>
-<p>Copy code
-You are an AI assistant that helps solve problems.
-3. Select Apply changes to update the system prompt.</p>
-<ol>
-<li>In the chat window, enter the following query
-I have a fox, a chicken, and a bag of grain that I need to take over a river in a boat. I can only take one thing at a time. If I leave the chicken and the grain unattended, the chicken will eat the grain. If I leave the fox and the chicken unattended, the fox will eat the chicken. How can I get all three things across the river without anything being eaten?</li>
-</ol>
-<p>View the response. Then, enter the following follow-up query:</p>
-<p>Copy code
-Explain your reasoning.
-Chat with the gpt-4o-mini model
-, opens in a new tab
-Now you can chat with the new model in the playground.</p>
-<ol>
-<li>
-<p>In the navigation bar, select Playgrounds. Then select the Open in playground.</p>
-</li>
-<li>
-<p>In the chat playground, in the Setup pane, ensure that your gpt-4o-mini model is selected and in the chat box, provide the first line as</p>
-</li>
-</ol>
-<p>System message: You are an AI assistant that helps solve problems. (the same system prompt you used to test the gpt-4o model, but since there is no system message setup, we're providing it in the first chat for context.)</p>
-<ol>
-<li>On a new line in the chat window (below your system message), enter the following query</li>
-</ol>
-<p>Copy code</p>
-<p>I have a fox, a chicken, and a bag of grain that I need to take over a river in a boat. I can only take one thing at a time. If I leave the chicken and the grain unattended, the chicken will eat the grain. If I leave the fox and the chicken unattended, the fox will eat the chicken. How can I get all three things across the river without anything being eaten?
-View the response. Then, enter the following follow-up query:</p>
-<p>Copy code
-Explain your reasoning.
-Perform a further comparison
-1.Use the drop-down list in the Setup pane to switch between your models, testing both models with the following puzzle (the correct answer is 40!):</p>
-<p>Copy code</p>
-<p>I have 53 socks in my drawer: 21 identical blue, 15 identical black and 17 identical red. The lights are out, and it is completely dark. How many socks must I take out to make 100 percent certain I have at least one pair of black socks?
-Reflect on the models 
-, opens in a new tab
-You have compared two models, which may vary in terms of both their ability to generate appropriate responses and in their cost. In any generative scenario, you need to find a model with the right balance of suitability for the task you need it to perform and the cost of using the model for the number of requests you expect it to have to handle.</p>
-<p>The details and benchmarks provided in the model catalog, along with the ability to visually compare models provides a useful starting point when identifying candidate models for a generative AI solution. You can then test candidate models with a variety of system and user prompts in the chat playground.</p>
-<p>Summary
-In this lab step,  you have explored both models, consider what model you would choose now for your use case.  </p>
-<p>Report lab step feedback</p>
+<h1 id="lab-2-model-selection-deployment-and-responsible-ai">Lab 2 ~ Model Selection, Deployment, and Responsible AI</h1>
+<p>Microsoft Foundry is a comprehensive web portal consolidating a range of Azure AI services into a unified development environment. With Microsoft Foundry, you can achieve the following tasks.</p>
+<p>In this hands-on lab, you will learn how to deploy and test generative AI models using the Azure OpenAI service. Utilize prompt flow to define workflows that integrate models, prompts, and custom processing. You will also gain experience with models such as gpt-4o and gpt-4o-mini through chat playgrounds.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<p><strong>Upon completion of this intermediate-level lab, you will be able to:</strong></p>
+<ul>
+<li>Create an Azure AI hub and AI projects</li>
+<li>Understand the different AI models and prompt flows</li>
+<li>Fine-tuning the existing models and understanding the content filters</li>
+</ul>
+<p>This lab takes approximately <strong>30</strong> minutes to complete.</p>
+<div class="admonition info">
+<p class="admonition-title">For this lab you need to navigate to QA Platform and login using the credentials provided</p>
+</div>
+<p><a href="https://bud.sso.app.qa.com/lab/explore-deploy-and-chat-with-language-models-in-the-azure-ai-foundry/">https://bud.sso.app.qa.com/lab/explore-deploy-and-chat-with-language-models-in-the-azure-ai-foundry/</a></p>
 
 
 

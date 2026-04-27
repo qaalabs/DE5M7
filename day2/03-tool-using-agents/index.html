@@ -1,0 +1,1192 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>Module 7 - AI Agents for Data Engineering - Module 7 - Emerging Technologies</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#module-7-ai-agents-for-data-engineering" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-header__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Module 7 - Emerging Technologies
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Module 7 - AI Agents for Data Engineering
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Module 7 - Emerging Technologies" class="md-nav__button md-logo" aria-label="Module 7 - Emerging Technologies" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+
+    </a>
+    Module 7 - Emerging Technologies
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agenda
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Agenda
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../agenda/day1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 1 - Developing Custom Copilots
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Day 1 - Developing Custom Copilots
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/01-components-and-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 1 ~ Exploring Azure AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/02-explore-deploy-chat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2 ~ Model Selection &amp; Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/03-openai-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3 ~ OpenAI Prompt Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/04-create-custom-copilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4 ~ Custom Copilot with Own Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../labs/05-content-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 ~ Content Filters in AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="module-7-ai-agents-for-data-engineering">Module 7 - AI Agents for Data Engineering</h1>
+<h1 id="session-3-tool-using-agents">Session 3: Tool-Using Agents</h1>
+<h2 id="what-were-building-today">What We're Building Today</h2>
+<p>In Sessions 1 and 2, you built conversational agents. Today we're making agents that <strong>DO things</strong> - they generate code, create files, produce actual deliverables.</p>
+<p><strong>By the end of this session:</strong>
+- ✓ Understand the difference between chatting and tool use
+- ✓ Build agents that generate SQL queries
+- ✓ Create data validation code generators
+- ✓ Produce production-ready outputs</p>
+<hr>
+<h2 id="quick-recap-conversational-vs-tool-using-agents">Quick Recap: Conversational vs Tool-Using Agents</h2>
+<p><strong>Conversational Agent (Sessions 1-2):</strong>
+- Answers questions
+- Provides explanations
+- Gives advice
+- Remembers context</p>
+<p><strong>Tool-Using Agent (Today):</strong>
+- Generates code
+- Creates files
+- Produces deliverables
+- Executes specific tasks</p>
+<p><strong>The shift:</strong> From "tell me about X" to "build me X"</p>
+<hr>
+<h2 id="part-1-your-first-tool-using-agent">Part 1: Your First Tool-Using Agent</h2>
+<p>Let's start simple - a function that wraps an LLM call to generate something specific.</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Setup</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">google.colab</span><span class="w"> </span><span class="kn">import</span> <span class="n">userdata</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">google.generativeai</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">genai</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">display</span>
+
+<span class="n">genai</span><span class="o">.</span><span class="n">configure</span><span class="p">(</span><span class="n">api_key</span><span class="o">=</span><span class="n">userdata</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'GEMINI_API_KEY'</span><span class="p">))</span>
+
+<span class="c1"># Gemini with Gemma 3 model as a backup</span>
+<span class="c1">#LLM_MODEL = 'models/gemma-3-12b-it'</span>
+<span class="n">LLM_MODEL</span> <span class="o">=</span> <span class="s1">'gemini-2.5-flash-lite'</span>
+<span class="n">TEMPERATURE</span> <span class="o">=</span> <span class="mf">0.7</span>
+</code></pre></div>
+<h3 id="example-sql-query-generator">Example: SQL Query Generator</h3>
+<p>Instead of asking "how do I query this?", we'll create a tool that GENERATES the query for us.</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">generate_sql_query</span><span class="p">(</span><span class="n">table_name</span><span class="p">,</span> <span class="n">requirements</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Generate a SQL query based on natural language requirements.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        table_name: The table to query</span>
+<span class="sd">        requirements: What you need in plain English</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        SQL query as a string</span>
+<span class="sd">    """</span>
+
+    <span class="n">system_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""You are a SQL query generator.</span>
+
+<span class="s2">    Generate ONLY the SQL query with no explanations or markdown.</span>
+<span class="s2">    Use standard SQL that works across major databases.</span>
+
+<span class="s2">    Table: </span><span class="si">{</span><span class="n">table_name</span><span class="si">}</span>
+<span class="s2">    Requirements: </span><span class="si">{</span><span class="n">requirements</span><span class="si">}</span>
+
+<span class="s2">    Output just the SQL query, properly formatted.</span>
+<span class="s2">    """</span>
+
+    <span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+        <span class="n">LLM_MODEL</span><span class="p">,</span>
+        <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">system_prompt</span><span class="p">)</span>
+
+    <span class="c1"># Clean up the response (remove markdown if present)</span>
+    <span class="n">sql</span> <span class="o">=</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="n">sql</span> <span class="o">=</span> <span class="n">sql</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```sql'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="k">return</span> <span class="n">sql</span>
+
+<span class="c1"># Test it</span>
+<span class="n">query</span> <span class="o">=</span> <span class="n">generate_sql_query</span><span class="p">(</span>
+    <span class="n">table_name</span><span class="o">=</span><span class="s2">"customers"</span><span class="p">,</span>
+    <span class="n">requirements</span><span class="o">=</span><span class="s2">"Get all customers from London who joined in 2024, show name and email"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Generated SQL:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">query</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">✓ Ready to copy and paste into your database!"</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="what-just-happened">🔍 What Just Happened?</h3>
+<p>We created a <strong>function</strong> that:
+1. Takes structured input (table name, requirements)
+2. Calls the LLM with specific instructions
+3. Returns clean, usable output (SQL query)</p>
+<p><strong>This is a tool-using agent!</strong></p>
+<p>It's not chatting - it's producing a deliverable.</p>
+<hr>
+<h2 id="activity-test-the-sql-generator">🎯 Activity: Test the SQL Generator</h2>
+<p>Try different scenarios:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Test 1: Simple query</span>
+<span class="n">query1</span> <span class="o">=</span> <span class="n">generate_sql_query</span><span class="p">(</span>
+    <span class="n">table_name</span><span class="o">=</span><span class="s2">"orders"</span><span class="p">,</span>
+    <span class="n">requirements</span><span class="o">=</span><span class="s2">"Count how many orders each customer made"</span>
+<span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 1 - Aggregation:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">query1</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1"># Test 2: JOIN query</span>
+<span class="n">query2</span> <span class="o">=</span> <span class="n">generate_sql_query</span><span class="p">(</span>
+    <span class="n">table_name</span><span class="o">=</span><span class="s2">"orders JOIN customers"</span><span class="p">,</span>
+    <span class="n">requirements</span><span class="o">=</span><span class="s2">"Get customer names and their total order value where value &gt; 1000"</span>
+<span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 2 - JOIN with filter:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">query2</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1"># Test 3: Your own scenario</span>
+<span class="c1"># TODO: Add a real scenario from your work</span>
+<span class="n">query3</span> <span class="o">=</span> <span class="n">generate_sql_query</span><span class="p">(</span>
+    <span class="n">table_name</span><span class="o">=</span><span class="s2">"YOUR_TABLE"</span><span class="p">,</span>
+    <span class="n">requirements</span><span class="o">=</span><span class="s2">"YOUR REQUIREMENTS"</span>
+<span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 3 - Your scenario:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">query3</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h2 id="part-2-interactive-tool-interface">Part 2: Interactive Tool Interface</h2>
+<p>Let's make this easier to use with an interactive interface:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"🛠️  SQL QUERY GENERATOR"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Describe what you need and get SQL code!"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Type 'quit' to exit</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="c1"># Get table name</span>
+    <span class="n">table</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Table name (or table1 JOIN table2): "</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">table</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">'quit'</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">👋 Thanks for using SQL Generator!"</span><span class="p">)</span>
+        <span class="k">break</span>
+
+    <span class="c1"># Get requirements</span>
+    <span class="n">requirements</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"What do you need? "</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">requirements</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">'quit'</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">👋 Thanks for using SQL Generator!"</span><span class="p">)</span>
+        <span class="k">break</span>
+
+    <span class="c1"># Generate query</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">🔄 Generating SQL...</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">sql</span> <span class="o">=</span> <span class="n">generate_sql_query</span><span class="p">(</span><span class="n">table</span><span class="p">,</span> <span class="n">requirements</span><span class="p">)</span>
+
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Generated SQL:"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">sql</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">📋 Copy the query above and test it in your database!</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"❌ Error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Try rephrasing your requirements.</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h2 id="part-3-build-your-own-tool-using-agent">Part 3: Build Your Own Tool-Using Agent</h2>
+<p>Now it's your turn! Choose one of these tools to build:</p>
+<h3 id="option-1-data-quality-validation-generator">Option 1: Data Quality Validation Generator</h3>
+<p><strong>What it does:</strong> Generates Python code to validate datasets</p>
+<p><strong>Input:</strong> Dataset description, validation requirements<br>
+<strong>Output:</strong> Python code with validation checks</p>
+<h3 id="option-2-sql-query-explainer">Option 2: SQL Query Explainer</h3>
+<p><strong>What it does:</strong> Takes a SQL query and explains it line by line</p>
+<p><strong>Input:</strong> SQL query<br>
+<strong>Output:</strong> Detailed explanation of what the query does</p>
+<h3 id="option-3-etl-pipeline-pseudocode-generator">Option 3: ETL Pipeline Pseudocode Generator</h3>
+<p><strong>What it does:</strong> Creates pipeline design from requirements</p>
+<p><strong>Input:</strong> Source/target description, transformation needs<br>
+<strong>Output:</strong> Step-by-step pipeline pseudocode</p>
+<h3 id="option-4-data-type-converter">Option 4: Data Type Converter</h3>
+<p><strong>What it does:</strong> Generates code to convert between data types</p>
+<p><strong>Input:</strong> Current format, target format, sample data<br>
+<strong>Output:</strong> Python code to perform conversion</p>
+<h3 id="option-5-test-data-generator">Option 5: Test Data Generator</h3>
+<p><strong>What it does:</strong> Creates sample datasets for testing</p>
+<p><strong>Input:</strong> Schema description, number of rows<br>
+<strong>Output:</strong> Python code to generate realistic test data</p>
+<hr>
+<h2 id="template-build-your-tool">🎯 Template: Build Your Tool</h2>
+<p>Use this template to build your chosen tool:</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">my_tool_function</span><span class="p">(</span><span class="n">param1</span><span class="p">,</span> <span class="n">param2</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    [DESCRIBE WHAT YOUR TOOL DOES]</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        param1: [DESCRIPTION]</span>
+<span class="sd">        param2: [DESCRIPTION]</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        [WHAT IT RETURNS]</span>
+<span class="sd">    """</span>
+
+    <span class="n">system_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""[YOUR SYSTEM PROMPT]</span>
+
+<span class="s2">You are a [ROLE].</span>
+
+<span class="s2">Generate ONLY [WHAT TO GENERATE] with no explanations.</span>
+
+<span class="s2">Input 1: </span><span class="si">{</span><span class="n">param1</span><span class="si">}</span>
+<span class="s2">Input 2: </span><span class="si">{</span><span class="n">param2</span><span class="si">}</span>
+
+<span class="s2">Output [FORMAT REQUIREMENTS]."""</span>
+
+    <span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+        <span class="n">LLM_MODEL</span><span class="p">,</span>
+        <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">system_prompt</span><span class="p">)</span>
+
+    <span class="c1"># Clean up response if needed</span>
+    <span class="n">output</span> <span class="o">=</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="k">return</span> <span class="n">output</span>
+
+<span class="c1"># Test your tool</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">my_tool_function</span><span class="p">(</span>
+    <span class="n">param1</span><span class="o">=</span><span class="s2">"TEST_VALUE_1"</span><span class="p">,</span>
+    <span class="n">param2</span><span class="o">=</span><span class="s2">"TEST_VALUE_2"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tool Output:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+<span class="c1">#display(Markdown(result))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h2 id="example-1-data-quality-validation-generator">Example 1: Data Quality Validation Generator</h2>
+<p>Here's a complete example if you chose this option:</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">generate_data_quality_checks</span><span class="p">(</span><span class="n">dataset_description</span><span class="p">,</span> <span class="n">validation_requirements</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Generate Python code to validate a dataset.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        dataset_description: Description of the dataset structure</span>
+<span class="sd">        validation_requirements: What needs to be validated</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        Python code as a string</span>
+<span class="sd">    """</span>
+
+    <span class="n">system_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""You are a Data Quality Engineer.</span>
+
+<span class="s2">Generate Python code using pandas to validate data quality.</span>
+
+<span class="s2">Dataset: </span><span class="si">{</span><span class="n">dataset_description</span><span class="si">}</span>
+<span class="s2">Validation Requirements: </span><span class="si">{</span><span class="n">validation_requirements</span><span class="si">}</span>
+
+<span class="s2">Output ONLY Python code with:</span>
+<span class="s2">1. Import statements</span>
+<span class="s2">2. Validation functions</span>
+<span class="s2">3. Clear comments</span>
+<span class="s2">4. Print statements showing results</span>
+
+<span class="s2">No explanations, just working Python code."""</span>
+
+    <span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+        <span class="n">LLM_MODEL</span><span class="p">,</span>
+        <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">system_prompt</span><span class="p">)</span>
+
+    <span class="n">code</span> <span class="o">=</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="n">code</span> <span class="o">=</span> <span class="n">code</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```python'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="k">return</span> <span class="n">code</span>
+
+<span class="c1"># Test it</span>
+<span class="n">validation_code</span> <span class="o">=</span> <span class="n">generate_data_quality_checks</span><span class="p">(</span>
+    <span class="n">dataset_description</span><span class="o">=</span><span class="s2">"Customer table with columns: customer_id (int), email (string), age (int), country (string)"</span><span class="p">,</span>
+    <span class="n">validation_requirements</span><span class="o">=</span><span class="s2">"Check for: null values, duplicate customer_ids, invalid emails, ages outside 18-120 range"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Generated Validation Code:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">validation_code</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h2 id="example-2-sql-query-explainer">Example 2: SQL Query Explainer</h2>
+<p>Another complete example:</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">explain_sql_query</span><span class="p">(</span><span class="n">sql_query</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Explain a SQL query in plain English, line by line.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        sql_query: The SQL query to explain</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        Detailed explanation as a string</span>
+<span class="sd">    """</span>
+
+    <span class="n">system_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""You are a SQL Expert Teacher.</span>
+
+<span class="s2">    Explain this SQL query in clear, simple terms.</span>
+
+<span class="s2">    Format your explanation as:</span>
+<span class="s2">    1. Overall purpose (one sentence)</span>
+<span class="s2">    2. Line-by-line breakdown</span>
+<span class="s2">    3. Key points to understand</span>
+<span class="s2">    4. Potential performance considerations</span>
+
+<span class="s2">    Query to explain:</span>
+<span class="s2">    </span><span class="si">{</span><span class="n">sql_query</span><span class="si">}</span>
+
+<span class="s2">    Make it clear for someone learning SQL."""</span>
+
+    <span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+        <span class="n">LLM_MODEL</span><span class="p">,</span>
+        <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">system_prompt</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span>
+
+<span class="c1"># Test it with a complex query</span>
+<span class="n">complex_query</span> <span class="o">=</span> <span class="s2">"""</span>
+<span class="s2">SELECT c.customer_name, COUNT(o.order_id) as order_count, SUM(o.total_amount) as total_spent</span>
+<span class="s2">FROM customers c</span>
+<span class="s2">LEFT JOIN orders o </span>
+<span class="s2">ON c.customer_id = o.customer_id</span>
+<span class="s2">WHERE c.country = 'UK'</span>
+<span class="s2">GROUP BY c.customer_name</span>
+<span class="s2">HAVING COUNT(o.order_id) &gt; 5</span>
+<span class="s2">ORDER BY total_spent DESC</span>
+<span class="s2">LIMIT 10</span>
+<span class="s2">"""</span>
+
+<span class="n">explanation</span> <span class="o">=</span> <span class="n">explain_sql_query</span><span class="p">(</span><span class="n">complex_query</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"SQL Explanation:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="c1">#print(explanation)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">explanation</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h2 id="activity-build-and-test-your-tool">🎯 Activity: Build and Test Your Tool</h2>
+<p><strong>Time: 30 minutes</strong></p>
+<p><strong>Steps:</strong>
+1. Choose which tool you're building (or create your own)
+2. Write the function using the template
+3. Test with 3-5 different scenarios
+4. Refine the system prompt based on results
+5. Add an interactive interface if time allows</p>
+<p><strong>Success criteria:</strong>
+- ✓ Function runs without errors
+- ✓ Output is clean and usable
+- ✓ Produces production-ready code/content
+- ✓ Handles different scenarios appropriately</p>
+<p>Use the cell below to build your tool:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># BUILD YOUR TOOL HERE</span>
+<span class="c1"># Copy the template from above and customize it</span>
+
+<span class="c1"># Your function</span>
+
+
+<span class="c1"># Your tests</span>
+
+
+<span class="c1"># Your interactive interface (optional)</span>
+</code></pre></div>
+<hr>
+<h2 id="part-4-enhance-your-tool">Part 4: Enhance Your Tool</h2>
+<p>Now let's make your tool more robust and useful.</p>
+<h3 id="enhancement-1-error-handling">Enhancement 1: Error Handling</h3>
+<p>Add proper error handling:</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">generate_sql_query_enhanced</span><span class="p">(</span><span class="n">table_name</span><span class="p">,</span> <span class="n">requirements</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Enhanced SQL generator with error handling.</span>
+<span class="sd">    """</span>
+
+    <span class="c1"># Validation</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">table_name</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">requirements</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">"Error: Both table name and requirements are needed."</span>
+
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">system_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""You are a SQL query generator.</span>
+
+<span class="s2">        Generate ONLY the SQL query with no explanations.</span>
+
+<span class="s2">        Table: </span><span class="si">{</span><span class="n">table_name</span><span class="si">}</span>
+<span class="s2">        Requirements: </span><span class="si">{</span><span class="n">requirements</span><span class="si">}</span>
+
+<span class="s2">        If the requirements are unclear or impossible, return 'ERROR: [reason]'."""</span>
+
+        <span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+            <span class="n">LLM_MODEL</span><span class="p">,</span>
+            <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">)</span>
+        <span class="p">)</span>
+        <span class="n">response</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">system_prompt</span><span class="p">)</span>
+
+        <span class="n">sql</span> <span class="o">=</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+        <span class="n">sql</span> <span class="o">=</span> <span class="n">sql</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```sql'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+        <span class="c1"># Check if it's an error</span>
+        <span class="k">if</span> <span class="n">sql</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">'ERROR:'</span><span class="p">):</span>
+            <span class="k">return</span> <span class="n">sql</span>
+
+        <span class="k">return</span> <span class="n">sql</span>
+
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"Error generating query: </span><span class="si">{</span><span class="nb">str</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span>
+
+<span class="c1"># Test error handling</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 1 - Valid input:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">generate_sql_query_enhanced</span><span class="p">(</span><span class="s2">"users"</span><span class="p">,</span> <span class="s2">"get all active users"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 2 - Invalid input:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">generate_sql_query_enhanced</span><span class="p">(</span><span class="s2">""</span><span class="p">,</span> <span class="s2">""</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test 3 - Unclear requirements:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">generate_sql_query_enhanced</span><span class="p">(</span><span class="s2">"things"</span><span class="p">,</span> <span class="s2">"do stuff"</span><span class="p">))</span>
+</code></pre></div>
+<h3 id="enhancement-2-multi-step-processing">Enhancement 2: Multi-Step Processing</h3>
+<p>Sometimes you need multiple LLM calls to build something complex:</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">generate_complete_data_pipeline</span><span class="p">(</span><span class="n">requirements</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Generate a complete data pipeline with multiple steps.</span>
+<span class="sd">    Uses multiple LLM calls for different parts.</span>
+<span class="sd">    """</span>
+
+    <span class="n">model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+        <span class="n">LLM_MODEL</span><span class="p">,</span>
+        <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="c1"># Step 1: Generate extraction SQL</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"🔄 Step 1: Generating extraction query..."</span><span class="p">)</span>
+    <span class="n">extraction_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""Generate a SQL query to extract data based on:</span>
+<span class="s2">    </span><span class="si">{</span><span class="n">requirements</span><span class="si">}</span>
+
+<span class="s2">    Output ONLY the SQL query."""</span>
+
+    <span class="n">extraction_sql</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">extraction_prompt</span><span class="p">)</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="n">extraction_sql</span> <span class="o">=</span> <span class="n">extraction_sql</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```sql'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="c1"># Step 2: Generate transformation Python code</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"🔄 Step 2: Generating transformation code..."</span><span class="p">)</span>
+    <span class="n">transform_prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""Based on this extracted data:</span>
+<span class="s2">    </span><span class="si">{</span><span class="n">extraction_sql</span><span class="si">}</span>
+
+<span class="s2">    Generate Python code using pandas to:</span>
+<span class="s2">    1. Clean the data</span>
+<span class="s2">    2. Handle missing values</span>
+<span class="s2">    3. Create calculated columns if needed</span>
+
+<span class="s2">    Output ONLY Python code."""</span>
+
+    <span class="n">transform_code</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">transform_prompt</span><span class="p">)</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="n">transform_code</span> <span class="o">=</span> <span class="n">transform_code</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```python'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="c1"># Step 3: Generate load SQL</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"🔄 Step 3: Generating load statement..."</span><span class="p">)</span>
+    <span class="n">load_prompt</span> <span class="o">=</span> <span class="s2">"""Generate a SQL INSERT statement to load transformed data </span>
+<span class="s2">    into a target table. Output ONLY the SQL."""</span>
+
+    <span class="n">load_sql</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">load_prompt</span><span class="p">)</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="n">load_sql</span> <span class="o">=</span> <span class="n">load_sql</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```sql'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'```'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="c1"># Combine everything</span>
+    <span class="n">pipeline</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"""# Complete ETL Pipeline</span>
+
+<span class="s2">## 1. EXTRACT</span>
+<span class="si">{</span><span class="n">extraction_sql</span><span class="si">}</span>
+
+<span class="s2">## 2. TRANSFORM</span>
+<span class="si">{</span><span class="n">transform_code</span><span class="si">}</span>
+
+<span class="s2">## 3. LOAD</span>
+<span class="si">{</span><span class="n">load_sql</span><span class="si">}</span>
+<span class="s2">"""</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Pipeline generated!</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pipeline</span>
+
+<span class="c1"># Test it</span>
+<span class="n">pipeline</span> <span class="o">=</span> <span class="n">generate_complete_data_pipeline</span><span class="p">(</span>
+    <span class="s2">"Extract sales data from last month, calculate totals by region, load into summary table"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">pipeline</span><span class="p">)</span>
+</code></pre></div>
+<hr>
+<h2 id="final-challenge-production-ready-tool">🎯 Final Challenge: Production-Ready Tool</h2>
+<p>Take your tool and make it production-ready:</p>
+<p><strong>Requirements:</strong>
+1. ✓ Error handling for invalid inputs
+2. ✓ Clear user interface
+3. ✓ Multiple test cases passing
+4. ✓ Documentation (docstrings)
+5. ✓ Clean, usable output</p>
+<p><strong>Bonus features:</strong>
+- Save output to file
+- Validate generated code
+- Multiple output formats
+- Logging of generations</p>
+<p>Use the cell below:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># YOUR PRODUCTION-READY TOOL</span>
+<span class="c1"># Include all enhancements</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">my_production_tool</span><span class="p">():</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    [YOUR TOOL DESCRIPTION]</span>
+<span class="sd">    """</span>
+    <span class="k">pass</span>
+
+<span class="c1"># Interactive interface with error handling</span>
+
+
+<span class="c1"># Tests demonstrating it works</span>
+</code></pre></div>
+<hr>
+<h2 id="session-3-summary">📊 Session 3 Summary</h2>
+<p><strong>What you've learned:</strong></p>
+<p>✓ <strong>Tool-Using Agents</strong> - Functions that wrap LLM calls for specific tasks<br>
+✓ <strong>Code Generation</strong> - Producing SQL, Python, and other code<br>
+✓ <strong>Interactive Interfaces</strong> - Making tools easy to use<br>
+✓ <strong>Error Handling</strong> - Building robust, production-ready tools<br>
+✓ <strong>Multi-Step Processing</strong> - Combining multiple LLM calls  </p>
+<p><strong>What you've built:</strong></p>
+<ol>
+<li>SQL query generator</li>
+<li>Your chosen specialized tool</li>
+<li>Production-ready tool with enhancements</li>
+</ol>
+<hr>
+<h2 id="real-world-applications">🔗 Real-World Applications</h2>
+<p><strong>These tools are immediately useful in your work:</strong></p>
+<p><strong>Development:</strong>
+- Generate boilerplate code
+- Create test data
+- Build validation scripts</p>
+<p><strong>Documentation:</strong>
+- Explain existing queries
+- Generate technical specs
+- Create pipeline documentation</p>
+<p><strong>Quality Assurance:</strong>
+- Generate test cases
+- Create validation rules
+- Build monitoring checks</p>
+<p><strong>Training:</strong>
+- Generate examples for junior team members
+- Create learning materials
+- Build interactive tutorials</p>
+<hr>
+<h2 id="next-session-preview">🚀 Next Session Preview</h2>
+<p><strong>Session 4: Advanced Patterns</strong></p>
+<p>We'll explore:
+- Multi-agent systems (agents working together)
+- RAG patterns (connecting agents to documentation)
+- Conversation persistence (saving and loading chats)
+- Custom workflows</p>
+<p><strong>Preparation:</strong>
+Think about how two agents could work together to solve a complex data engineering problem.</p>
+<hr>
+<h2 id="save-your-tools">💾 Save Your Tools!</h2>
+<p><strong>File → Save a copy in Drive</strong></p>
+<p>These are tools you can actually use in your work!</p>
+<hr>
+<h2 id="reflection-questions">🤔 Reflection Questions</h2>
+<p>Before finishing:</p>
+<ol>
+<li>
+<p><strong>What's the most useful tool you built today?</strong></p>
+</li>
+<li>
+<p><strong>How would you integrate this into your daily workflow?</strong></p>
+</li>
+<li>
+<p><strong>What other code-generation tasks could benefit from this approach?</strong></p>
+</li>
+<li>
+<p><strong>How does this change your view of AI as a productivity tool?</strong></p>
+</li>
+<li>
+<p><strong>What would you build if you had unlimited time?</strong></p>
+</li>
+</ol>
+<p>Discuss with a colleague or prepare to share in Session 4!</p>
+<hr>
+<p><strong>Excellent work! You've built tools that generate actual, usable code.</strong> 🎉</p>
+<p><strong>See you in Session 4 where we'll combine agents to build even more powerful systems!</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.integrate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
