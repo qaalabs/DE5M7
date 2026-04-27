@@ -2,7 +2,7 @@
 
 ## Session 1
 
-- `09:30` VM Setup & Welcome (20 mins)
+- `09:30` 🖥️ VM Setup (20 mins)
 - `09:50` 1. Intro to Azure AI Studio & Custom Copilots (30 mins)
 - `10:20` **Practice**: [Lab 1 ~ Exploring Components of Azure AI Foundry](../labs/01-components-and-tools.md) (20 mins)
 

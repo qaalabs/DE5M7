@@ -2,7 +2,8 @@
 
 ## Session 1
 
-- `09:30`  (70 mins)
+- `09:30` 🌅 Welcome to Day 2 of DE5 Module 7 (10 mins)
+- `09:40`  (60 mins)
 
 ## ☕ Morning Break
 
@@ -20,5 +21,5 @@
 
 ## Session 4
 
-- `14:50`  (70 mins)
+- `14:50`  (60 mins)
 
