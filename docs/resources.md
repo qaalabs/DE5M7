@@ -3,7 +3,7 @@
 ## Links
 
 - Google Colab: https://colab.research.google.com/
-- GitHub Repo: https://github.com/ingwanelabs/emerging-tech
+- GitHub Repo: https://github.com/QAADE5/M7
 - Google AI Studio: https://aistudio.google.com
 
 ## QA Platform Labs
@@ -18,30 +18,23 @@
 
 ### Lab 3: Applied OpenAI Prompt Engineering
 - https://bud.sso.app.qa.com/lab/applied-openai-prompt-engineering/
-- *Takes approximatly ? minutes*
+- *Takes approximately 20 minutes*
 
 ### Lab 4: Create a Custom Copilot That Uses Your Own Data
 - https://bud.sso.app.qa.com/lab/create-a-custom-copilot-that-uses-your-own-data/
 - *Takes approximately 55 minutes*
  
-### Lab 5: Fine-Tune a Language Model for Chat Completion in the Microsoft Foundry
-- https://bud.sso.app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-the-azure-ai-foundry/
-- *Takes approximately 1h 15m minutes*
-- <mark>Fine Tuning alone can take 50 mins!</mark>
- 
 ### Lab 5: Explore Content Filters in Microsoft AI Foundry
 - https://bud.sso.app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/
 - *Takes approximately 20 minutes*
 
-## Lab 6: 
-- https://app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-the-azure-ai-foundry/
-
 ---
 ## Other QA Platform labs
 
-- https://app.qa.com/lab/introduction-to-the-openai-chat-completions-api/ (15 mins)
-- https://app.qa.com/lab/image-recognition/ (40 mins)
-- https://app.qa.com/lab/transcribing-audio-files-with-google-cloud-speech-to-text/
+- https://bud.sso.app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-the-azure-ai-foundry/ -- Fine-Tune a Language Model (1h 15m -- fine-tuning alone takes ~50 mins)
+- https://bud.sso.app.qa.com/lab/introduction-to-the-openai-chat-completions-api/ (15 mins)
+- https://bud.sso.app.qa.com/lab/image-recognition/ (40 mins)
+- https://bud.sso.app.qa.com/lab/transcribing-audio-files-with-google-cloud-speech-to-text/
 
 ---
 ## MS Learn
