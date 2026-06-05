@@ -3,7 +3,7 @@
 ## Session 1
 
 - 🖥️ VM Setup
-- Intro to AI Studio & Custom
+- Introduction to AI Foundry
 - **Practice**: [Lab 1 ~ Exploring Azure AI Foundry](../labs/01-components-and-tools.md)
 
 ## ☕ Morning Break

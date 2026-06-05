@@ -4,7 +4,7 @@
 
 ### Session 1
 
-- `09:50` [Intro to AI Studio & Custom](day1/lesson1.md) (30 mins)
+- `09:50` [Introduction to AI Foundry](day1/lesson1.md) (30 mins)
 - `10:20` **Practice**: [Lab 1 ~ Exploring Azure AI Foundry](labs/01-components-and-tools.md) (20 mins)
 
 ### Session 2
