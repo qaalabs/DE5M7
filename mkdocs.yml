@@ -1,5 +1,5 @@
 # Site name
-site_name: DE5M7 - Apprenticeship Materials
+site_name: Module 7 - Emerging Technologies
 dev_addr: '0.0.0.0:8000'
 
 # Navigation menu
@@ -7,6 +7,14 @@ nav:
   - Overview: index.md
 
   - Agenda:
+    - Day 1: agenda/day1.md
+
+  - "Day 1 - Developing Custom Copilots":
+    - "Lab 1 ~ Exploring Azure AI Foundry": labs/01-components-and-tools.md
+    - "Lab 2 ~ Model Selection & Deployment": labs/02-explore-deploy-chat.md
+    - "Lab 3 ~ OpenAI Prompt Engineering": labs/03-openai-prompt.md
+    - "Lab 4 ~ Custom Copilot with Own Data": labs/04-create-custom-copilot.md
+    - "Lab 5 ~ Content Filters in AI Foundry": labs/05-content-filters.md
 
   - Resources: resources.md
 
