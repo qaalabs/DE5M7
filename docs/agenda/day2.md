@@ -1,4 +1,4 @@
-# Day 2 - Implementing Custom Copliots
+# Day 2 - Agents With Google Colab
 
 ## Session 1
 
@@ -10,13 +10,19 @@
 
 ## Session 2
 
+- What is a System Prompt?
+- Demo: Generic vs Specialised Agent
 - Lab 2 - Specialised Agents
+- **Discussion**: Compare: Did the Examples Help?
 
 ## 🥪🥤 Lunch Break
 
 ## Session 3
 
+- What is a Tool-Using Agent?
+- Run the SQL Generator Demo
 - Lab 03 - Tool Using Agents
+- **Discussion**: What Did You Build?
 
 ## ☕ Afternoon Break
 

@@ -26,23 +26,29 @@
 
 ---
 
-## Day 2 - Implementing Custom Copliots
+## Day 2 - Agents With Google Colab
 
 ### Session 1
 
 - `09:40` Introduction to Google Colab (10 mins)
-- `09:50` Lab 1 - First LLM Call (50 mins)
+- `09:50` [Lab 1 - First LLM Call](day2/lab01.md) (50 mins)
 
 ### Session 2
 
-- `11:00` Lab 2 - Specialised Agents (80 mins)
+- `11:00` What is a System Prompt? (10 mins)
+- `11:10` Demo: Generic vs Specialised Agent (10 mins)
+- `11:20` [Lab 2 - Specialised Agents](day2/lab02.md) (50 mins)
+- `12:10` **Discussion**: Compare: Did the Examples Help? (10 mins)
 
 ### Session 3
 
-- `13:20` Lab 03 - Tool Using Agents (70 mins)
+- `13:20` What is a Tool-Using Agent? (10 mins)
+- `13:30` Run the SQL Generator Demo (10 mins)
+- `13:40` [Lab 03 - Tool Using Agents](day2/lab03.md) (40 mins)
+- `14:20` **Discussion**: What Did You Build? (10 mins)
 
 ### Session 4
 
-- `14:50` Lab 04 - advanced-patterns (50 mins)
+- `14:50` [Lab 04 - advanced-patterns](day2/lab04.md) (50 mins)
 
 ---
