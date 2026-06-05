@@ -6,6 +6,7 @@ nav = [
   {"Overview" = "index.md"},
   {"Agenda" = [
     {"Day 1" = "agenda/day1.md"},
+    {"Day 2" = "agenda/day2.md"},
   ]},
   {"Day 1 - Developing Custom Copilots" = [
     {"Lab 1 ~ Exploring Azure AI Foundry" = "labs/01-components-and-tools.md"},
@@ -13,6 +14,10 @@ nav = [
     {"Lab 3 ~ OpenAI Prompt Engineering" = "labs/03-openai-prompt.md"},
     {"Lab 4 ~ Custom Copilot with Own Data" = "labs/04-create-custom-copilot.md"},
     {"Lab 5 ~ Content Filters in AI Foundry" = "labs/05-content-filters.md"},
+  ]},
+  {"Day 2 - Agents With Google Colab" = [
+    {"Demo: Generic vs Specialised Agent" = "day2/02-specialised-agents.md"},
+    {"Run the SQL Generator Demo" = "day2/03-tool-using-agents.md"},
   ]},
   {"Resources" = "resources.md"},
 ]
