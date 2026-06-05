@@ -2,24 +2,26 @@
 
 ## Session 1
 
-- `09:30` 🌅 Welcome to Day 2 of DE5 Module 7 (10 mins)
-- `09:40`  (60 mins)
+- 🌅 Welcome to Day 2 of DE5 Module 7
+- Introduction to Google Colab
+- Lab 1 - First LLM Call
 
 ## ☕ Morning Break
 
 ## Session 2
 
-- `11:00`  (80 mins)
+- Lab 2 - Specialised Agents
 
 ## 🥪🥤 Lunch Break
 
 ## Session 3
 
-- `13:20`  (70 mins)
+- Lab 03 - Tool Using Agents
 
 ## ☕ Afternoon Break
 
 ## Session 4
 
-- `14:50`  (60 mins)
+- Lab 04 - advanced-patterns
+- **Activity**: 💯 Evaluation
 
