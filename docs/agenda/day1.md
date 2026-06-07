@@ -3,7 +3,8 @@
 ## Session 1
 
 - 🖥️ VM Setup
-- Introduction to AI Foundry
+- **Discussion**: AI SWOT Analysis
+- [Introduction to AI Foundry](../day1/lesson1.md)
 - **Practice**: [Lab 1 ~ Exploring Azure AI Foundry](../labs/01-components-and-tools.md)
 
 ## ☕ Morning Break
