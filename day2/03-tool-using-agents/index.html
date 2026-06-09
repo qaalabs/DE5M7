@@ -726,7 +726,8 @@
 <h1 id="module-7-ai-agents-for-data-engineering">Module 7 - AI Agents for Data Engineering</h1>
 <h1 id="session-3-tool-using-agents">Session 3: Tool-Using Agents</h1>
 <h2 id="what-were-building-today">What We're Building Today</h2>
-<p>In Sessions 1 and 2, you built conversational agents. Today we're making agents that <strong>DO things</strong> - they generate code, create files, produce actual deliverables.</p>
+<p>In Sessions 1 and 2, you built conversational agents. </p>
+<p>In this session we are making agents that <strong>DO things</strong> - they generate code, create files, produce actual deliverables.</p>
 <p><strong>By the end of this session:</strong></p>
 <ul>
 <li>✓ Understand the difference between chatting and tool use</li>
@@ -816,10 +817,12 @@
 <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">✓ Ready to copy and paste into your database!"</span><span class="p">)</span>
 </code></pre></div>
 <h3 id="what-just-happened">🔍 What Just Happened?</h3>
-<p>We created a <strong>function</strong> that:
-1. Takes structured input (table name, requirements)
-2. Calls the LLM with specific instructions
-3. Returns clean, usable output (SQL query)</p>
+<p>We created a <strong>function</strong> that:</p>
+<ol>
+<li>Takes structured input (table name, requirements)</li>
+<li>Calls the LLM with specific instructions</li>
+<li>Returns clean, usable output (SQL query)</li>
+</ol>
 <p><strong>This is a tool-using agent!</strong></p>
 <p>It's not chatting - it's producing a deliverable.</p>
 <hr>
@@ -893,24 +896,24 @@
 <p>Now it's your turn! Choose one of these tools to build:</p>
 <h3 id="option-1-data-quality-validation-generator">Option 1: Data Quality Validation Generator</h3>
 <p><strong>What it does:</strong> Generates Python code to validate datasets</p>
-<p><strong>Input:</strong> Dataset description, validation requirements<br>
-<strong>Output:</strong> Python code with validation checks</p>
+<p><strong>Input:</strong> Dataset description, validation requirements  </p>
+<p><strong>Output:</strong> Python code with validation checks</p>
 <h3 id="option-2-sql-query-explainer">Option 2: SQL Query Explainer</h3>
 <p><strong>What it does:</strong> Takes a SQL query and explains it line by line</p>
-<p><strong>Input:</strong> SQL query<br>
-<strong>Output:</strong> Detailed explanation of what the query does</p>
+<p><strong>Input:</strong> SQL query  </p>
+<p><strong>Output:</strong> Detailed explanation of what the query does</p>
 <h3 id="option-3-etl-pipeline-pseudocode-generator">Option 3: ETL Pipeline Pseudocode Generator</h3>
 <p><strong>What it does:</strong> Creates pipeline design from requirements</p>
-<p><strong>Input:</strong> Source/target description, transformation needs<br>
-<strong>Output:</strong> Step-by-step pipeline pseudocode</p>
+<p><strong>Input:</strong> Source/target description, transformation needs  </p>
+<p><strong>Output:</strong> Step-by-step pipeline pseudocode</p>
 <h3 id="option-4-data-type-converter">Option 4: Data Type Converter</h3>
 <p><strong>What it does:</strong> Generates code to convert between data types</p>
-<p><strong>Input:</strong> Current format, target format, sample data<br>
-<strong>Output:</strong> Python code to perform conversion</p>
+<p><strong>Input:</strong> Current format, target format, sample data  </p>
+<p><strong>Output:</strong> Python code to perform conversion</p>
 <h3 id="option-5-test-data-generator">Option 5: Test Data Generator</h3>
 <p><strong>What it does:</strong> Creates sample datasets for testing</p>
-<p><strong>Input:</strong> Schema description, number of rows<br>
-<strong>Output:</strong> Python code to generate realistic test data</p>
+<p><strong>Input:</strong> Schema description, number of rows  </p>
+<p><strong>Output:</strong> Python code to generate realistic test data</p>
 <hr>
 <h2 id="template-build-your-tool">🎯 Template: Build Your Tool</h2>
 <p>Use this template to build your chosen tool:</p>
@@ -1073,17 +1076,21 @@
 <hr>
 <h2 id="activity-build-and-test-your-tool">🎯 Activity: Build and Test Your Tool</h2>
 <p><strong>Time: 30 minutes</strong></p>
-<p><strong>Steps:</strong>
-1. Choose which tool you're building (or create your own)
-2. Write the function using the template
-3. Test with 3-5 different scenarios
-4. Refine the system prompt based on results
-5. Add an interactive interface if time allows</p>
-<p><strong>Success criteria:</strong>
-- ✓ Function runs without errors
-- ✓ Output is clean and usable
-- ✓ Produces production-ready code/content
-- ✓ Handles different scenarios appropriately</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Choose which tool you're building (or create your own)</li>
+<li>Write the function using the template</li>
+<li>Test with 3-5 different scenarios</li>
+<li>Refine the system prompt based on results</li>
+<li>Add an interactive interface if time allows</li>
+</ol>
+<p><strong>Success criteria:</strong></p>
+<ul>
+<li>✓ Function runs without errors</li>
+<li>✓ Output is clean and usable</li>
+<li>✓ Produces production-ready code/content</li>
+<li>✓ Handles different scenarios appropriately</li>
+</ul>
 <p>Use the cell below to build your tool:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># BUILD YOUR TOOL HERE</span>
 <span class="c1"># Copy the template from above and customize it</span>
