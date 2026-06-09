@@ -30,5 +30,5 @@
 - **Practice**: [Lab 4 ~ Custom Copilot with Own Data](../labs/04-create-custom-copilot.md)
 - **Practice**: [Lab 5 ~ Content Filters in AI Foundry](../labs/05-content-filters.md)
 
-## 🎁 Wrap
+## 🎁 Wrap + Prep for Tomorrow
 
