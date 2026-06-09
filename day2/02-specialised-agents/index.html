@@ -16,7 +16,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
     
     
       
@@ -727,11 +727,13 @@
 <h1 id="session-2-specialised-agents-with-system-prompts">Session 2: Specialised Agents with System Prompts</h1>
 <h2 id="what-were-building-today">What We're Building Today</h2>
 <p>In Session 1, you built a general conversational agent. Today we're making it <strong>specialised</strong> for specific data engineering tasks.</p>
-<p><strong>By the end of this session:</strong>
-- ✓ Understand system prompts and how they shape agent behaviour
-- ✓ Create a specialised data engineering agent
-- ✓ Use examples to improve response quality
-- ✓ Build an agent useful for your actual work</p>
+<p><strong>By the end of this session:</strong></p>
+<ul>
+<li>✓ Understand system prompts and how they shape agent behaviour</li>
+<li>✓ Create a specialised data engineering agent</li>
+<li>✓ Use examples to improve response quality</li>
+<li>✓ Build an agent useful for your actual work</li>
+</ul>
 <hr>
 <h2 id="quick-recap-where-we-left-off">Quick Recap: Where We Left Off</h2>
 <p>In Session 1, we built this:</p>
@@ -743,11 +745,13 @@
 <p><strong>Solution:</strong> System prompts!</p>
 <hr>
 <h2 id="part-1-understanding-system-prompts">Part 1: Understanding System Prompts</h2>
-<p>A <strong>system prompt</strong> (also called system instruction) tells the LLM:
-- Who it is
-- What it's good at
-- How it should respond
-- What style to use</p>
+<p>A <strong>system prompt</strong> (also called system instruction) tells the LLM:</p>
+<ul>
+<li>Who it is</li>
+<li>What it's good at</li>
+<li>How it should respond</li>
+<li>What style to use</li>
+</ul>
 <p>Think of it as the agent's "job description" or "persona".</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># First, let's set up our imports and API key</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">google.colab</span><span class="w"> </span><span class="kn">import</span> <span class="n">userdata</span>
@@ -810,11 +814,13 @@
 <span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
 </code></pre></div>
 <h3 id="notice-the-difference">🔍 Notice the Difference?</h3>
-<p>The specialised agent:
-- Asks clarifying questions (SQL or Python?)
-- Provides code examples
-- Focuses on data engineering context
-- Uses appropriate technical terminology</p>
+<p>The specialised agent:</p>
+<ul>
+<li>Asks clarifying questions (SQL or Python?)</li>
+<li>Provides code examples</li>
+<li>Focuses on data engineering context</li>
+<li>Uses appropriate technical terminology</li>
+</ul>
 <p>The generic agent gives a broader, less focused answer.</p>
 <p><strong>This is the power of system prompts!</strong></p>
 <hr>
@@ -822,31 +828,41 @@
 <p>Now it's your turn. You're going to create an agent specialised for a specific data engineering task.</p>
 <h3 id="choose-your-agent-type">Choose Your Agent Type:</h3>
 <p>Pick ONE that would be most useful for your work:</p>
-<p><strong>Option 1: SQL Query Helper</strong>
-- Explains SQL queries
-- Suggests optimisations
-- Helps write complex queries
-- Identifies performance issues</p>
-<p><strong>Option 2: Data Quality Checker</strong>
-- Suggests validation rules
-- Generates data quality checks
-- Identifies common quality issues
-- Creates Python validation code</p>
-<p><strong>Option 3: ETL Troubleshooting Assistant</strong>
-- Helps debug pipeline failures
-- Suggests error handling approaches
-- Identifies common ETL issues
-- Recommends solutions</p>
-<p><strong>Option 4: Database Design Advisor</strong>
-- Helps with schema design
-- Suggests normalisation approaches
-- Recommends indexes
-- Advises on data types</p>
-<p><strong>Option 5: Python Data Processing Helper</strong>
-- Assists with pandas operations
-- Helps with data transformations
-- Suggests efficient approaches
-- Debugs data processing code</p>
+<p><strong>Option 1: SQL Query Helper</strong></p>
+<ul>
+<li>Explains SQL queries</li>
+<li>Suggests optimisations</li>
+<li>Helps write complex queries</li>
+<li>Identifies performance issues</li>
+</ul>
+<p><strong>Option 2: Data Quality Checker</strong></p>
+<ul>
+<li>Suggests validation rules</li>
+<li>Generates data quality checks</li>
+<li>Identifies common quality issues</li>
+<li>Creates Python validation code</li>
+</ul>
+<p><strong>Option 3: ETL Troubleshooting Assistant</strong></p>
+<ul>
+<li>Helps debug pipeline failures</li>
+<li>Suggests error handling approaches</li>
+<li>Identifies common ETL issues</li>
+<li>Recommends solutions</li>
+</ul>
+<p><strong>Option 4: Database Design Advisor</strong></p>
+<ul>
+<li>Helps with schema design</li>
+<li>Suggests normalisation approaches</li>
+<li>Recommends indexes</li>
+<li>Advises on data types</li>
+</ul>
+<p><strong>Option 5: Python Data Processing Helper</strong></p>
+<ul>
+<li>Assists with pandas operations</li>
+<li>Helps with data transformations</li>
+<li>Suggests efficient approaches</li>
+<li>Debugs data processing code</li>
+</ul>
 <p><strong>Decision time:</strong> Which one did you choose? Make a note!</p>
 <hr>
 <h2 id="activity-build-your-system-prompt">🎯 Activity: Build Your System Prompt</h2>

@@ -12,7 +12,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
     
     
       
@@ -711,11 +711,13 @@
 <h1 id="session-4-advanced-patterns-showcase">Session 4: Advanced Patterns &amp; Showcase</h1>
 <h2 id="what-were-building-today">What We're Building Today</h2>
 <p>You've built conversational agents, specialised agents, and tool-using agents. Now we're taking it further with advanced patterns.</p>
-<p><strong>By the end of this session:</strong>
-- ✓ Understand multi-agent systems (agents working together)
-- ✓ Implement RAG patterns (agents with context/documentation)
-- ✓ Polish your agents for production use
-- ✓ Showcase your work to peers</p>
+<p><strong>By the end of this session:</strong></p>
+<ul>
+<li>✓ Understand multi-agent systems (agents working together)</li>
+<li>✓ Implement RAG patterns (agents with context/documentation)</li>
+<li>✓ Polish your agents for production use</li>
+<li>✓ Showcase your work to peers</li>
+</ul>
 <hr>
 <h2 id="quick-recap-your-journey-so-far">Quick Recap: Your Journey So Far</h2>
 <p><strong>Session 1:</strong> First LLM call → Conversational agent<br>
@@ -726,17 +728,17 @@
 <h2 id="part-1-choose-your-path">Part 1: Choose Your Path</h2>
 <p>You have three options for today. Pick the one that interests you most or would be most useful for your work.</p>
 <h3 id="option-a-multi-agent-systems">Option A: Multi-Agent Systems</h3>
-<p><strong>What:</strong> Two or more agents working together on a task<br>
-<strong>Example:</strong> One agent generates SQL, another reviews and optimises it<br>
-<strong>Use case:</strong> Complex workflows requiring different expertise  </p>
+<p><strong>What:</strong> Two or more agents working together on a task  </p>
+<p><strong>Example:</strong> One agent generates SQL, another reviews and optimises it  </p>
+<p><strong>Use case:</strong> Complex workflows requiring different expertise  </p>
 <h3 id="option-b-rag-pattern-retrieval-augmented-generation">Option B: RAG Pattern (Retrieval-Augmented Generation)</h3>
-<p><strong>What:</strong> Agents with access to specific documentation/context<br>
-<strong>Example:</strong> Agent that follows your company's coding standards<br>
-<strong>Use case:</strong> Consistent outputs based on your rules/documentation  </p>
+<p><strong>What:</strong> Agents with access to specific documentation/context  </p>
+<p><strong>Example:</strong> Agent that follows your company's coding standards  </p>
+<p><strong>Use case:</strong> Consistent outputs based on your rules/documentation  </p>
 <h3 id="option-c-production-polish">Option C: Production Polish</h3>
-<p><strong>What:</strong> Make your existing agents production-ready<br>
-<strong>Example:</strong> Add error handling, logging, save conversations<br>
-<strong>Use case:</strong> Deploy agents for actual team use  </p>
+<p><strong>What:</strong> Make your existing agents production-ready  </p>
+<p><strong>Example:</strong> Add error handling, logging, save conversations  </p>
+<p><strong>Use case:</strong> Deploy agents for actual team use  </p>
 <p><strong>Make your choice and continue to the relevant section below!</strong></p>
 <hr>
 <div class="highlight"><pre><span></span><code><span class="c1"># Setup - run this first regardless of which path you choose</span>
@@ -900,11 +902,13 @@
 <h1 id="option-b-rag-pattern-context-aware-agents">OPTION B: RAG Pattern (Context-Aware Agents)</h1>
 <h2 id="concept-agents-with-documentation">Concept: Agents with Documentation</h2>
 <p>RAG = Retrieval-Augmented Generation</p>
-<p>Instead of the agent using only its training, we give it:
-- Your company's coding standards
-- Your database schema documentation
-- Your team's best practices
-- Specific examples from your work</p>
+<p>Instead of the agent using only its training, we give it:</p>
+<ul>
+<li>Your company's coding standards</li>
+<li>Your database schema documentation</li>
+<li>Your team's best practices</li>
+<li>Specific examples from your work</li>
+</ul>
 <p><strong>Result:</strong> Consistent, context-aware responses</p>
 <hr>
 <h2 id="example-sql-generator-with-company-standards">Example: SQL Generator with Company Standards</h2>
@@ -969,18 +973,22 @@
 <span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
 </code></pre></div>
 <h3 id="notice-the-difference">Notice the Difference?</h3>
-<p>The agent now:
-- Uses your naming conventions
-- Follows your query standards
-- Applies your performance rules
-- Generates consistent, compliant code</p>
+<p>The agent now:</p>
+<ul>
+<li>Uses your naming conventions</li>
+<li>Follows your query standards</li>
+<li>Applies your performance rules</li>
+<li>Generates consistent, compliant code</li>
+</ul>
 <hr>
 <h2 id="activity-build-your-rag-agent">🎯 Activity: Build Your RAG Agent</h2>
-<p><strong>Create context documentation for:</strong>
-1. Your team's Python coding standards
-2. Your database schema (table names, relationships)
-3. Your ETL pipeline patterns
-4. Your data quality rules</p>
+<p><strong>Create context documentation for:</strong></p>
+<ol>
+<li>Your team's Python coding standards</li>
+<li>Your database schema (table names, relationships)</li>
+<li>Your ETL pipeline patterns</li>
+<li>Your data quality rules</li>
+</ol>
 <p>Then build an agent that uses it:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># YOUR CONTEXT/DOCUMENTATION</span>
 <span class="n">my_context</span> <span class="o">=</span> <span class="s2">"""</span>
@@ -1016,12 +1024,14 @@
 <hr>
 <h1 id="option-c-production-polish_1">OPTION C: Production Polish</h1>
 <h2 id="making-agents-production-ready">Making Agents Production-Ready</h2>
-<p>Your agents work, but are they ready for real use? Let's add:
-1. Error handling
-2. Input validation
-3. Conversation logging
-4. Help menus
-5. Save/load functionality</p>
+<p>Your agents work, but are they ready for real use? Let's add:</p>
+<ol>
+<li>Error handling</li>
+<li>Input validation</li>
+<li>Conversation logging</li>
+<li>Help menus</li>
+<li>Save/load functionality</li>
+</ol>
 <hr>
 <h2 id="example-production-ready-sql-generator">Example: Production-Ready SQL Generator</h2>
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
@@ -1182,16 +1192,20 @@
 <hr>
 <h1 id="part-2-showcase-25-minutes">Part 2: Showcase (25 minutes)</h1>
 <h2 id="preparation-5-minutes">Preparation (5 minutes)</h2>
-<p><strong>Prepare to demonstrate:</strong>
-1. What you built today
-2. One specific use case
-3. A live demo</p>
-<p><strong>Structure your demo:</strong>
-- Name your agent (30 seconds)
-- Explain what it does (1 minute)
-- Show it working (2 minutes)
-- Explain workplace application (1 minute)
-- Questions from peers (30 seconds)</p>
+<p><strong>Prepare to demonstrate:</strong></p>
+<ol>
+<li>What you built today</li>
+<li>One specific use case</li>
+<li>A live demo</li>
+</ol>
+<p><strong>Structure your demo:</strong></p>
+<ul>
+<li>Name your agent (30 seconds)</li>
+<li>Explain what it does (1 minute)</li>
+<li>Show it working (2 minutes)</li>
+<li>Explain workplace application (1 minute)</li>
+<li>Questions from peers (30 seconds)</li>
+</ul>
 <p><strong>Total: 5 minutes per person</strong></p>
 <hr>
 <h2 id="demo-template">Demo Template</h2>
@@ -1208,12 +1222,14 @@
 <h3 id="5-questions-30-seconds">5. Questions (30 seconds)</h3>
 <hr>
 <h2 id="demo-checklist">Demo Checklist</h2>
-<p>Before presenting:
-- [ ] Test your agent one more time
-- [ ] Have a backup example ready
-- [ ] Clear any error messages from screen
-- [ ] Know your talking points
-- [ ] Be ready to explain the code if asked</p>
+<p>Before presenting:</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Test your agent one more time</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Have a backup example ready</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Clear any error messages from screen</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Know your talking points</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Be ready to explain the code if asked</li>
+</ul>
 <hr>
 <h1 id="part-3-reflection-next-steps-5-minutes">Part 3: Reflection &amp; Next Steps (5 minutes)</h1>
 <h2 id="todays-achievements">Today's Achievements</h2>
@@ -1242,63 +1258,83 @@
 </li>
 </ol>
 <h3 id="group-discussion-3-minutes">Group Discussion (3 minutes)</h3>
-<p>Share with the group:
-- One thing you'll implement at work this week
-- One thing you want to learn more about</p>
+<p>Share with the group:</p>
+<ul>
+<li>One thing you'll implement at work this week</li>
+<li>One thing you want to learn more about</li>
+</ul>
 <hr>
 <h2 id="next-steps-resources">Next Steps &amp; Resources</h2>
 <h3 id="continue-learning">Continue Learning:</h3>
-<p><strong>Your Free Resources:</strong>
-- All your notebooks are saved in Google Drive
-- Gemini API free tier continues to work
-- Experiment anytime!</p>
-<p><strong>Explore Further:</strong>
-- Google AI documentation: ai.google.dev
-- Prompt engineering guides: promptingguide.ai
-- LangChain for complex workflows: langchain.com</p>
+<p><strong>Your Free Resources:</strong></p>
+<ul>
+<li>All your notebooks are saved in Google Drive</li>
+<li>Gemini API free tier continues to work</li>
+<li>Experiment anytime!</li>
+</ul>
+<p><strong>Explore Further:</strong></p>
+<ul>
+<li>Google AI documentation: ai.google.dev</li>
+<li>Prompt engineering guides: promptingguide.ai</li>
+<li>LangChain for complex workflows: langchain.com</li>
+</ul>
 <h3 id="professional-development">Professional Development:</h3>
-<p><strong>Skills Gained Today:</strong>
-- ✓ LLM API integration (S14: Identify new tools)
-- ✓ Prompt engineering (S28: Assess new technology)
-- ✓ Production deployment (S29: Keep up to date)
-- ✓ System design patterns</p>
-<p><strong>Career Applications:</strong>
-- Automation of repetitive tasks
-- Code generation and review
-- Documentation creation
-- Team productivity tools</p>
+<p><strong>Skills Gained Today:</strong></p>
+<ul>
+<li>✓ LLM API integration (S14: Identify new tools)</li>
+<li>✓ Prompt engineering (S28: Assess new technology)</li>
+<li>✓ Production deployment (S29: Keep up to date)</li>
+<li>✓ System design patterns</li>
+</ul>
+<p><strong>Career Applications:</strong></p>
+<ul>
+<li>Automation of repetitive tasks</li>
+<li>Code generation and review</li>
+<li>Documentation creation</li>
+<li>Team productivity tools</li>
+</ul>
 <hr>
 <h2 id="final-thoughts">Final Thoughts</h2>
 <h3 id="remember">Remember:</h3>
-<p><strong>AI agents are tools, not replacements:</strong>
-- They augment your expertise
-- They handle repetitive tasks
-- They ensure consistency
-- You provide the judgement and context</p>
-<p><strong>The best agents:</strong>
-- Solve real problems
-- Save actual time
-- Improve quality
-- Are easy to use</p>
+<p><strong>AI agents are tools, not replacements:</strong></p>
+<ul>
+<li>They augment your expertise</li>
+<li>They handle repetitive tasks</li>
+<li>They ensure consistency</li>
+<li>You provide the judgement and context</li>
+</ul>
+<p><strong>The best agents:</strong></p>
+<ul>
+<li>Solve real problems</li>
+<li>Save actual time</li>
+<li>Improve quality</li>
+<li>Are easy to use</li>
+</ul>
 <p><strong>You now have the skills to build these!</strong></p>
 <hr>
 <h2 id="dont-forget">💾 Don't Forget!</h2>
-<p><strong>Save your work:</strong>
-- File → Save a copy in Drive
-- Keep all four session notebooks together</p>
-<p><strong>Share your success:</strong>
-- Show your team what you built
-- Share your notebooks with colleagues
-- Document your agents for future reference</p>
+<p><strong>Save your work:</strong></p>
+<ul>
+<li>File → Save a copy in Drive</li>
+<li>Keep all four session notebooks together</li>
+</ul>
+<p><strong>Share your success:</strong></p>
+<ul>
+<li>Show your team what you built</li>
+<li>Share your notebooks with colleagues</li>
+<li>Document your agents for future reference</li>
+</ul>
 <hr>
 <h2 id="congratulations">🎉 Congratulations!</h2>
 <p>You've completed Module 7: AI Agents for Data Engineering!</p>
-<p><strong>You can now:</strong>
-- ✓ Build conversational AI agents
-- ✓ Create specialised domain agents
-- ✓ Generate code with AI tools
-- ✓ Implement advanced patterns
-- ✓ Deploy production-ready systems</p>
+<p><strong>You can now:</strong></p>
+<ul>
+<li>✓ Build conversational AI agents</li>
+<li>✓ Create specialised domain agents</li>
+<li>✓ Generate code with AI tools</li>
+<li>✓ Implement advanced patterns</li>
+<li>✓ Deploy production-ready systems</li>
+</ul>
 <p><strong>Most importantly:</strong>
 You've moved from passive AI consumption (using ChatGPT) to active AI creation (building your own agents).</p>
 <p><strong>This is the future of data engineering - and you're ready for it!</strong></p>
