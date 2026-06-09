@@ -1,6 +1,7 @@
 ## Session 1 -- Setup & First LLM Call
 
 **Notebook:** `QAADE5/M7/colab/01-first-llm-call.ipynb`
+
 **Learner doc:** `day2/01-first-llm-call.md`
 
 **Goal:** Everyone has a working conversational agent by 10:40.
@@ -9,7 +10,7 @@
 
 ### 9:50 -- Open notebook (10 mins)
 
-Share the notebook (Colab link or via GitHub at `ingwaneorg/ingwanelabs`).
+Share the notebook (Colab link or via GitHub at `QAADE5/M7`).
 
 Learners: File -> Save a copy in Drive. **Do not let them skip this** -- they'll lose work.
 

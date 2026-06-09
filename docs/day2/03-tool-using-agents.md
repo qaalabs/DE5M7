@@ -6,6 +6,7 @@
 In Sessions 1 and 2, you built conversational agents. Today we're making agents that **DO things** - they generate code, create files, produce actual deliverables.
 
 **By the end of this session:**
+
 - ✓ Understand the difference between chatting and tool use
 - ✓ Build agents that generate SQL queries
 - ✓ Create data validation code generators
@@ -16,12 +17,14 @@ In Sessions 1 and 2, you built conversational agents. Today we're making agents 
 ## Quick Recap: Conversational vs Tool-Using Agents
 
 **Conversational Agent (Sessions 1-2):**
+
 - Answers questions
 - Provides explanations
 - Gives advice
 - Remembers context
 
 **Tool-Using Agent (Today):**
+
 - Generates code
 - Creates files
 - Produces deliverables
@@ -591,6 +594,7 @@ print(pipeline)
 Take your tool and make it production-ready:
 
 **Requirements:**
+
 1. ✓ Error handling for invalid inputs
 2. ✓ Clear user interface
 3. ✓ Multiple test cases passing
@@ -598,6 +602,7 @@ Take your tool and make it production-ready:
 5. ✓ Clean, usable output
 
 **Bonus features:**
+
 - Save output to file
 - Validate generated code
 - Multiple output formats
@@ -648,21 +653,25 @@ def my_production_tool():
 **These tools are immediately useful in your work:**
 
 **Development:**
+
 - Generate boilerplate code
 - Create test data
 - Build validation scripts
 
 **Documentation:**
+
 - Explain existing queries
 - Generate technical specs
 - Create pipeline documentation
 
 **Quality Assurance:**
+
 - Generate test cases
 - Create validation rules
 - Build monitoring checks
 
 **Training:**
+
 - Generate examples for junior team members
 - Create learning materials
 - Build interactive tutorials
@@ -674,6 +683,7 @@ def my_production_tool():
 **Session 4: Advanced Patterns**
 
 We'll explore:
+
 - Multi-agent systems (agents working together)
 - RAG patterns (connecting agents to documentation)
 - Conversation persistence (saving and loading chats)

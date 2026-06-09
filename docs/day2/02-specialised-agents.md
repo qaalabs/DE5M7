@@ -6,6 +6,7 @@
 In Session 1, you built a general conversational agent. Today we're making it **specialised** for specific data engineering tasks.
 
 **By the end of this session:**
+
 - ✓ Understand system prompts and how they shape agent behaviour
 - ✓ Create a specialised data engineering agent
 - ✓ Use examples to improve response quality
@@ -32,6 +33,7 @@ response = chat.send_message("Your question here")
 ## Part 1: Understanding System Prompts
 
 A **system prompt** (also called system instruction) tells the LLM:
+
 - Who it is
 - What it's good at
 - How it should respond
@@ -113,6 +115,7 @@ display(Markdown(response.text))
 ### 🔍 Notice the Difference?
 
 The specialised agent:
+
 - Asks clarifying questions (SQL or Python?)
 - Provides code examples
 - Focuses on data engineering context
@@ -133,30 +136,35 @@ Now it's your turn. You're going to create an agent specialised for a specific d
 Pick ONE that would be most useful for your work:
 
 **Option 1: SQL Query Helper**
+
 - Explains SQL queries
 - Suggests optimisations
 - Helps write complex queries
 - Identifies performance issues
 
 **Option 2: Data Quality Checker**
+
 - Suggests validation rules
 - Generates data quality checks
 - Identifies common quality issues
 - Creates Python validation code
 
 **Option 3: ETL Troubleshooting Assistant**
+
 - Helps debug pipeline failures
 - Suggests error handling approaches
 - Identifies common ETL issues
 - Recommends solutions
 
 **Option 4: Database Design Advisor**
+
 - Helps with schema design
 - Suggests normalisation approaches
 - Recommends indexes
 - Advises on data types
 
 **Option 5: Python Data Processing Helper**
+
 - Assists with pandas operations
 - Helps with data transformations
 - Suggests efficient approaches

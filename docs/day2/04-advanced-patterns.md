@@ -6,6 +6,7 @@
 You've built conversational agents, specialised agents, and tool-using agents. Now we're taking it further with advanced patterns.
 
 **By the end of this session:**
+
 - ✓ Understand multi-agent systems (agents working together)
 - ✓ Implement RAG patterns (agents with context/documentation)
 - ✓ Polish your agents for production use
@@ -29,17 +30,23 @@ You have three options for today. Pick the one that interests you most or would 
 
 ### Option A: Multi-Agent Systems
 **What:** Two or more agents working together on a task  
+
 **Example:** One agent generates SQL, another reviews and optimises it  
+
 **Use case:** Complex workflows requiring different expertise  
 
 ### Option B: RAG Pattern (Retrieval-Augmented Generation)
 **What:** Agents with access to specific documentation/context  
+
 **Example:** Agent that follows your company's coding standards  
+
 **Use case:** Consistent outputs based on your rules/documentation  
 
 ### Option C: Production Polish
 **What:** Make your existing agents production-ready  
+
 **Example:** Add error handling, logging, save conversations  
+
 **Use case:** Deploy agents for actual team use  
 
 **Make your choice and continue to the relevant section below!**
@@ -235,6 +242,7 @@ def my_multi_agent_workflow(input_data):
 RAG = Retrieval-Augmented Generation
 
 Instead of the agent using only its training, we give it:
+
 - Your company's coding standards
 - Your database schema documentation
 - Your team's best practices
@@ -315,6 +323,7 @@ print("="*80)
 ### Notice the Difference?
 
 The agent now:
+
 - Uses your naming conventions
 - Follows your query standards
 - Applies your performance rules
@@ -325,6 +334,7 @@ The agent now:
 ## 🎯 Activity: Build Your RAG Agent
 
 **Create context documentation for:**
+
 1. Your team's Python coding standards
 2. Your database schema (table names, relationships)
 3. Your ETL pipeline patterns
@@ -373,6 +383,7 @@ display(Markdown(response.text))
 ## Making Agents Production-Ready
 
 Your agents work, but are they ready for real use? Let's add:
+
 1. Error handling
 2. Input validation
 3. Conversation logging
@@ -556,11 +567,13 @@ class MyProductionAgent:
 ## Preparation (5 minutes)
 
 **Prepare to demonstrate:**
+
 1. What you built today
 2. One specific use case
 3. A live demo
 
 **Structure your demo:**
+
 - Name your agent (30 seconds)
 - Explain what it does (1 minute)
 - Show it working (2 minutes)
@@ -595,6 +608,7 @@ Use this structure:
 ## Demo Checklist
 
 Before presenting:
+
 - [ ] Test your agent one more time
 - [ ] Have a backup example ready
 - [ ] Clear any error messages from screen
@@ -635,6 +649,7 @@ Think about:
 ### Group Discussion (3 minutes)
 
 Share with the group:
+
 - One thing you'll implement at work this week
 - One thing you want to learn more about
 
@@ -645,11 +660,13 @@ Share with the group:
 ### Continue Learning:
 
 **Your Free Resources:**
+
 - All your notebooks are saved in Google Drive
 - Gemini API free tier continues to work
 - Experiment anytime!
 
 **Explore Further:**
+
 - Google AI documentation: ai.google.dev
 - Prompt engineering guides: promptingguide.ai
 - LangChain for complex workflows: langchain.com
@@ -657,12 +674,14 @@ Share with the group:
 ### Professional Development:
 
 **Skills Gained Today:**
+
 - ✓ LLM API integration (S14: Identify new tools)
 - ✓ Prompt engineering (S28: Assess new technology)
 - ✓ Production deployment (S29: Keep up to date)
 - ✓ System design patterns
 
 **Career Applications:**
+
 - Automation of repetitive tasks
 - Code generation and review
 - Documentation creation
@@ -675,12 +694,14 @@ Share with the group:
 ### Remember:
 
 **AI agents are tools, not replacements:**
+
 - They augment your expertise
 - They handle repetitive tasks
 - They ensure consistency
 - You provide the judgement and context
 
 **The best agents:**
+
 - Solve real problems
 - Save actual time
 - Improve quality
@@ -693,10 +714,12 @@ Share with the group:
 ## 💾 Don't Forget!
 
 **Save your work:**
+
 - File → Save a copy in Drive
 - Keep all four session notebooks together
 
 **Share your success:**
+
 - Show your team what you built
 - Share your notebooks with colleagues
 - Document your agents for future reference
@@ -708,6 +731,7 @@ Share with the group:
 You've completed Module 7: AI Agents for Data Engineering!
 
 **You can now:**
+
 - ✓ Build conversational AI agents
 - ✓ Create specialised domain agents
 - ✓ Generate code with AI tools

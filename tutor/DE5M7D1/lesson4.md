@@ -1,4 +1,4 @@
-# Lesson 4: Grounding Copilots with custom data in Microsoft Foundry
+## Lesson 4: Grounding Copilots with custom data in Microsoft Foundry
 
 <mark>Slide 29 ~ 6 slides</mark>
 
