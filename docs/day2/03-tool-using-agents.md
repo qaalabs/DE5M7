@@ -3,7 +3,9 @@
 
 ## What We're Building Today
 
-In Sessions 1 and 2, you built conversational agents. Today we're making agents that **DO things** - they generate code, create files, produce actual deliverables.
+In Sessions 1 and 2, you built conversational agents. 
+
+In this session we are making agents that **DO things** - they generate code, create files, produce actual deliverables.
 
 **By the end of this session:**
 
@@ -110,6 +112,7 @@ print("\n✓ Ready to copy and paste into your database!")
 ### 🔍 What Just Happened?
 
 We created a **function** that:
+
 1. Takes structured input (table name, requirements)
 2. Calls the LLM with specific instructions
 3. Returns clean, usable output (SQL query)
@@ -212,30 +215,35 @@ Now it's your turn! Choose one of these tools to build:
 **What it does:** Generates Python code to validate datasets
 
 **Input:** Dataset description, validation requirements  
+
 **Output:** Python code with validation checks
 
 ### Option 2: SQL Query Explainer
 **What it does:** Takes a SQL query and explains it line by line
 
 **Input:** SQL query  
+
 **Output:** Detailed explanation of what the query does
 
 ### Option 3: ETL Pipeline Pseudocode Generator
 **What it does:** Creates pipeline design from requirements
 
 **Input:** Source/target description, transformation needs  
+
 **Output:** Step-by-step pipeline pseudocode
 
 ### Option 4: Data Type Converter
 **What it does:** Generates code to convert between data types
 
 **Input:** Current format, target format, sample data  
+
 **Output:** Python code to perform conversion
 
 ### Option 5: Test Data Generator
 **What it does:** Creates sample datasets for testing
 
 **Input:** Schema description, number of rows  
+
 **Output:** Python code to generate realistic test data
 
 ---
@@ -298,7 +306,6 @@ print("="*80)
 ## Example 1: Data Quality Validation Generator
 
 Here's a complete example if you chose this option:
-
 
 ```python
 def generate_data_quality_checks(dataset_description, validation_requirements):
@@ -422,6 +429,7 @@ print("="*80)
 **Time: 30 minutes**
 
 **Steps:**
+
 1. Choose which tool you're building (or create your own)
 2. Write the function using the template
 3. Test with 3-5 different scenarios
@@ -429,6 +437,7 @@ print("="*80)
 5. Add an interactive interface if time allows
 
 **Success criteria:**
+
 - ✓ Function runs without errors
 - ✓ Output is clean and usable
 - ✓ Produces production-ready code/content
