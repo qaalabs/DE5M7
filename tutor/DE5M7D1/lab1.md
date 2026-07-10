@@ -4,7 +4,7 @@
 
 - Create an Azure AI hub and AI projects
 - Understand the different AI models and prompt flows
-- Fine-tuning the existing models and understanding the content filters
+- Explore the content filters available in Azure AI Foundry
 
 *This lab takes approximately 20 minutes to complete.*
 

@@ -9,8 +9,8 @@ In this hands-on lab, you will learn how to deploy and test generative AI models
 **Upon completion of this intermediate-level lab, you will be able to:**
 
 - Create an Azure AI hub and AI projects
-- Understand the different AI models and prompt flows
-- Fine-tuning the existing models and understanding the content filters
+- Deploy and test generative AI models using the Azure OpenAI service
+- Chat with deployed models such as gpt-4o and gpt-4o-mini in the playground
 
 This lab takes approximately **30** minutes to complete.
 
