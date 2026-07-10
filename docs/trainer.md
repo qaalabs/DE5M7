@@ -4,13 +4,16 @@
 
 ### Session 1
 
-- `09:50` **Discussion**: AI SWOT Analysis (10 mins)
+- `09:50` **Slides**: AI SWOT Analysis (10 mins)
 - `10:00` [Introduction to AI Foundry](day1/lesson1.md) (20 mins)
 - `10:20` **Practice**: [Lab 1 ~ Exploring Azure AI Foundry](labs/01-components-and-tools.md) (20 mins)
 
 ### Session 2
 
-- `11:00` [Model Deployment & Responsible AI](day1/lesson2.md) (60 mins)
+- `11:00` **Slides**: What is a Model? (10 mins)
+- `11:10` **Activity**: [Find a Useful Model](day1/model-catalogue.md) (20 mins)
+- `11:30` **Report-Back**: What Model Did You Find? (10 mins)
+- `11:40` [Model Deployment & Responsible AI](day1/lesson2.md) (20 mins)
 - `12:00` **Practice**: [Lab 2 ~ Model Selection & Deployment](labs/02-explore-deploy-chat.md) (20 mins)
 
 ### Session 3
