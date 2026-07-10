@@ -1,4 +1,4 @@
-# Lesson 1: Introduction to Azure AI studio and custom Copilots 
+# Lesson 1: Introduction to Azure AI Foundry and custom Copilots 
 
 ## Overview
 

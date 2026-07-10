@@ -265,6 +265,7 @@ display(Markdown(response.text))
 Now test your specialised agent with 3-5 questions relevant to its purpose.
 
 **Testing strategy:**
+
 1. Start with a simple question
 2. Ask a follow-up that requires context
 3. Try an edge case or tricky scenario
@@ -379,14 +380,15 @@ HAVING COUNT(*) > 1;
 ```
 
 **Python Approach:**
+
 ```python
 duplicates = df[df.duplicated(subset=['customer_id'], keep=False)]
 print(f"Found {len(duplicates)} duplicate records")
 ```
 
 **Expected Output:** Any customer_id with count > 1 is a duplicate that needs investigation.
-"""
 
+```python
 enhanced_model = genai.GenerativeModel(
     LLM_MODEL,
     generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
@@ -405,6 +407,7 @@ display(Markdown(response.text))
 ### 🔍 See the Difference?
 
 The enhanced version with examples:
+
 - Follows a clear structure
 - Provides both SQL and Python
 - Explains what to expect
@@ -419,6 +422,7 @@ The enhanced version with examples:
 Now enhance YOUR system prompt with 1-2 examples.
 
 **Steps:**
+
 1. Think about your agent's purpose
 2. Create an example question
 3. Write the IDEAL response to that question
@@ -454,7 +458,6 @@ print("✓ Enhanced agent created!")
 
 Here's a complete example if you chose SQL Query Helper:
 
-
 ```python
 # Enhanced prompt for: SQL Query Helper
 
@@ -462,7 +465,7 @@ my_enhanced_prompt = my_system_prompt + """
 Example:
 User: "How do I find duplicate email addresses in my users table?"
 You: 
-```sql
+
 -- Find duplicates with counts
 SELECT email, COUNT(*) as duplicate_count
 FROM users
@@ -472,20 +475,23 @@ ORDER BY duplicate_count DESC;
 ```
 
 **Why this approach:**
+
 - Simple GROUP BY with HAVING is most efficient for finding duplicates
 - Shows which emails appear most frequently
 - Read-only query - safe to run on production
 
 **Common mistakes to avoid:**
+
 - Using DISTINCT (only removes duplicates, doesn't show them)
 - Self-joining the table (much slower on large datasets)
 
 **Performance considerations:**
+
 - Add index on email column for faster grouping
 - For millions of rows, consider adding LIMIT to see top duplicates first
-"""
 
 # Create the enhanced model
+```python
 my_enhanced_model = genai.GenerativeModel(
     LLM_MODEL,
     generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
@@ -522,6 +528,7 @@ display(Markdown(enhanced_response.text))
 Which response is better? Why?
 
 Does the enhanced version:
+
 - Follow the format from your examples?
 - Provide more structured output?
 - Give more actionable advice?
@@ -532,7 +539,6 @@ Does the enhanced version:
 ## Real-World Example: Complete SQL Helper
 
 Here's a production-ready SQL helper agent with examples:
-
 
 ```python
 production_sql_helper = """You are an expert SQL Query Optimiser for data engineers working with large datasets.
@@ -578,15 +584,17 @@ ORDER BY order_date;
 
 **When This Won't Help:**
 If you truly need to search within names (middle/end), consider full-text search or a separate searchable column.
-"""
 
+```python
 sql_expert = genai.GenerativeModel(
     LLM_MODEL,
     generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
     system_instruction=production_sql_helper
 )
+```
 
 # Test it with a realistic scenario
+
 test_query = """
 I have this query that takes 30 seconds on a 10M row table:
 
@@ -597,8 +605,8 @@ WHERE u.registration_date > '2023-01-01'
 GROUP BY u.username
 
 How can I make it faster?
-"""
 
+```python
 response = sql_expert.generate_content(test_query)
 display(Markdown(response.text))
 ```
@@ -610,12 +618,14 @@ display(Markdown(response.text))
 Take everything you've learned and create your BEST agent.
 
 **Requirements:**
+
 1. Clear system prompt defining expertise
 2. At least 2 good examples
 3. Specific guidelines for response format
 4. Tested with 5+ real questions
 
 **Bonus points:**
+
 - Handle edge cases
 - Provide warnings or caveats when appropriate
 - Give both quick answers and detailed explanations
@@ -688,6 +698,7 @@ while True:
 These agents aren't just toys - they're practical tools:
 
 **Use cases in your work:**
+
 - SQL query generation and optimisation
 - Data quality validation code
 - ETL troubleshooting guides
@@ -696,6 +707,7 @@ These agents aren't just toys - they're practical tools:
 - Training new team members
 
 **The key insight:**
+
 You're not replacing your expertise - you're creating assistants that know YOUR context, YOUR standards, YOUR patterns.
 
 ---
@@ -705,6 +717,7 @@ You're not replacing your expertise - you're creating assistants that know YOUR 
 **Session 3: Tool-Using Agents**
 
 We'll move beyond conversation to agents that can:
+
 - Generate actual code files
 - Validate data
 - Create documentation
@@ -712,6 +725,7 @@ We'll move beyond conversation to agents that can:
 - Produce deliverables
 
 **Preparation:**
+
 Think about a specific task you do repeatedly that could be automated with code generation.
 
 ---
