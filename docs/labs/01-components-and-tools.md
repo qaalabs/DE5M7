@@ -19,29 +19,18 @@ Azure AI Foundry is a comprehensive web portal that consolidates a range of Azur
 
 This lab takes approximately **20** minutes to complete.
 
-!!! info "For this lab you need to navigate to QA Platform and login using the credentials provided"
-
 ---
 
 ## Step 1: Explore the Microsoft Foundry portal
 
-1. In a web browser, open the Foundry portal at https://ai.azure.com , opens in a new tab, and sign in using your Azure credentials.
-
-    !!! tip "Close any tips or quick start panes that appear the first time you sign in, and close the Help pane if it's open. Use the Foundry logo at the top left to return to the home page if needed."
-
-    !!! quote ""
-        ![Azure AI Foundry landing page.](../img/01-ai-foundry-new.png)
-
-2. Review the information on the home page and select each tab, noting the options to explore models and capabilities, create projects, and manage resources.
-
-3. Review your Azure AI project. An Azure AI hub provides a collaborative workspace within which you can define one or more projects. You need an Azure AI hub in your Azure subscription to host projects.
+1. Review your Azure AI project. An Azure AI hub provides a collaborative workspace within which you can define one or more projects. You need an Azure AI hub in your Azure subscription to host projects.
 
     !!! note "As part of this lab, the hub has been provisioned ahead of time so you can go straight to reviewing it."
 
     !!! quote ""
         ![Azure AI hub overview, showing the project it contains.](../img/01-ca-hub.png)
 
-4. Observe the Foundry portal navigation pane on the left, and view each page for your Azure AI project, noting the artifacts you can view and manage.
+2. Observe the Foundry portal navigation pane on the left, and view each page for your Azure AI project, noting the artifacts you can view and manage.
 
     !!! quote ""
         ![Management center navigation pane, showing the hub and project sections.](../img/01-connected-resources-new.png)

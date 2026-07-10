@@ -1,9 +1,11 @@
-## Step 1: Access Azure AI Foundry
+# Instructions to run MS Foundry labs **outside** of the VM
 
-In this lab, you will access Azure AI Foundry using a temporary lab account provided by the QA Platform.
+## Step 1: Start the QA Platform Microsoft Foundry Lab
 
-!!! note
-    The QA Platform opens the Azure portal by default. This is expected. Azure AI Foundry is a separate portal, even though it uses the same Microsoft account.
+In this lab, you will access Microsoft Foundry using a temporary lab account provided by the QA Platform.
+
+!!! note "The QA Platform opens the Azure portal by default. This is expected."
+    - Microsoft Foundry is a separate portal, even though it uses the same Microsoft account.
 
 1. In the QA Platform, wait until the lab status shows **Ready**.
 
@@ -22,7 +24,7 @@ In this lab, you will access Azure AI Foundry using a temporary lab account prov
     !!! success "You are now signed in to the **Azure portal**. This confirms your lab account is active."
 
 
-## Step 3: Logon to Azure AI Foundry
+## Step 3: Logon to Microsoft Foundry
 
 1. In the same private browsing window, **open a new tab**.
 
@@ -30,30 +32,33 @@ In this lab, you will access Azure AI Foundry using a temporary lab account prov
 
 !!! warning "Microsoft has changed their AI Foundry landing page to the new **Microsoft Foundry**"
 
+!!! quote ""
+    ![Foundry home page](../img/foundry-home-page.png)
+
+
+## Step 4: Switch back to the *classic* Microsoft AI Foundry
+
 !!! tip "For these labs we need to be using the old *classic* Microsoft **AI Foundry**"
 
-    !!! quote ""
-        ![Foundry home page](../img/foundry-home-page.png)
+1. In the top right hand corner of the landing page click the purple **Start Building** button
 
-
-## Step 4: Switch back to the classic MS AI Foundry
-
-1. In the top right hand corner of the landing page click the purple **Start Building" button
-
-2. Then toggle the "New Foundry" to off
+2. Toggle "New Foundry" to off
 
     !!! quote ""
         ![New Foudry Toggle](../img/new-foundry.png)
 
-3. If asked for feedback, just click **Continue without feedback**
+    !!! tip "If asked for feedback, just click **Continue without feedback**"
 
-4. You should now be on the *classic* **Microsoft Foundry** home page:
+3. You should now be on the *classic* **Microsoft Foundry** home page:
 
     !!! quote ""
         ![Classic Foudry Home Page](../img/old-foundry.png)
 
-5. You can now click the **Foundry Project** that was created for you to use in the lab:
+## Step 5: Open the Microsoft Foundry project
+
+1. You can now click the **Foundry Project** that was created for you to use in the lab:
 
     !!! quote ""
         ![Classic Foudry Home Page](../img/foundry-default-project.png)
 
+!!! success "You are now ready to continue with the Microsoft Foundry lab instructions"

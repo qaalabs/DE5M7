@@ -7,3 +7,5 @@
 - AI Hubs and projects
 - Access management and collaboration
 - Introduction to custom Copilots
+- Plan a responsible generative AI solution
+- Operate a responsible generative AI solution
