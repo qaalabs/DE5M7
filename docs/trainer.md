@@ -10,7 +10,7 @@
 
 ### Session 2
 
-- `11:00` **Slides**: What is a Model? (10 mins)
+- `11:00` **Slides**: [What is a Model?](day1/huggingface.md) (10 mins)
 - `11:10` **Activity**: [Find a Useful Model](day1/model-catalogue.md) (20 mins)
 - `11:30` **Report-Back**: What Model Did You Find? (10 mins)
 - `11:40` [Model Deployment & Responsible AI](day1/lesson2.md) (20 mins)
@@ -18,7 +18,7 @@
 
 ### Session 3
 
-- `13:20` Prompt Engineering (10 mins)
+- `13:20` **Slides**: Common AI Terminology (10 mins)
 - `13:30` **Practice**: [Lab 3 ~ OpenAI Prompt Engineering](labs/03-openai-prompt.md) (10 mins)
 - `13:40` [Custom Copilots with Prompt Flow](day1/lesson3.md) (20 mins)
 - `14:00` [Grounding Copilots](day1/lesson4.md) (30 mins)
