@@ -20,6 +20,8 @@ nav:
     - "Lab 2 ~ Model Selection & Deployment": labs/02-explore-deploy-chat.md
     - "Lab 3 ~ OpenAI Prompt Engineering": labs/03-openai-prompt.md
     - "Lab 4 ~ Custom Copilot with Own Data": labs/04-create-custom-copilot.md
+    - "Grounding Copilots": day1/lesson4.md
+    - "Lab 4 ~ Custom Copilot with Own Data": labs/04-create-custom-copilot.md
     - "Lab 5 ~ Content Filters in AI Foundry": labs/05-content-filters.md
 
   - "Day 2 - Agents With Google Colab":
@@ -35,7 +37,6 @@ not_in_nav: |
   day1/huggingface.md
   day1/lesson2.md
   day1/lesson3.md
-  day1/lesson4.md
   day2/lab01.md
   day2/lab02.md
   day2/lab03.md

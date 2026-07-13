@@ -21,12 +21,13 @@
 - `13:20` **Slides**: Common AI Terminology (10 mins)
 - `13:30` **Practice**: [Lab 3 ~ OpenAI Prompt Engineering](labs/03-openai-prompt.md) (10 mins)
 - `13:40` [Custom Copilots with Prompt Flow](day1/lesson3.md) (20 mins)
-- `14:00` [Grounding Copilots](day1/lesson4.md) (30 mins)
+- `14:00` **Practice**: [Lab 4 ~ Custom Copilot with Own Data](labs/04-create-custom-copilot.md) (30 mins)
 
 ### Session 4
 
-- `14:50` **Practice**: [Lab 4 ~ Custom Copilot with Own Data](labs/04-create-custom-copilot.md) (50 mins)
-- `15:40` **Practice**: [Lab 5 ~ Content Filters in AI Foundry](labs/05-content-filters.md) (10 mins)
+- `14:50` [Grounding Copilots](day1/lesson4.md) (20 mins)
+- `15:10` **Practice**: [Lab 4 ~ Custom Copilot with Own Data](labs/04-create-custom-copilot.md) (20 mins)
+- `15:30` **Practice**: [Lab 5 ~ Content Filters in AI Foundry](labs/05-content-filters.md) (20 mins)
 
 ---
 

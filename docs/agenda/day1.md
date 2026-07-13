@@ -24,12 +24,13 @@
 - **Slides**: Common AI Terminology
 - **Practice**: [Lab 3 ~ OpenAI Prompt Engineering](../labs/03-openai-prompt.md)
 - Custom Copilots with Prompt Flow
-- Grounding Copilots
+- **Practice**: [Lab 4 ~ Custom Copilot with Own Data](../labs/04-create-custom-copilot.md)
 
 ## ☕ Afternoon Break
 
 ## Session 4
 
+- [Grounding Copilots](../day1/lesson4.md)
 - **Practice**: [Lab 4 ~ Custom Copilot with Own Data](../labs/04-create-custom-copilot.md)
 - **Practice**: [Lab 5 ~ Content Filters in AI Foundry](../labs/05-content-filters.md)
 

@@ -16,6 +16,8 @@ nav = [
     {"Lab 2 ~ Model Selection & Deployment" = "labs/02-explore-deploy-chat.md"},
     {"Lab 3 ~ OpenAI Prompt Engineering" = "labs/03-openai-prompt.md"},
     {"Lab 4 ~ Custom Copilot with Own Data" = "labs/04-create-custom-copilot.md"},
+    {"Grounding Copilots" = "day1/lesson4.md"},
+    {"Lab 4 ~ Custom Copilot with Own Data" = "labs/04-create-custom-copilot.md"},
     {"Lab 5 ~ Content Filters in AI Foundry" = "labs/05-content-filters.md"},
   ]},
   {"Day 2 - Agents With Google Colab" = [
