@@ -9,7 +9,7 @@
         <link rel="prev" href="../../day1/lesson1/">
       
       
-        <link rel="next" href="../02-explore-deploy-chat/">
+        <link rel="next" href="../../day1/model-catalogue/">
       
       
         
@@ -446,6 +446,34 @@
   
   
     <li class="md-nav__item">
+      <a href="https://qaalabs.github.io/vmsetup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🖥️ VM Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../day1/lesson1/" class="md-nav__link">
         
   
@@ -544,10 +572,93 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#step-1-explore-the-microsoft-foundry-portal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Explore the Microsoft Foundry portal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-2-deploy-and-review-a-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Deploy and review a model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-3-review-project-endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Review project endpoints
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-4-test-a-generative-ai-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: Test a generative AI model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../day1/model-catalogue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Find a Useful Model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -829,12 +940,12 @@
 <h1 id="lab-1-explore-the-components-and-tools-of-the-azure-ai-foundry">Lab 1 ~ Explore the Components and Tools of the Azure AI Foundry</h1>
 <p>Azure AI Foundry is a comprehensive web portal that consolidates a range of Azure AI services into a unified development environment. With Azure AI Foundry, you can achieve the following tasks:</p>
 <ul>
-<li>Deploy models from the model catalog to real-time inferencing endpoints for client application utilization.</li>
-<li>Deploy and test generative AI models using the Azure OpenAI service.</li>
-<li>Integrate data from custom sources to support a retrieval-augmented generation (RAG) approach for prompt engineering in generative AI models.</li>
-<li>Utilize prompt flow to define workflows that integrate models, prompts, and custom processing.</li>
-<li>Implement content safety filters within a generative AI solution to mitigate potential risks.</li>
-<li>Enhance a generative AI solution by incorporating multiple AI capabilities through Azure AI services.</li>
+<li>Deploy models from the model catalog to real-time inferencing endpoints for client application utilization</li>
+<li>Deploy and test generative AI models using the Azure OpenAI service</li>
+<li>Integrate data from custom sources to support a retrieval-augmented generation (RAG) approach for prompt engineering in generative AI models</li>
+<li>Utilize prompt flow to define workflows that integrate models, prompts, and custom processing</li>
+<li>Implement content safety filters within a generative AI solution to mitigate potential risks</li>
+<li>Enhance a generative AI solution by incorporating multiple AI capabilities through Azure AI services</li>
 </ul>
 <h2 id="learning-objectives">Learning objectives</h2>
 <p><strong>Upon completion of this intermediate-level lab, you will be able to:</strong></p>
@@ -844,10 +955,107 @@
 <li>Explore the content filters available in Azure AI Foundry</li>
 </ul>
 <p>This lab takes approximately <strong>20</strong> minutes to complete.</p>
-<div class="admonition info">
-<p class="admonition-title">For this lab you need to navigate to QA Platform and login using the credentials provided</p>
+<hr>
+<h2 id="step-1-explore-the-microsoft-foundry-portal">Step 1: Explore the Microsoft Foundry portal</h2>
+<ol>
+<li>
+<p>Review your Azure AI project. An Azure AI hub provides a collaborative workspace within which you can define one or more projects. You need an Azure AI hub in your Azure subscription to host projects.</p>
+<div class="admonition note">
+<p class="admonition-title">As part of this lab, the hub has been provisioned ahead of time so you can go straight to reviewing it.</p>
 </div>
-<p><a href="https://bud.sso.app.qa.com/lab/explore-the-components-and-tools-of-azure-ai-foundry/">https://bud.sso.app.qa.com/lab/explore-the-components-and-tools-of-azure-ai-foundry/</a></p><div id="quiz-progress-sidebar" aria-label="Quiz Progress" style="display: none;">
+<div class="admonition quote">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/01-ca-hub.png" data-desc-position="bottom"><img alt="Azure AI hub overview, showing the project it contains." src="../../img/01-ca-hub.png"></a></p>
+</div>
+</li>
+<li>
+<p>Observe the Foundry portal navigation pane on the left, and view each page for your Azure AI project, noting the artifacts you can view and manage.</p>
+<div class="admonition quote">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/01-connected-resources-new.png" data-desc-position="bottom"><img alt="Management center navigation pane, showing the hub and project sections." src="../../img/01-connected-resources-new.png"></a></p>
+</div>
+</li>
+</ol>
+<h2 id="step-2-deploy-and-review-a-model">Step 2: Deploy and review a model</h2>
+<ol>
+<li>
+<p>In the navigation pane for your Azure AI project, under <strong>My assets</strong>, select <strong>Models + endpoints</strong>.</p>
+<div class="admonition note">
+<p class="admonition-title">The gpt-4o model has already been deployed for you to save time during the lab. Your student account does not have permission to deploy models itself - if you try, you'll see an error. Ignore it and use the pre-provisioned gpt-4o deployment instead.</p>
+</div>
+<div class="admonition quote">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/01-manage-deployments.png" data-desc-position="bottom"><img alt="Model deployments list, showing the pre-provisioned gpt-4o model." src="../../img/01-manage-deployments.png"></a></p>
+</div>
+</li>
+<li>
+<p>Select the gpt-4o deployment, then on the deployment overview page select <strong>Open in playground</strong>.</p>
+<div class="admonition quote">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/01-open-in-playground.png" data-desc-position="bottom"><img alt="Deployment selected with the Open in playground option available." src="../../img/01-open-in-playground.png"></a></p>
+</div>
+</li>
+<li>
+<p>In the Chat playground, confirm your model deployment is selected in the <strong>Deployment</strong> section.</p>
+</li>
+<li>
+<p>In the navigation pane, select the <strong>Overview</strong> page for your Foundry resource to view its details.</p>
+<ul>
+<li>The <strong>resource</strong> level relates to the Foundry resource created to support your project. It includes connections to Azure AI services and Foundry models, and provides a central place to manage user access to AI development projects.</li>
+<li>The <strong>project</strong> level relates to your individual project, where you add and manage project-specific resources.</li>
+</ul>
+</li>
+<li>
+<p>On the Overview page, select the link to the resource group associated with the resource. This opens a new browser tab in the Azure portal - sign in with your Azure credentials if prompted.</p>
+</li>
+<li>
+<p>View the resource group in the Azure portal to see the Azure resources created to support your Foundry resource and project.</p>
+<div class="admonition note">
+<p class="admonition-title">Resource names will differ from any screenshots, since they're generated per account, but the resource <em>types</em> will match.</p>
+</div>
+<div class="admonition quote">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/01-azure-resources.png" data-desc-position="bottom"><img alt="Resource group showing the AI hub, project, AI services, key vault, and storage account." src="../../img/01-azure-resources.png"></a></p>
+</div>
+</li>
+</ol>
+<h2 id="step-3-review-project-endpoints">Step 3: Review project endpoints</h2>
+<ol>
+<li>
+<p>The Foundry project includes endpoints that client applications use to connect to the project and the models and AI services it includes.</p>
+</li>
+<li>
+<p>Back in the Foundry portal, in the Management center, select <strong>Go to project</strong>. On the project Overview page, view the <strong>Endpoints and keys</strong> section, which contains the endpoints and authorisation keys you'd use in application code to access:</p>
+<ul>
+<li>The Foundry project and any models deployed in it</li>
+<li>Azure OpenAI in Foundry models</li>
+<li>Azure AI services</li>
+</ul>
+</li>
+</ol>
+<h2 id="step-4-test-a-generative-ai-model">Step 4: Test a generative AI model</h2>
+<ol>
+<li>
+<p>In the navigation pane for your project, select <strong>Playgrounds</strong> &gt; <strong>Chat playground</strong>, and confirm your gpt-4o deployment is selected in the <strong>Deployment</strong> section.</p>
+<div class="admonition quote">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/01-chat-playground.png" data-desc-position="bottom"><img alt="Chat playground with the Setup pane and chat history side by side." src="../../img/01-chat-playground.png"></a></p>
+</div>
+</li>
+<li>
+<p>In the Setup pane, in the <strong>Give the model instructions and context</strong> box, enter the following system message:</p>
+<div class="highlight"><pre><span></span><code>You are a history teacher who can answer questions about past events all around the world.
+</code></pre></div>
+</li>
+<li>
+<p>Apply the changes to update the system message.</p>
+</li>
+<li>
+<p>In the chat window, enter a query, for example:</p>
+<div class="highlight"><pre><span></span><code>What are the key events in the history of Scotland?
+</code></pre></div>
+</li>
+<li>
+<p>Review the model's response.</p>
+</li>
+</ol>
+<hr>
+<h2 id="summary">Summary</h2>
+<p>In this lab, you explored the Azure AI Foundry portal, reviewed an Azure AI project and its deployed gpt-4o model, checked the project's endpoints and keys, and tested the model in the chat playground with a custom system message.</p><div id="quiz-progress-sidebar" aria-label="Quiz Progress" style="display: none;">
   <!-- mkdocs-quiz progress sidebar (desktop) -->
   <label class="md-nav__title">
     <span class="md-nav__icon md-icon"></span>

@@ -444,6 +444,34 @@
   
   
     <li class="md-nav__item">
+      <a href="https://qaalabs.github.io/vmsetup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🖥️ VM Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../day1/lesson1/" class="md-nav__link">
         
   
@@ -480,6 +508,34 @@
     
   
     Lab 1 ~ Exploring Azure AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../day1/model-catalogue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Find a Useful Model
   
 
     
@@ -997,12 +1053,14 @@
 <hr>
 <h2 id="activity-test-your-agent">🎯 Activity: Test Your Agent</h2>
 <p>Now test your specialised agent with 3-5 questions relevant to its purpose.</p>
-<p><strong>Testing strategy:</strong>
-1. Start with a simple question
-2. Ask a follow-up that requires context
-3. Try an edge case or tricky scenario
-4. Ask for code examples
-5. Test with a real problem from your work</p>
+<p><strong>Testing strategy:</strong></p>
+<ol>
+<li>Start with a simple question</li>
+<li>Ask a follow-up that requires context</li>
+<li>Try an edge case or tricky scenario</li>
+<li>Ask for code examples</li>
+<li>Test with a real problem from your work</li>
+</ol>
 <p>Document what works well and what doesn't!</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Create a chat with your specialised agent</span>
 <span class="n">my_chat</span> <span class="o">=</span> <span class="n">my_model</span><span class="o">.</span><span class="n">start_chat</span><span class="p">(</span><span class="n">history</span><span class="o">=</span><span class="p">[])</span>
@@ -1094,70 +1152,67 @@
 <span class="s2">GROUP BY customer_id</span>
 <span class="s2">HAVING COUNT(*) &gt; 1;</span>
 </code></pre></div>
-<p><strong>Python Approach:</strong>
-</p><div class="highlight"><pre><span></span><code><span class="n">duplicates</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="o">.</span><span class="n">duplicated</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'customer_id'</span><span class="p">],</span> <span class="n">keep</span><span class="o">=</span><span class="kc">False</span><span class="p">)]</span>
+<p><strong>Python Approach:</strong></p>
+<div class="highlight"><pre><span></span><code><span class="n">duplicates</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="o">.</span><span class="n">duplicated</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'customer_id'</span><span class="p">],</span> <span class="n">keep</span><span class="o">=</span><span class="kc">False</span><span class="p">)]</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Found </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">duplicates</span><span class="p">)</span><span class="si">}</span><span class="s2"> duplicate records"</span><span class="p">)</span>
-</code></pre></div><p></p>
-<p><strong>Expected Output:</strong> Any customer_id with count &gt; 1 is a duplicate that needs investigation.
-"""</p>
-<p>enhanced_model = genai.GenerativeModel(
-    LLM_MODEL,
-    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
-    system_instruction=enhanced_prompt
-)</p>
-<p>response = enhanced_model.generate_content(
-    "How do I check if email addresses are valid in my customer table?"
-)</p>
-<p>print("WITH EXAMPLES:")
-print("="*80)
-display(Markdown(response.text))
-</p><div class="highlight"><pre><span></span><code>### 🔍 See the Difference?
+</code></pre></div>
+<p><strong>Expected Output:</strong> Any customer_id with count &gt; 1 is a duplicate that needs investigation.</p>
+<div class="highlight"><pre><span></span><code><span class="n">enhanced_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">enhanced_prompt</span>
+<span class="p">)</span>
 
-The enhanced version with examples:
-- Follows a clear structure
-- Provides both SQL and Python
-- Explains what to expect
-- Uses consistent formatting
+<span class="n">response</span> <span class="o">=</span> <span class="n">enhanced_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span>
+    <span class="s2">"How do I check if email addresses are valid in my customer table?"</span>
+<span class="p">)</span>
 
-**The example "taught" the agent how to respond!**
+<span class="nb">print</span><span class="p">(</span><span class="s2">"WITH EXAMPLES:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+</code></pre></div>
+<h3 id="see-the-difference">🔍 See the Difference?</h3>
+<p>The enhanced version with examples:</p>
+<ul>
+<li>Follows a clear structure</li>
+<li>Provides both SQL and Python</li>
+<li>Explains what to expect</li>
+<li>Uses consistent formatting</li>
+</ul>
+<p><strong>The example "taught" the agent how to respond!</strong></p>
+<hr>
+<h2 id="activity-add-examples-to-your-agent">🎯 Activity: Add Examples to Your Agent</h2>
+<p>Now enhance YOUR system prompt with 1-2 examples.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Think about your agent's purpose</li>
+<li>Create an example question</li>
+<li>Write the IDEAL response to that question</li>
+<li>Add it to your system prompt</li>
+<li>Test if responses improve</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="c1"># Enhanced version of your agent with examples</span>
+<span class="c1"># TODO: Enhance your system prompt by adding examples</span>
 
----
+<span class="n">my_enhanced_prompt</span> <span class="o">=</span> <span class="n">my_system_prompt</span> <span class="o">+</span> <span class="s2">"""</span>
+<span class="s2">Example 1:</span>
+<span class="s2">User: "[EXAMPLE QUESTION 1]"</span>
+<span class="s2">You: "[YOUR IDEAL RESPONSE - show the exact format/style you want]"</span>
 
-## 🎯 Activity: Add Examples to Your Agent
+<span class="s2">Example 2:</span>
+<span class="s2">User: "[EXAMPLE QUESTION 2]"  </span>
+<span class="s2">You: "[YOUR IDEAL RESPONSE]"</span>
+<span class="s2">"""</span>
 
-Now enhance YOUR system prompt with 1-2 examples.
+<span class="c1"># Create the enhanced model</span>
+<span class="n">my_enhanced_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">my_enhanced_prompt</span>
+<span class="p">)</span>
 
-**Steps:**
-1. Think about your agent's purpose
-2. Create an example question
-3. Write the IDEAL response to that question
-4. Add it to your system prompt
-5. Test if responses improve
-
-
-```python
-# Enhanced version of your agent with examples
-# TODO: Enhance your system prompt by adding examples
-
-my_enhanced_prompt = my_system_prompt + """
-Example 1:
-User: "[EXAMPLE QUESTION 1]"
-You: "[YOUR IDEAL RESPONSE - show the exact format/style you want]"
-
-Example 2:
-User: "[EXAMPLE QUESTION 2]"  
-You: "[YOUR IDEAL RESPONSE]"
-"""
-
-# Create the enhanced model
-my_enhanced_model = genai.GenerativeModel(
-    LLM_MODEL,
-    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
-    system_instruction=my_enhanced_prompt
-)
-
-print("✓ Enhanced agent created!")
-</code></pre></div><p></p>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Enhanced agent created!"</span><span class="p">)</span>
+</code></pre></div>
 <h4 id="example-sql-query-helper_1">Example: SQL Query Helper</h4>
 <p>Here's a complete example if you chose SQL Query Helper:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Enhanced prompt for: SQL Query Helper</span>
@@ -1166,7 +1221,7 @@ print("✓ Enhanced agent created!")
 <span class="s2">Example:</span>
 <span class="s2">User: "How do I find duplicate email addresses in my users table?"</span>
 <span class="s2">You: </span>
-<span class="s2">```sql</span>
+
 <span class="s2">-- Find duplicates with counts</span>
 <span class="s2">SELECT email, COUNT(*) as duplicate_count</span>
 <span class="s2">FROM users</span>
@@ -1174,52 +1229,57 @@ print("✓ Enhanced agent created!")
 <span class="s2">HAVING COUNT(*) &gt; 1</span>
 <span class="s2">ORDER BY duplicate_count DESC;</span>
 </code></pre></div>
-<p><strong>Why this approach:</strong>
-- Simple GROUP BY with HAVING is most efficient for finding duplicates
-- Shows which emails appear most frequently
-- Read-only query - safe to run on production</p>
-<p><strong>Common mistakes to avoid:</strong>
-- Using DISTINCT (only removes duplicates, doesn't show them)
-- Self-joining the table (much slower on large datasets)</p>
-<p><strong>Performance considerations:</strong>
-- Add index on email column for faster grouping
-- For millions of rows, consider adding LIMIT to see top duplicates first
-"""</p>
+<p><strong>Why this approach:</strong></p>
+<ul>
+<li>Simple GROUP BY with HAVING is most efficient for finding duplicates</li>
+<li>Shows which emails appear most frequently</li>
+<li>Read-only query - safe to run on production</li>
+</ul>
+<p><strong>Common mistakes to avoid:</strong></p>
+<ul>
+<li>Using DISTINCT (only removes duplicates, doesn't show them)</li>
+<li>Self-joining the table (much slower on large datasets)</li>
+</ul>
+<p><strong>Performance considerations:</strong></p>
+<ul>
+<li>Add index on email column for faster grouping</li>
+<li>For millions of rows, consider adding LIMIT to see top duplicates first</li>
+</ul>
 <h1 id="create-the-enhanced-model">Create the enhanced model</h1>
-<p>my_enhanced_model = genai.GenerativeModel(
-    LLM_MODEL,
-    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
-    system_instruction=my_enhanced_prompt
-)</p>
-<p>print("✓ Enhanced agent created!")
-</p><div class="highlight"><pre><span></span><code>### Compare Original vs Enhanced
+<div class="highlight"><pre><span></span><code><span class="n">my_enhanced_model</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">my_enhanced_prompt</span>
+<span class="p">)</span>
 
-Test the same question with both versions and compare:
+<span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Enhanced agent created!"</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="compare-original-vs-enhanced">Compare Original vs Enhanced</h3>
+<p>Test the same question with both versions and compare:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Test question - change this to match your agent's domain</span>
+<span class="c1"># SQL Helper example: "I need to find customers who made purchases in both 2023 and 2024. I have a purchases table with customer_id and purchase_date."</span>
+<span class="n">test_question</span> <span class="o">=</span> <span class="s2">"YOUR TEST QUESTION HERE"</span>
 
+<span class="nb">print</span><span class="p">(</span><span class="s2">"ORIGINAL AGENT RESPONSE:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="n">original_response</span> <span class="o">=</span> <span class="n">my_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">test_question</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">original_response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n\n</span><span class="s2">"</span><span class="p">)</span>
 
-```python
-# Test question - change this to match your agent's domain
-# SQL Helper example: "I need to find customers who made purchases in both 2023 and 2024. I have a purchases table with customer_id and purchase_date."
-test_question = "YOUR TEST QUESTION HERE"
-
-print("ORIGINAL AGENT RESPONSE:")
-print("="*80)
-original_response = my_model.generate_content(test_question)
-display(Markdown(original_response.text))
-print("\n\n")
-
-print("ENHANCED AGENT RESPONSE:")
-print("="*80)
-enhanced_response = my_enhanced_model.generate_content(test_question)
-display(Markdown(enhanced_response.text))
-</code></pre></div><p></p>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"ENHANCED AGENT RESPONSE:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="n">enhanced_response</span> <span class="o">=</span> <span class="n">my_enhanced_model</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">test_question</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">enhanced_response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+</code></pre></div>
 <h3 id="reflection">🤔 Reflection</h3>
 <p>Which response is better? Why?</p>
-<p>Does the enhanced version:
-- Follow the format from your examples?
-- Provide more structured output?
-- Give more actionable advice?
-- Better match what you actually need?</p>
+<p>Does the enhanced version:</p>
+<ul>
+<li>Follow the format from your examples?</li>
+<li>Provide more structured output?</li>
+<li>Give more actionable advice?</li>
+<li>Better match what you actually need?</li>
+</ul>
 <hr>
 <h2 id="real-world-example-complete-sql-helper">Real-World Example: Complete SQL Helper</h2>
 <p>Here's a production-ready SQL helper agent with examples:</p>
@@ -1263,13 +1323,13 @@ display(Markdown(enhanced_response.text))
 - Trailing wildcard: Can use index (10-100x faster)
 - Composite index: Speeds up both WHERE and ORDER BY</p>
 <p><strong>When This Won't Help:</strong>
-If you truly need to search within names (middle/end), consider full-text search or a separate searchable column.
-"""</p>
-<p>sql_expert = genai.GenerativeModel(
-    LLM_MODEL,
-    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
-    system_instruction=production_sql_helper
-)</p>
+If you truly need to search within names (middle/end), consider full-text search or a separate searchable column.</p>
+<div class="highlight"><pre><span></span><code><span class="n">sql_expert</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">production_sql_helper</span>
+<span class="p">)</span>
+</code></pre></div>
 <h1 id="test-it-with-a-realistic-scenario">Test it with a realistic scenario</h1>
 <p>test_query = """
 I have this query that takes 30 seconds on a 10M row table:</p>
@@ -1278,70 +1338,67 @@ FROM users u
 LEFT JOIN orders o ON u.user_id = o.user_id
 WHERE u.registration_date &gt; '2023-01-01'
 GROUP BY u.username</p>
-<p>How can I make it faster?
-"""</p>
-<p>response = sql_expert.generate_content(test_query)
-display(Markdown(response.text))
-</p><div class="highlight"><pre><span></span><code>---
+<p>How can I make it faster?</p>
+<div class="highlight"><pre><span></span><code><span class="n">response</span> <span class="o">=</span> <span class="n">sql_expert</span><span class="o">.</span><span class="n">generate_content</span><span class="p">(</span><span class="n">test_query</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+</code></pre></div>
+<hr>
+<h2 id="final-challenge-build-your-production-agent">🎯 Final Challenge: Build Your Production Agent</h2>
+<p>Take everything you've learned and create your BEST agent.</p>
+<p><strong>Requirements:</strong></p>
+<ol>
+<li>Clear system prompt defining expertise</li>
+<li>At least 2 good examples</li>
+<li>Specific guidelines for response format</li>
+<li>Tested with 5+ real questions</li>
+</ol>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Handle edge cases</li>
+<li>Provide warnings or caveats when appropriate</li>
+<li>Give both quick answers and detailed explanations</li>
+<li>Include code that's actually runnable</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1"># Your final production-ready agent</span>
+<span class="c1"># This is what you'd actually use in your work!</span>
 
-## 🎯 Final Challenge: Build Your Production Agent
+<span class="n">final_agent_prompt</span> <span class="o">=</span> <span class="s2">"""</span>
+<span class="s2">[YOUR COMPLETE SYSTEM PROMPT WITH EXAMPLES]</span>
+<span class="s2">"""</span>
 
-Take everything you've learned and create your BEST agent.
+<span class="n">final_agent</span> <span class="o">=</span> <span class="n">genai</span><span class="o">.</span><span class="n">GenerativeModel</span><span class="p">(</span>
+    <span class="n">LLM_MODEL</span><span class="p">,</span>
+    <span class="n">generation_config</span><span class="o">=</span><span class="n">genai</span><span class="o">.</span><span class="n">GenerationConfig</span><span class="p">(</span><span class="n">temperature</span><span class="o">=</span><span class="n">TEMPERATURE</span><span class="p">),</span>
+    <span class="n">system_instruction</span><span class="o">=</span><span class="n">final_agent_prompt</span>
+<span class="p">)</span>
 
-**Requirements:**
-1. Clear system prompt defining expertise
-2. At least 2 good examples
-3. Specific guidelines for response format
-4. Tested with 5+ real questions
+<span class="c1"># Interactive session with your production agent</span>
+<span class="n">chat</span> <span class="o">=</span> <span class="n">final_agent</span><span class="o">.</span><span class="n">start_chat</span><span class="p">(</span><span class="n">history</span><span class="o">=</span><span class="p">[])</span>
 
-**Bonus points:**
-- Handle edge cases
-- Provide warnings or caveats when appropriate
-- Give both quick answers and detailed explanations
-- Include code that's actually runnable
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"🚀 YOUR PRODUCTION DATA ENGINEERING AGENT"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"This is your specialised, production-ready assistant."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test it with real problems from your work!"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Type 'quit' when done"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
 
+<span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+    <span class="n">user_input</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"You: "</span><span class="p">)</span>
 
-```python
-# Your final production-ready agent
-# This is what you'd actually use in your work!
+    <span class="k">if</span> <span class="n">user_input</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="ow">in</span> <span class="p">[</span><span class="s1">'quit'</span><span class="p">,</span> <span class="s1">'exit'</span><span class="p">]:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">✓ Agent session complete!"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"💾 Save this notebook to keep your agent!"</span><span class="p">)</span>
+        <span class="k">break</span>
 
-final_agent_prompt = """
-[YOUR COMPLETE SYSTEM PROMPT WITH EXAMPLES]
-"""
-
-final_agent = genai.GenerativeModel(
-    LLM_MODEL,
-    generation_config=genai.GenerationConfig(temperature=TEMPERATURE),
-    system_instruction=final_agent_prompt
-)
-
-# Interactive session with your production agent
-chat = final_agent.start_chat(history=[])
-
-print("="*80)
-print("🚀 YOUR PRODUCTION DATA ENGINEERING AGENT")
-print("="*80)
-print("This is your specialised, production-ready assistant.")
-print("Test it with real problems from your work!")
-print("\nType 'quit' when done")
-print("="*80 + "\n")
-
-while True:
-    user_input = input("You: ")
-
-    if user_input.lower() in ['quit', 'exit']:
-        print("\n✓ Agent session complete!")
-        print("💾 Save this notebook to keep your agent!")
-        break
-
-    try:
-        response = chat.send_message(user_input)
-        print(f"\n🤖 Agent:\n")
-        display(Markdown(response.text))
-        print("-"*80 + "\n")
-    except Exception as e:
-        print(f"Error: {e}\n")
-</code></pre></div><p></p>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">response</span> <span class="o">=</span> <span class="n">chat</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">user_input</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">🤖 Agent:</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span><span class="o">*</span><span class="mi">80</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
 <hr>
 <h2 id="session-2-summary">📊 Session 2 Summary</h2>
 <p><strong>What you've learned:</strong></p>
@@ -1358,26 +1415,30 @@ while True:
 <hr>
 <h2 id="connection-to-data-engineering">🔗 Connection to Data Engineering</h2>
 <p>These agents aren't just toys - they're practical tools:</p>
-<p><strong>Use cases in your work:</strong>
-- SQL query generation and optimisation
-- Data quality validation code
-- ETL troubleshooting guides
-- Documentation generation
-- Code review assistance
-- Training new team members</p>
-<p><strong>The key insight:</strong>
-You're not replacing your expertise - you're creating assistants that know YOUR context, YOUR standards, YOUR patterns.</p>
+<p><strong>Use cases in your work:</strong></p>
+<ul>
+<li>SQL query generation and optimisation</li>
+<li>Data quality validation code</li>
+<li>ETL troubleshooting guides</li>
+<li>Documentation generation</li>
+<li>Code review assistance</li>
+<li>Training new team members</li>
+</ul>
+<p><strong>The key insight:</strong></p>
+<p>You're not replacing your expertise - you're creating assistants that know YOUR context, YOUR standards, YOUR patterns.</p>
 <hr>
 <h2 id="next-session-preview">🚀 Next Session Preview</h2>
 <p><strong>Session 3: Tool-Using Agents</strong></p>
-<p>We'll move beyond conversation to agents that can:
-- Generate actual code files
-- Validate data
-- Create documentation
-- Execute specific tasks
-- Produce deliverables</p>
-<p><strong>Preparation:</strong>
-Think about a specific task you do repeatedly that could be automated with code generation.</p>
+<p>We'll move beyond conversation to agents that can:</p>
+<ul>
+<li>Generate actual code files</li>
+<li>Validate data</li>
+<li>Create documentation</li>
+<li>Execute specific tasks</li>
+<li>Produce deliverables</li>
+</ul>
+<p><strong>Preparation:</strong></p>
+<p>Think about a specific task you do repeatedly that could be automated with code generation.</p>
 <hr>
 <h2 id="save-your-work">💾 Save Your Work!</h2>
 <p><strong>File → Save a copy in Drive</strong></p>
