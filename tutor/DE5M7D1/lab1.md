@@ -14,3 +14,6 @@
 
 - https://bud.sso.app.qa.com/lab/explore-the-components-and-tools-of-azure-ai-foundry/
 
+Learners may need these instructions:
+
+- https://qaalabs.github.io/DE5M7/labs/run-locally/
