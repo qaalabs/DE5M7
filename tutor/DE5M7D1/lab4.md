@@ -6,7 +6,10 @@
 - Understand the different AI models and prompt flows
 - Understands how to integrate custom data into a generative AI prompt flow
 
-*This lab takes approximately 55 minutes to complete.*
+### Break into 2 parts ~ to have time for the index to be created
+
+- *30 minutes before the break*
+- *20 minutes after the break*
 
 <hr>
 
