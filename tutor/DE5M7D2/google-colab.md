@@ -1,4 +1,4 @@
-## Introduction to Google Colab
+## 🎥 Introduction to Google Colab
 
 - Colab is Google's free Jupyter notebook environment - runs in the browser, no install needed
 - Show the interface - cells, run button, output below
