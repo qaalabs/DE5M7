@@ -1,4 +1,4 @@
-# Day 1 - Developing Custom Copilots
+# Day 1 ~ Custom Copilots
 
 ## Session 1
 

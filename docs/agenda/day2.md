@@ -1,4 +1,4 @@
-# Day 2 - Agents With Google Colab
+# Day 2 ~ Google Colab
 
 ## Session 1
 

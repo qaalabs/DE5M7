@@ -1,6 +1,6 @@
 # Trainer Notes
 
-## Day 1 - Developing Custom Copilots
+## Day 1 ~ Custom Copilots
 
 ### Session 1
 
@@ -31,7 +31,7 @@
 
 ---
 
-## Day 2 - Agents With Google Colab
+## Day 2 ~ Google Colab
 
 ### Session 1
 
