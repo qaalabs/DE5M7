@@ -9,7 +9,6 @@ nav = [
     {"Day 2" = "agenda/day2.md"},
   ]},
   {"Day 1 - Developing Custom Copilots" = [
-    {"🖥️ VM Setup" = "https://qaalabs.github.io/vmsetup/"},
     {"Introduction to AI Foundry" = "day1/lesson1.md"},
     {"Lab 1 ~ Exploring Azure AI Foundry" = "labs/01-components-and-tools.md"},
     {"Find a Useful Model" = "day1/model-catalogue.md"},

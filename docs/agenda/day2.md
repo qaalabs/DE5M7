@@ -2,15 +2,15 @@
 
 ## Session 1
 
-- 🌅 Welcome to Day 2 of DE5 Module 7
-- Introduction to Google Colab
+- **Slides**: 🌅 Welcome to Day 2 of DE5 Module 7
+- **Slides**: Introduction to Google Colab
 - Lab 1 ~ First LLM Call
 
 ## ☕ Morning Break
 
 ## Session 2
 
-- What is a System Prompt?
+- **Slides**: What is a System Prompt?
 - [Demo: Generic vs Specialised Agent](../day2/02-specialised-agents.md)
 - Lab 2 ~ Specialised Agents
 - **Discussion**: Compare: Did the Examples Help?
