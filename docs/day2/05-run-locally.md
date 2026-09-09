@@ -25,10 +25,13 @@ That wasn't an accident. "Production-ready" means the code doesn't depend on a n
 You'll need Python 3.10+ installed. Then, in a terminal:
 
 ```bash
-mkdir sql-agent && cd sql-agent
-python3 -m venv venv
-source venv/bin/activate      # Windows: venv\Scripts\activate
+cd Desktop
 
+mkdir sql-agent
+cd sql-agent
+```
+
+```bash
 pip install google-generativeai python-dotenv
 ```
 

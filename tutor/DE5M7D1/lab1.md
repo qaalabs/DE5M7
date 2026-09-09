@@ -6,7 +6,7 @@
 - Understand the different AI models and prompt flows
 - Explore the content filters available in Azure AI Foundry
 
-*This lab takes approximately 20 minutes to complete.*
+*This lab takes approximately **20 minutes** to complete.*
 
 <hr>
 
@@ -17,3 +17,18 @@
 Learners may need these instructions:
 
 - https://qaalabs.github.io/DE5M7/labs/run-locally/
+
+---
+
+```text
+## There are the 2 links we will be using
+
+- https://azure.microsoft.com/en-us
+- https://ai.azure.com/home
+
+## Here is the link to the first exerise:
+https://bud.sso.app.qa.com/lab/explore-the-components-and-tools-of-azure-ai-foundry/
+
+### Make sure that you use "Classic Foundry"
+https://qaalabs.github.io/DE5M7/labs/run-locally/
+```
