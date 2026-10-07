@@ -2,37 +2,37 @@
 
 ## Session 1
 
-- **Setup**: 🖥️ VM Setup
-- **Slides**: AI SWOT Analysis
+- **Setup**: 🖥️ VM setup
+- **Slides**: AI SWOT analysis
 - [Introduction to AI Foundry](../day1/lesson1.md)
 - **Practice**: [Lab 1 ~ Exploring Azure AI Foundry](../labs/01-components-and-tools.md)
 
-## ☕ Morning Break
+## ☕ Morning break
 
 ## Session 2
 
-- **Slides**: What is a Model?
-- **Activity**: [Find a Useful Model](../day1/model-catalogue.md)
-- **Report-Back**: What Model Did You Find?
-- Model Deployment & Responsible AI
-- **Practice**: [Lab 2 ~ Model Selection & Deployment](../labs/02-explore-deploy-chat.md)
+- **Slides**: What is a model?
+- **Activity**: [Find a useful model](../day1/model-catalogue.md)
+- **Report-Back**: What model did you find?
+- Model deployment & responsible AI
+- **Practice**: [Lab 2 - Model selection & deployment](../labs/02-explore-deploy-chat.md)
 
-## 🥪🥤 Lunch Break
+## 🥪🥤 Lunch break
 
 ## Session 3
 
-- **Slides**: Common AI Terminology
-- **Practice**: [Lab 3 ~ OpenAI Prompt Engineering](../labs/03-openai-prompt.md)
-- Custom Copilots with Prompt Flow
-- **Practice**: [Lab 4 ~ Custom Copilot with Own Data](../labs/04-create-custom-copilot.md)
+- **Slides**: Common AI terminology
+- **Practice**: [Lab 3 - OpenAI prompt engineering](../labs/03-openai-prompt.md)
+- Custom copilots with prompt flow
+- **Practice**: [Lab 4 - Custom Copilot with own data](../labs/04-create-custom-copilot.md)
 
-## ☕ Afternoon Break
+## ☕ Afternoon break
 
 ## Session 4
 
-- [Grounding Copilots](../day1/lesson4.md)
-- **Practice**: [Lab 4 ~ Custom Copilot with Own Data](../labs/04-create-custom-copilot.md)
-- **Practice**: [Lab 5 ~ Content Filters in AI Foundry](../labs/05-content-filters.md)
+- [Grounding copilots](../day1/lesson4.md)
+- **Practice**: [Lab 4 - Custom Copilot with own data](../labs/04-create-custom-copilot.md)
+- **Practice**: [Lab 5 - Content filters in AI Foundry](../labs/05-content-filters.md)
 
-## 🎁 Wrap + Prep for Tomorrow
+## 🎁 Wrap + prep for tomorrow
 

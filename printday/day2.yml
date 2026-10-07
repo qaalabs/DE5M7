@@ -6,8 +6,8 @@ dev_addr: '0.0.0.0:8000'
 # Navigation menu
 nav:
   - "Day 2 ~ Google Colab":
-    - "Demo: Generic vs Specialised Agent": day2/02-specialised-agents.md
-    - "Run the SQL Generator Demo": day2/03-tool-using-agents.md
+    - "Demo: Generic vs specialised agent": day2/02-specialised-agents.md
+    - "Run the SQL generator demo": day2/03-tool-using-agents.md
 
 # Theme
 theme:

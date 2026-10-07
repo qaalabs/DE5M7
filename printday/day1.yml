@@ -8,13 +8,13 @@ nav:
   - "Day 1 ~ Custom Copilots":
     - "Introduction to AI Foundry": day1/lesson1.md
     - "Lab 1 ~ Exploring Azure AI Foundry": labs/01-components-and-tools.md
-    - "Find a Useful Model": day1/model-catalogue.md
-    - "Lab 2 ~ Model Selection & Deployment": labs/02-explore-deploy-chat.md
-    - "Lab 3 ~ OpenAI Prompt Engineering": labs/03-openai-prompt.md
-    - "Lab 4 ~ Custom Copilot with Own Data": labs/04-create-custom-copilot.md
-    - "Grounding Copilots": day1/lesson4.md
-    - "Lab 4 ~ Custom Copilot with Own Data": labs/04-create-custom-copilot.md
-    - "Lab 5 ~ Content Filters in AI Foundry": labs/05-content-filters.md
+    - "Find a useful model": day1/model-catalogue.md
+    - "Lab 2 - Model selection & deployment": labs/02-explore-deploy-chat.md
+    - "Lab 3 - OpenAI prompt engineering": labs/03-openai-prompt.md
+    - "Lab 4 - Custom Copilot with own data": labs/04-create-custom-copilot.md
+    - "Grounding copilots": day1/lesson4.md
+    - "Lab 4 - Custom Copilot with own data": labs/04-create-custom-copilot.md
+    - "Lab 5 - Content filters in AI Foundry": labs/05-content-filters.md
 
 # Theme
 theme:
