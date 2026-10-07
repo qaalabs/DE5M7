@@ -56,5 +56,6 @@
 ### Session 4
 
 - `14:50` [Lab 4 ~ Advanced Patterns](day2/lab04.md) (50 mins)
+- `15:40` **Slides**: 💯 Evaluation (10 mins)
 
 ---

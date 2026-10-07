@@ -29,5 +29,5 @@
 ## Session 4
 
 - Lab 4 ~ Advanced Patterns
-- **Activity**: 💯 Evaluation
+- **Slides**: 💯 Evaluation
 

@@ -2,7 +2,7 @@
 
 ## Session 1
 
-- **Slides**: 🖥️ VM Setup
+- **Setup**: 🖥️ VM Setup
 - **Slides**: AI SWOT Analysis
 - [Introduction to AI Foundry](../day1/lesson1.md)
 - **Practice**: [Lab 1 ~ Exploring Azure AI Foundry](../labs/01-components-and-tools.md)
