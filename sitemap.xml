@@ -2,118 +2,118 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://qaalabs.github.io/DE5M7/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/404/</loc>
-         <lastmod>2026-09-08</lastmod>
-    </url>
-    <url>
-         <loc>https://qaalabs.github.io/DE5M7/ksb/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/resources/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/trainer/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/agenda/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/agenda/day1/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/agenda/day2/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day1/huggingface/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day1/lesson1/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day1/lesson2/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day1/lesson3/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day1/lesson4/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day1/model-catalogue/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/01-first-llm-call/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/02-specialised-agents/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/03-tool-using-agents/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/04-advanced-patterns/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/05-run-locally/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/lab01/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/lab02/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/lab03/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/day2/lab04/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
+    </url>
+    <url>
+         <loc>https://qaalabs.github.io/DE5M7/ksb/</loc>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/labs/01-components-and-tools/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/labs/02-explore-deploy-chat/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/labs/03-openai-prompt/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/labs/04-create-custom-copilot/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/labs/05-content-filters/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
     <url>
          <loc>https://qaalabs.github.io/DE5M7/labs/run-locally/</loc>
-         <lastmod>2026-09-08</lastmod>
+         <lastmod>2026-10-11</lastmod>
     </url>
 </urlset>
