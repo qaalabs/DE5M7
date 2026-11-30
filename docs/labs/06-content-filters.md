@@ -1,4 +1,4 @@
-# Lab 5 ~ Explore Content Filters in Microsoft AI Foundry
+# Lab 6 ~ Explore Content Filters in Microsoft AI Foundry
 
 Microsoft AI Foundry is a comprehensive web portal consolidating a range of Azure AI services into a unified development environment. In this hands-on lab, you will learn how to implement content safety filters within a generative AI solution to mitigate potential risks.
 

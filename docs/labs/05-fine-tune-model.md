@@ -1,4 +1,4 @@
-# Lab 4 ~ Fine-Tune a Language Model for Chat Completion in Microsoft Foundry
+# Lab 5 ~ Fine-Tune a Language Model for Chat Completion in Microsoft Foundry
 
 Fine-tuning takes a base model and trains it further on your own examples, so it learns a particular style, format or behaviour without needing long instructions in every prompt.
 
