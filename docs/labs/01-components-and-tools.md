@@ -1,6 +1,6 @@
-# Lab 1 ~ Explore the Components and Tools of the Azure AI Foundry
+# Lab 1 ~ Explore the Components and Tools of Microsoft Foundry
 
-Azure AI Foundry is a comprehensive web portal that consolidates a range of Azure AI services into a unified development environment. With Azure AI Foundry, you can achieve the following tasks:
+Microsoft Foundry is a comprehensive web portal that consolidates a range of Azure AI services into a unified development environment. With Microsoft Foundry, you can achieve the following tasks:
 
 - Deploy models from the model catalog to real-time inferencing endpoints for client application utilization
 - Deploy and test generative AI models using the Azure OpenAI service
@@ -15,7 +15,7 @@ Azure AI Foundry is a comprehensive web portal that consolidates a range of Azur
 
 - Create an Azure AI hub and AI projects
 - Understand the different AI models and prompt flows
-- Explore the content filters available in Azure AI Foundry
+- Explore the content filters available in Microsoft Foundry
 
 This lab takes approximately **20** minutes to complete.
 
@@ -102,4 +102,4 @@ This lab takes approximately **20** minutes to complete.
 
 ## Summary
 
-In this lab, you explored the Azure AI Foundry portal, reviewed an Azure AI project and its deployed gpt-4o model, checked the project's endpoints and keys, and tested the model in the chat playground with a custom system message.
+In this lab, you explored the Microsoft Foundry portal, reviewed an Azure AI project and its deployed gpt-4o model, checked the project's endpoints and keys, and tested the model in the chat playground with a custom system message.

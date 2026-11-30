@@ -1,10 +1,10 @@
-## 🧪 <mark>Lab 1 ~ Exploring Components of Azure AI Foundry</mark>
+## 🧪 <mark>Lab 1 ~ Exploring Components of Microsoft Foundry</mark>
 
 ### Learning objectives
 
 - Create an Azure AI hub and AI projects
 - Understand the different AI models and prompt flows
-- Explore the content filters available in Azure AI Foundry
+- Explore the content filters available in Microsoft Foundry
 
 *This lab takes approximately **20 minutes** to complete.*
 

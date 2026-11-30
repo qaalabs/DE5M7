@@ -1,4 +1,4 @@
-## Lesson 1: Introduction to AI Foundry and custom Copilots
+## Lesson 1: Introduction to Microsoft Foundry and custom Copilots
 
 <mark>Slide 4 ~ 11 slides</mark>
 

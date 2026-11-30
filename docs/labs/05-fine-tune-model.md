@@ -19,4 +19,4 @@ This lab takes approximately **50** minutes to complete.
 
 !!! info "For this lab you need to navigate to QA Platform and login using the credentials provided"
 
-https://app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry/
+https://bud.sso.app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry/

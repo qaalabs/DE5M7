@@ -16,4 +16,4 @@
 
 <span style="background-color: orange;">Give learners the link:</span>
 
-- https://app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry/
+- https://bud.sso.app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry/

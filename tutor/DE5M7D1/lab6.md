@@ -1,4 +1,4 @@
-## 🧪 <mark>Lab 6 ~ Content Filters in AI Foundry </mark>
+## 🧪 <mark>Lab 6 ~ Content Filters in Microsoft Foundry</mark>
 
 ### Learning objectives
 
@@ -12,5 +12,5 @@
 
 <span style="background-color: orange;">Give learners the link:</span>
 
-- https://app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/
+- https://bud.sso.app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/
 

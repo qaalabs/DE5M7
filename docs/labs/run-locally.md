@@ -30,15 +30,15 @@ In this lab, you will access Microsoft Foundry using a temporary lab account pro
 
 2. Navigate to the [Microsoft Foundry home page](https://ai.azure.com) at: https://ai.azure.com
 
-!!! warning "Microsoft has changed their AI Foundry landing page to the new **Microsoft Foundry**"
+!!! warning "Microsoft has changed the Foundry landing page to the new **Microsoft Foundry** experience"
 
 !!! quote ""
     ![Foundry home page](../img/foundry-home-page.png)
 
 
-## Step 4: Switch back to the *classic* Microsoft AI Foundry
+## Step 4: Switch back to the *classic* Microsoft Foundry
 
-!!! tip "For these labs we need to be using the old *classic* Microsoft **AI Foundry**"
+!!! tip "For these labs we need to be using the old *classic* Microsoft **Foundry**"
 
 1. In the top right hand corner of the landing page click the purple **Start Building** button
 

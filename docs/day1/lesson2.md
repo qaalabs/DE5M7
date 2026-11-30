@@ -1,4 +1,4 @@
-# Lesson 2: Configuring model deployment in Azure AI studio
+# Lesson 2: Configuring model deployment in Microsoft Foundry
 
 ## Overview
 

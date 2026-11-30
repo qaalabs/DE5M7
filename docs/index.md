@@ -47,4 +47,4 @@
 > Explore
 
 - **How can AI models and agents extend what you build as a data engineer?**
-- *Developing custom Copilots in Azure AI Foundry, then building your own tool-using AI agents in Python.*
+- *Developing custom Copilots in Microsoft Foundry, then building your own tool-using AI agents in Python.*

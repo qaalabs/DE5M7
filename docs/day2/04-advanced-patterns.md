@@ -644,7 +644,7 @@ Think about:
 
 3. **What would you build next** if you had more time?
 
-4. **How does this compare** to yesterday's AI Foundry experience?
+4. **How does this compare** to yesterday's Microsoft Foundry experience?
 
 ### Group Discussion (3 minutes)
 
