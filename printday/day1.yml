@@ -14,9 +14,9 @@ nav:
     - "Find a useful model": day1/model-catalogue.md
     - "Lab 2 - Model selection & deployment": labs/02-explore-deploy-chat.md
     - "Lab 3 - OpenAI prompt engineering": labs/03-openai-prompt.md
-    - "Lab 4 - Custom Copilot with own data": labs/04-create-custom-copilot.md
-    - "Grounding copilots": day1/lesson4.md
-    - "Lab 4 - Custom Copilot with own data": labs/04-create-custom-copilot.md
+    - "Lab 4 - Fine-tune a language model": labs/04-fine-tune-model.md
+    - "Grounding & fine-tuning copilots": day1/lesson4.md
+    - "Lab 4 - Fine-tune a language model": labs/04-fine-tune-model.md
     - "Lab 5 - Content filters in AI Foundry": labs/05-content-filters.md
 
 # Theme

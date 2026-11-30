@@ -21,12 +21,12 @@
 - `13:20` **Slides**: Common AI terminology (10 mins)
 - `13:30` **Practice**: [Lab 3 - OpenAI prompt engineering](labs/03-openai-prompt.md) (10 mins)
 - `13:40` [Custom copilots with prompt flow](day1/lesson3.md) (20 mins)
-- `14:00` **Practice**: [Lab 4 - Custom Copilot with own data](labs/04-create-custom-copilot.md) (30 mins)
+- `14:00` **Practice**: [Lab 4 - Fine-tune a language model](labs/04-fine-tune-model.md) (30 mins)
 
 ### Session 4
 
-- `14:50` [Grounding copilots](day1/lesson4.md) (20 mins)
-- `15:10` **Practice**: [Lab 4 - Custom Copilot with own data](labs/04-create-custom-copilot.md) (20 mins)
+- `14:50` [Grounding & fine-tuning copilots](day1/lesson4.md) (20 mins)
+- `15:10` **Practice**: [Lab 4 - Fine-tune a language model](labs/04-fine-tune-model.md) (20 mins)
 - `15:30` **Practice**: [Lab 5 - Content filters in AI Foundry](labs/05-content-filters.md) (20 mins)
 
 ---
