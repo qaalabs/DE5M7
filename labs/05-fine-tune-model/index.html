@@ -5,13 +5,13 @@
       
       
       
-        <link rel="canonical" href="https://qaalabs.github.io/DE5M7/labs/05-content-filters/">
+        <link rel="canonical" href="https://qaalabs.github.io/DE5M7/labs/05-fine-tune-model/">
       
       
-        <link rel="prev" href="../04-create-custom-copilot/">
+        <link rel="prev" href="../../day1/lesson5/">
       
       
-        <link rel="next" href="../../resources/">
+        <link rel="next" href="../06-content-filters/">
       
       
         
@@ -22,7 +22,7 @@
     
     
       
-        <title>Lab 5 - Content filters in AI Foundry - Module 7 - Emerging Technologies</title>
+        <title>Lab 5 - Fine-tune a language model - Module 7 - Emerging Technologies</title>
       
     
     
@@ -73,7 +73,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#lab-5-explore-content-filters-in-microsoft-ai-foundry" class="md-skip">
+        <a href="#lab-5-fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry" class="md-skip">
           Skip to content
         </a>
       
@@ -109,7 +109,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Lab 5 - Content filters in AI Foundry
+              Lab 5 - Fine-tune a language model
             
           </span>
         </div>
@@ -504,6 +504,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../day1/lesson2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model deployment &amp; responsible AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../02-explore-deploy-chat/" class="md-nav__link">
         
   
@@ -560,14 +588,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-create-custom-copilot/" class="md-nav__link">
+      <a href="../../day1/lesson3/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lab 4 - Custom Copilot with own data
+    Custom copilots with prompt flow
   
 
     
@@ -576,6 +604,92 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 - Fine-tune a language model
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5 - Fine-tune a language model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning objectives
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -616,14 +730,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-create-custom-copilot/" class="md-nav__link">
+      <a href="../../day1/lesson5/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lab 4 - Custom Copilot with own data
+    Fine-tuning a model
   
 
     
@@ -660,7 +774,7 @@
   <span class="md-ellipsis">
     
   
-    Lab 5 - Content filters in AI Foundry
+    Lab 5 - Fine-tune a language model
   
 
     
@@ -678,7 +792,7 @@
   <span class="md-ellipsis">
     
   
-    Lab 5 - Content filters in AI Foundry
+    Lab 5 - Fine-tune a language model
   
 
     
@@ -718,6 +832,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-content-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 6 - Content filters in AI Foundry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -774,20 +916,25 @@
 
 
 
-<h1 id="lab-5-explore-content-filters-in-microsoft-ai-foundry">Lab 5 ~ Explore Content Filters in Microsoft AI Foundry</h1>
-<p>Microsoft AI Foundry is a comprehensive web portal consolidating a range of Azure AI services into a unified development environment. In this hands-on lab, you will learn how to implement content safety filters within a generative AI solution to mitigate potential risks.</p>
+<h1 id="lab-5-fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry">Lab 5 ~ Fine-Tune a Language Model for Chat Completion in Microsoft Foundry</h1>
+<p>Fine-tuning takes a base model and trains it further on your own examples, so it learns a particular style, format or behaviour without needing long instructions in every prompt.</p>
+<p>In this lab, you will use the Microsoft Foundry portal to fine-tune a chat model on a small set of example conversations, then compare the fine-tuned model with the base model.</p>
 <h2 id="learning-objectives">Learning objectives</h2>
 <p><strong>Upon completion of this intermediate-level lab, you will be able to:</strong></p>
 <ul>
-<li>Review the Azure AI hub and AI projects</li>
-<li>Understand the AI models </li>
-<li>Understanding the content filters and managing the content filter rules</li>
+<li>Prepare training data for fine-tuning a chat model</li>
+<li>Submit and monitor a fine-tuning job in Microsoft Foundry</li>
+<li>Compare a fine-tuned model with its base model</li>
 </ul>
-<p>This lab takes approximately <strong>20</strong> minutes to complete.</p>
+<p>This lab takes approximately <strong>50</strong> minutes to complete.</p>
+<div class="admonition warning">
+<p class="admonition-title">Fine-tuning takes a long time</p>
+<p>The fine-tuning job can take 50 minutes or more to train and deploy. Submit the job as early as you can - you will come back to test the model after the break.</p>
+</div>
 <div class="admonition info">
 <p class="admonition-title">For this lab you need to navigate to QA Platform and login using the credentials provided</p>
 </div>
-<p><a href="https://app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/">https://app.qa.com/lab/explore-content-filters-in-azure-ai-foundry/</a></p><div id="quiz-progress-sidebar" aria-label="Quiz Progress" style="display: none;">
+<p><a href="https://app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry/">https://app.qa.com/lab/fine-tune-a-language-model-for-chat-completion-in-microsoft-foundry/</a></p><div id="quiz-progress-sidebar" aria-label="Quiz Progress" style="display: none;">
   <!-- mkdocs-quiz progress sidebar (desktop) -->
   <label class="md-nav__title">
     <span class="md-nav__icon md-icon"></span>
