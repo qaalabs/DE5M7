@@ -5,8 +5,8 @@
 ### Session 1
 
 - `09:50` **Slides**: AI SWOT analysis (10 mins)
-- `10:00` [Introduction to AI Foundry](day1/lesson1.md) (20 mins)
-- `10:20` **Practice**: [Lab 1 ~ Exploring Azure AI Foundry](labs/01-components-and-tools.md) (20 mins)
+- `10:00` [Introduction to Microsoft Foundry](day1/lesson1.md) (20 mins)
+- `10:20` **Practice**: [Lab 1 ~ Exploring Microsoft Foundry](labs/01-components-and-tools.md) (20 mins)
 
 ### Session 2
 
@@ -28,7 +28,7 @@
 - `14:50` [Grounding copilots](day1/lesson4.md) (10 mins)
 - `15:00` [Fine-tuning a model](day1/lesson5.md) (10 mins)
 - `15:10` **Practice**: [Lab 5 - Fine-tune a language model](labs/05-fine-tune-model.md) (20 mins)
-- `15:30` **Practice**: [Lab 6 - Content filters in AI Foundry](labs/06-content-filters.md) (20 mins)
+- `15:30` **Practice**: [Lab 6 - Content filters in Microsoft Foundry](labs/06-content-filters.md) (20 mins)
 
 ---
 
