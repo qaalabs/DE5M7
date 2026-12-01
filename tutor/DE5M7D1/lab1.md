@@ -18,10 +18,11 @@ Learners may need these instructions:
 
 - https://qaalabs.github.io/DE5M7/labs/run-locally/
 
+🔽
 ---
 
 ```text
-## There are the 2 links we will be using
+## Here are the 2 links we will be using
 
 - https://azure.microsoft.com/en-us
 - https://ai.azure.com/home

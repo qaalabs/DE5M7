@@ -8,9 +8,11 @@
 
 *This lab takes approximately 30 minutes to complete.*
 
-<hr>
+### Text for WebEx chat
+```text
+## Here is the link to the second exerise:
+https://bud.sso.app.qa.com/lab/explore-deploy-and-chat-with-language-models-in-the-azure-ai-foundry/
 
-<span style="background-color: orange;">Give learners the link:</span>
-
-- https://bud.sso.app.qa.com/lab/explore-deploy-and-chat-with-language-models-in-the-azure-ai-foundry/
-
+### Make sure that you use "Classic Foundry"
+https://qaalabs.github.io/DE5M7/labs/run-locally/
+```
